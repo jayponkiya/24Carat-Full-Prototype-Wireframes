@@ -1,0 +1,6 @@
+# Screenshot browser profile — cookies, history, and saved logins
+docs/instruction-shots/.chrome-profile/
+
+# Local installs and Vercel link metadata
+tools/node_modules/
+.vercel/

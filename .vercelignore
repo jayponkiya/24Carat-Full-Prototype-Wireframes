@@ -1,0 +1,10 @@
+# Editor and agent local state
+.claude/
+.cursor/
+
+# Screenshot browser profile — cookies, history, and saved logins.
+# Never publish this folder.
+docs/instruction-shots/.chrome-profile/
+
+# Local installs
+tools/node_modules/
