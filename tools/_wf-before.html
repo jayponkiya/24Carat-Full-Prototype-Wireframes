@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 Carat Vacations wireframes</title>
+<meta name="claude:search" content="Clickable low-fidelity wireframe prototype of a travel company's B2B agent portal and CRM / admin panel, drawn in a hand-sketched Balsamiq style. Browse every screen from a site map, click through screens like a prototype, or step through numbered user flows with UX notes beside each screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400&family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working tool for a dev + design team; calm chrome, the sketches do the talking
+   IDEA: a Balsamiq project window: mockup list on the left, paper canvas in the middle, notes on the right
+   PICTURE: the wireframe itself, drawn on white paper with a sketchy ink line
+   COLOUR and TYPE: stone chrome, black ink, brick accent for links/hotspots; Schibsted Grotesk chrome, Balsamiq Sans sketches
+   LAYOUT: three panes above 1100px, canvas first and panels stacked below on narrow screens */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#f6f4f1,#211f1c);--ink:light-dark(#141413,#ece9e4);--mut:light-dark(#5c5853,#a8a39c);--line:light-dark(#cfcac3,#3a3632);--acc:light-dark(#b8321b,#f0775c);--paper:#fff;--pink:#141413}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--acc)}
+.top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:20}
+.top h1{font-size:17px;margin:0;font-weight:700;white-space:nowrap}
+.top .sp{flex:1}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:none;padding:8px 12px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tg{display:flex;align-items:center;gap:6px;cursor:pointer;min-height:40px;white-space:nowrap}
+.tg input{width:18px;height:18px;accent-color:var(--acc)}
+select.fl{min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:0 8px;max-width:330px}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr) 300px;min-height:calc(100vh - 62px)}
+.nav{border-right:1px solid var(--line);background:var(--panel);overflow:auto;max-height:calc(100vh - 62px);position:sticky;top:62px;padding:10px 8px 40px}
+.nav input{width:100%;min-height:40px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg);margin-bottom:8px;font-size:16px}
+.nav h3{font-size:12px;margin:14px 8px 4px;color:var(--mut);font-weight:700}
+.nav h2{font-size:14px;margin:16px 8px 2px}
+.nav a{display:block;padding:5px 8px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:14px}
+.nav a:hover{background:var(--bg)}.nav a.on{background:var(--ink);color:var(--bg)}
+.nav a small{color:var(--mut);margin-right:6px;font-variant-numeric:tabular-nums}
+.nav a.on small{color:inherit}
+.main{padding:16px;overflow:hidden}
+.side{border-left:1px solid var(--line);background:var(--panel);padding:16px;overflow:auto;max-height:calc(100vh - 62px);position:sticky;top:62px}
+.side h2{font-size:20px;margin:0 0 4px;line-height:1.2}
+.side code{font-size:13px;color:var(--mut);overflow-wrap:anywhere}
+.side h4{margin:18px 0 6px;font-size:13px;color:var(--mut)}
+.side ul{margin:0;padding-left:18px}.side li{margin:4px 0}
+.side .chips a{display:inline-block;margin:0 6px 6px 0;padding:3px 9px;border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);font-size:13px}
+.flowbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.flowbar b{margin-right:6px}
+.flowbar .st{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.flowbar .st a{padding:4px 10px;border-radius:20px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:13px;white-space:nowrap}
+.flowbar .st a.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.flowbar button,.pager button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer}
+.pager{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.pager .t{flex:1;color:var(--mut);font-size:14px}
+.stage{position:relative;width:100%}
+.paper{position:absolute;left:0;top:0;transform-origin:0 0;background:var(--paper);box-shadow:0 2px 14px rgba(0,0,0,.18);font-family:"Balsamiq Sans","Comic Sans MS",cursive;color:#222;overflow:hidden}
+.e{position:absolute;line-height:1.3;overflow:hidden}
+.bx{border:2px solid #333;border-radius:5px 7px 4px 8px/7px 4px 8px 5px}
+.f-light{background:#efefef}.f-mid{background:#d6d6d6}.f-dark{background:#3d3d3d}.f-white{background:#fff}.f-shade{background:rgba(30,30,30,.38);border:0!important}
+.dash{border-style:dashed}
+.m{color:#6b6b6b}.inv{color:#fff}
+.bt{border:2px solid #333;border-radius:9px;background:#f3f3f3;display:flex;align-items:center;justify-content:center;font-size:14px;white-space:nowrap;padding:0 8px}
+.bt.pr{background:#333;color:#fff}
+.bt.sm{font-size:13px}
+.lk{color:#1f4fc7;text-decoration:underline;white-space:nowrap}
+.in{border:2px solid #444;border-radius:3px 5px 3px 6px;background:#fff;color:#888;font-size:14px;padding:6px 9px;white-space:nowrap}
+.sl:after{content:"";position:absolute;right:0;top:0;bottom:0;width:30px;border-left:2px solid #444}
+.ta{white-space:pre-wrap;align-items:flex-start}
+.ck{display:flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap}
+.ck i{flex:none;width:16px;height:16px;border:2px solid #333;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:700}
+.ck i.r{border-radius:50%}
+.sw i{width:38px;height:20px;border-radius:12px;position:relative;background:#fff}
+.sw i:after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#333}
+.sw.on i{background:#333}.sw.on i:after{left:20px;background:#fff}
+.im{border:2px solid #555;background:#f4f4f4}
+.im svg{position:absolute;inset:0;width:100%;height:100%}
+.im span{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:12px;color:#555;background:rgba(244,244,244,.85);padding:2px 4px}
+.hrl{border-top:2px solid #444;height:0!important}
+.pl{border:2px solid #444;border-radius:14px;background:#f2f2f2;font-size:12px;display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:0 6px}
+.nt{background:#fff3a6;border:1px solid #d8c55a;box-shadow:2px 3px 6px rgba(0,0,0,.15);padding:10px;font-size:13px;transform:rotate(-1deg);white-space:pre-wrap}
+.hide-notes .nt{display:none}
+.tb{display:flex;border-bottom:2px solid #333}
+.tb span{border:2px solid #333;border-bottom:0;border-radius:8px 8px 0 0;padding:6px 12px;margin-right:-2px;background:#e8e8e8;font-size:14px;white-space:nowrap}
+.tb span.s{background:#fff;font-weight:700;position:relative;top:2px}
+.cr{font-size:13px;color:#555;white-space:nowrap}
+.cr a{color:#1f4fc7}
+.gd{border:2px solid #333;font-size:13px}
+.gd table{border-collapse:collapse;width:100%;table-layout:fixed}
+.gd td{border-bottom:1px solid #bbb;padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gd tr:first-child td{background:#e6e6e6;font-weight:700;border-bottom:2px solid #333}
+.gd .pp{display:inline-block;border:1.5px solid #444;border-radius:10px;padding:0 7px;font-size:12px;background:#f5f5f5}
+.gd .tn{display:inline-block;width:30px;height:20px;border:1.5px solid #555;background:linear-gradient(to top right,transparent 47%,#777 49%,transparent 52%),linear-gradient(to top left,transparent 47%,#777 49%,transparent 52%);vertical-align:middle}
+.gd tr.rl{cursor:pointer}
+.hot{cursor:pointer}
+.show-hot .hot,.flash .hot{outline:3px solid rgba(225,90,40,.75);outline-offset:1px;background-color:rgba(255,170,120,.18)}
+.show-hot .gd tr.rl td,.flash .gd tr.rl td{background:rgba(255,170,120,.22)}
+.gd tr.rl:hover td{background:#fde7dc}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.map h2{grid-column:1/-1;margin:14px 0 0;font-size:18px}
+.map h3{grid-column:1/-1;margin:4px 0 -6px;font-size:13px;color:var(--mut)}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:8px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--acc)}
+.card .th{position:relative;width:100%;aspect-ratio:1280/800;overflow:hidden;background:#fff;border-radius:4px}
+.card .th .paper{box-shadow:none}
+.card b{display:block;font-size:14px;margin-top:6px;line-height:1.25}
+.card small{color:var(--mut);font-size:12px}
+.flows{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-bottom:8px}
+.flows a{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);background:var(--panel)}
+.flows a:hover{border-color:var(--acc)}
+.flows small{color:var(--mut)}
+.intro{max-width:70ch;margin:0 0 14px}
+.empty{color:var(--mut)}
+@media(max-width:1100px){.wrap{grid-template-columns:minmax(0,1fr)}.nav,.side{position:static;max-height:none;border:0;border-top:1px solid var(--line)}.nav{order:3}.side{order:2}.main{order:1}}
+@media(prefers-reduced-motion:no-preference){.paper{transition:opacity .15s}}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>24 Carat Vacations · Wireframes</h1>
+  <div class="seg" role="group" aria-label="Filter by app">
+    <button data-app="all" aria-pressed="true">All</button>
+    <button data-app="B2B Portal" aria-pressed="false">B2B portal</button>
+    <button data-app="CRM &amp; Admin" aria-pressed="false">CRM &amp; admin</button>
+  </div>
+  <select class="fl" id="flowSel" aria-label="Step through a flow"><option value="">Step through a flow…</option></select>
+  <span class="sp"></span>
+  <label class="tg"><input type="checkbox" id="hotT"> Show clickable areas</label>
+  <label class="tg"><input type="checkbox" id="noteT" checked> UX sticky notes</label>
+  <button class="seg" id="mapB" style="padding:0 12px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:none;cursor:pointer">Site map</button>
+</div>
+<div class="wrap">
+  <nav class="nav" aria-label="Screens"><input id="q" type="search" placeholder="Find a screen or route"><div id="list"></div></nav>
+  <main class="main" id="main"></main>
+  <aside class="side" id="side"></aside>
+</div>

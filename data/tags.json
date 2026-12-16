@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TAG-11",
+    "code": "FD",
+    "name": "Fixed Departure",
+    "slug": "fixed-departure",
+    "description": "Group tours on guaranteed dates with a tour manager and Indian meals.",
+    "icon": "calendar-check",
+    "active": true,
+    "sort": 1
+  },
+  {
+    "id": "TAG-12",
+    "code": "SUMMER",
+    "name": "Summer Specials",
+    "slug": "summer",
+    "description": "Hand-picked escapes for the May–June school holidays.",
+    "icon": "sun",
+    "active": true,
+    "sort": 2
+  },
+  {
+    "id": "TAG-13",
+    "code": "HONEYMOON",
+    "name": "Honeymoon",
+    "slug": "honeymoon",
+    "description": "Romantic stays, candle-light dinners and private transfers.",
+    "icon": "heart",
+    "active": true,
+    "sort": 3
+  },
+  {
+    "id": "TAG-14",
+    "code": "FAMILY",
+    "name": "Family",
+    "slug": "family",
+    "description": "Kid-friendly hotels, theme parks and easy-paced itineraries.",
+    "icon": "users",
+    "active": true,
+    "sort": 4
+  },
+  {
+    "id": "TAG-15",
+    "code": "ADVENTURE",
+    "name": "Adventure",
+    "slug": "adventure",
+    "description": "Treks, snow, scuba and safaris for the thrill-seekers.",
+    "icon": "mountain",
+    "active": true,
+    "sort": 5
+  },
+  {
+    "id": "TAG-16",
+    "code": "WEEKEND",
+    "name": "Weekend Getaways",
+    "slug": "weekend",
+    "description": "Short 2–4 night breaks close to home.",
+    "icon": "zap",
+    "active": true,
+    "sort": 6
+  },
+  {
+    "id": "TAG-17",
+    "code": "LUXURY",
+    "name": "Luxury",
+    "slug": "luxury",
+    "description": "Five-star resorts, private villas and premium experiences.",
+    "icon": "gem",
+    "active": true,
+    "sort": 7
+  },
+  {
+    "id": "TAG-18",
+    "code": "BEACH",
+    "name": "Beach Holidays",
+    "slug": "beach",
+    "description": "Sun, sand and turquoise water.",
+    "icon": "tree-palm",
+    "active": true,
+    "sort": 8
+  }
+]

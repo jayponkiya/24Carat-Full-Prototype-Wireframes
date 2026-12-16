@@ -1,0 +1,128 @@
+/* ==========================================================================
+   Design tokens — 24 Carat Vacations. Colours eyedropped from /logo.png.
+   NEVER hard-code colours elsewhere; use these custom properties.
+   ========================================================================== */
+:root {
+  /* Brand */
+  --brand-navy: #2F678A;        /* logo swoosh + "vacations" outline */
+  --brand-navy-deep: #1B4668;
+  --brand-navy-ink: #102F47;
+  --brand-navy-50: #EAF2F8;
+  --brand-navy-100: #D2E3EF;
+  --brand-gold: #FACF0E;        /* logo sun */
+  --brand-gold-deep: #E0B400;
+  --brand-gold-50: #FFF8D6;
+  --brand-sky: #89D4EC;         /* "vacations" fill */
+  --brand-sky-50: #EBF8FD;
+  --brand-sky-100: #CDEEF9;
+
+  /* Neutrals */
+  --ink: #0F2233;
+  --ink-2: #3A4F63;
+  --ink-3: #54697D;             /* ≥4.5:1 on white and on the sky/navy tints */
+  --line: #DCE6EE;
+  --line-2: #EDF2F6;
+  --surface: #FFFFFF;
+  --surface-2: #F5F9FC;
+  --surface-3: #EAF1F6;
+  --white: #FFFFFF;
+  --black: #000000;
+  --overlay: rgb(8 22 35 / 0.56);
+  --scrim-strong: rgb(9 25 41 / 0.78);
+  --glass-dark: rgb(9 25 41 / 0.45);
+  --glass: rgb(255 255 255 / 0.14);
+  --glass-line: rgb(255 255 255 / 0.28);
+  --white-92: rgb(255 255 255 / 0.92);
+  --white-65: rgb(255 255 255 / 0.65);
+  --white-08: rgb(255 255 255 / 0.08);
+  --white-60: rgb(255 255 255 / 0.6);
+  --navy-85: rgb(16 47 71 / 0.85);
+  --black-35: rgb(0 0 0 / 0.35);
+  --navy-40: rgb(16 47 71 / 0.4);
+
+  /* Status */
+  --success: #1E9E6A; --success-50: #E6F6EF; --success-ink: #126A47;
+  --warning: #F59E0B; --warning-50: #FEF3DC; --warning-ink: #8A5800;
+  --danger:  #D64545; --danger-50:  #FCEAEA; --danger-ink:  #A12E2E;
+  --info:    #2D8CDB; --info-50:    #E5F1FB; --info-ink:    #1B5F99;
+  --neutral-50: #EEF2F5; --neutral-ink: #4A5D70;
+
+  /* Semantic (themes override these) */
+  --color-primary: var(--brand-navy);
+  --color-primary-hover: var(--brand-navy-deep);
+  --color-accent: var(--brand-gold);
+  --color-accent-hover: var(--brand-gold-deep);
+  --color-on-accent: var(--brand-navy-ink);
+  --color-bg: var(--surface);
+  --color-bg-alt: var(--surface-2);
+  --color-text: var(--ink);
+  --color-muted: var(--ink-3);
+  --color-link: var(--brand-navy);
+  --focus-ring: 0 0 0 3px var(--surface), 0 0 0 5px var(--info);
+
+  /* Typography */
+  --font-head: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --fs-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --fs-2xl: clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --fs-3xl: clamp(2.25rem, 1.5rem + 3.4vw, 4rem);
+  --fs-display: clamp(2.75rem, 1.6rem + 5.2vw, 5.75rem);
+  --lh-tight: 1.1; --lh-snug: 1.3; --lh-body: 1.6;
+
+  /* Spacing 4/8/12/16/24/32/48/64/96 */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 96px;
+  /* Vertical rhythm between page sections — one value site-wide (desktop) */
+  --section-y: 80px;
+
+  /* Radius */
+  --r-sm: 8px; --r-md: 14px; --r-lg: 20px; --r-pill: 999px;
+
+  /* Shadows (soft, layered) */
+  --sh-xs: 0 1px 2px rgb(15 34 51 / 0.06);
+  --sh-sm: 0 1px 2px rgb(15 34 51 / 0.05), 0 2px 8px rgb(15 34 51 / 0.06);
+  --sh-md: 0 2px 4px rgb(15 34 51 / 0.04), 0 8px 24px rgb(15 34 51 / 0.08);
+  --sh-lg: 0 4px 8px rgb(15 34 51 / 0.05), 0 20px 48px rgb(15 34 51 / 0.14);
+  --sh-gold: 0 8px 24px rgb(250 207 14 / 0.35);
+
+  /* Layout */
+  --container: 1280px;
+  --container-narrow: 880px;
+  --gutter: clamp(16px, 4vw, 32px);
+  /* Page side insets — always ≥ gutter and respect notches */
+  --pad-left: max(var(--gutter), env(safe-area-inset-left, 0px));
+  --pad-right: max(var(--gutter), env(safe-area-inset-right, 0px));
+  --header-h: 76px;
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 76px;
+  --topbar-h: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --dur-1: 150ms; --dur-2: 250ms; --dur-3: 400ms;
+
+  /* Z-index */
+  --z-header: 100; --z-dropdown: 200; --z-drawer: 900; --z-modal: 1000; --z-toast: 1100; --z-ribbon: 1200;
+
+  /* Gradients */
+  /* Darker top band — helps logo read without a background plate */
+  --grad-hero: linear-gradient(180deg, rgb(9 25 41 / .78) 0%, rgb(16 47 71 / .45) 20%, rgb(16 47 71 / .14) 48%, rgb(16 47 71 / .72) 100%);
+  --grad-brand: linear-gradient(135deg, var(--brand-navy-deep) 0%, var(--brand-navy) 60%, #3E86B0 100%);
+  --grad-gold: linear-gradient(135deg, #FFE066 0%, var(--brand-gold) 50%, var(--brand-gold-deep) 100%);
+}
+@media (max-width:767px){
+  :root{
+    --gutter: 20px;
+    --pad-left: max(20px, env(safe-area-inset-left, 0px));
+    --pad-right: max(20px, env(safe-area-inset-right, 0px));
+    /* Same section rhythm on every B2C page (mobile) */
+    --section-y: 56px;
+  }
+}

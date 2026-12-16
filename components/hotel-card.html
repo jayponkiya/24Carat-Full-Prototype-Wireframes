@@ -1,0 +1,17 @@
+<article class="hotel-card" data-id="{{id}}">
+  <a class="hotel-card__media" href="{{href}}" tabindex="-1" aria-hidden="true">
+    <img src="{{root}}{{image}}-800.webp" srcset="{{root}}{{image}}-400.webp 400w, {{root}}{{image}}-800.webp 800w" sizes="(max-width: 640px) 85vw, 320px" width="800" height="1000" loading="lazy" decoding="async" alt="">
+    <span class="hotel-card__stars">{{starsLabel}}</span>
+    <span class="hotel-card__score" aria-label="Rated {{rating}} out of 5"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-star"></use></svg>{{rating}}</span>
+  </a>
+  <div class="hotel-card__body">
+    <p class="hotel-card__city"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map-pin"></use></svg>{{city}}</p>
+    <h3 class="hotel-card__title"><a href="{{href}}">{{name}}</a></h3>
+    <p class="hotel-card__reviews"><strong>{{rating}}</strong> · {{reviews}} reviews</p>
+    <ul class="hotel-card__amenities" role="list">{{amenityChips}}</ul>
+    <div class="hotel-card__foot">
+      <div class="hotel-card__price"><small>Per night from</small><strong>{{price}}</strong></div>
+      <a class="hotel-card__cta" href="{{href}}">View stay <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+    </div>
+  </div>
+</article>

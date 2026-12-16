@@ -1,0 +1,18 @@
+/* B2C — airy, photo-led, gold CTAs */
+@import url("../layouts/site.css");
+@import url("../layouts/app-shell.css");
+:root{--color-bg:var(--surface);--color-bg-alt:var(--surface-2);--color-heading:var(--brand-navy-ink)}
+body.theme-b2c .btn--primary-cta{--btn-bg:var(--color-accent);--btn-fg:var(--color-on-accent)}
+
+/* Promo lightbox (home + listing pages; managed in CRM › Website content) */
+.promo .modal__dialog{width:min(820px,100%);display:grid;grid-template-columns:1fr 1fr;overflow:hidden;padding:0}
+.promo__media{position:relative;min-height:320px}
+.promo__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.promo__body{display:grid;gap:var(--sp-4);align-content:center;padding:var(--sp-7) var(--sp-6)}
+.promo__close{position:absolute;top:var(--sp-3);right:var(--sp-3);z-index:2;background:var(--white-92)}
+.promo__timer{display:flex;gap:var(--sp-2)}
+.promo__timer div{display:grid;justify-items:center;min-width:56px;padding:8px;border-radius:var(--r-sm);background:var(--brand-navy-50)}
+.promo__timer strong{font-family:var(--font-head);font-size:var(--fs-lg);color:var(--brand-navy-deep);font-variant-numeric:tabular-nums}
+.promo__timer span{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+@media (max-width:699px){.promo .modal__dialog{grid-template-columns:1fr}.promo__media{min-height:180px}.promo__body{padding:var(--sp-5)}}
+.promo__body>.badge{justify-self:start}

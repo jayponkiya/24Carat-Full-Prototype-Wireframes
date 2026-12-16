@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>24 Carat Vacations — Instruction Manual (Entry &amp; Management)</title>
+  <style>
+    @page { size: A4; margin: 14mm 12mm 14mm 12mm; }
+    :root {
+      --navy: #1B4668; --navy-ink: #102F47; --gold: #FACF0E; --sky: #89D4EC;
+      --ink: #0F2233; --muted: #54697D; --line: #DCE6EE; --ok: #1E9E6A; --bg: #F5F9FC;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fff; font: 10pt/1.45 "Segoe UI", system-ui, sans-serif; }
+    h1,h2,h3,h4 { font-family: Georgia, "Times New Roman", serif; color: var(--navy-ink); margin: 0 0 .35em; line-height: 1.2; }
+    h1 { font-size: 20pt; }
+    h2 { font-size: 13pt; border-bottom: 2px solid var(--gold); padding-bottom: 5px; margin-top: 1.2em; page-break-after: avoid; }
+    h3 { font-size: 11pt; color: var(--navy); margin-top: .9em; page-break-after: avoid; }
+    p, li { margin: 0 0 .45em; }
+    a { color: var(--navy); }
+    .muted { color: var(--muted); }
+    .small { font-size: 8.5pt; }
+    .cover {
+      min-height: 250mm; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 16mm 10mm; page-break-after: always;
+      background: linear-gradient(165deg, var(--navy-ink) 0%, var(--navy) 55%, #2F678A 100%); color: #fff;
+    }
+    .cover h1, .cover h2 { color: #fff; border: 0; }
+    .cover .badge { display: inline-block; background: var(--gold); color: var(--navy-ink); font-weight: 700; font-size: 9pt; padding: 5px 12px; border-radius: 999px; }
+    .cover .meta { display: grid; gap: 5px; font-size: 10pt; opacity: .93; }
+    .cover .meta strong { color: var(--gold); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 22px; }
+    .stat { background: rgb(255 255 255 / .1); border: 1px solid rgb(255 255 255 / .2); border-radius: 10px; padding: 12px; }
+    .stat b { display: block; font-size: 16pt; font-family: Georgia, serif; color: var(--gold); }
+    .stat span { font-size: 8pt; opacity: .85; }
+    .toc { page-break-after: always; }
+    .toc ol { padding-left: 1.2em; }
+    .toc li { margin-bottom: .35em; }
+    table { width: 100%; border-collapse: collapse; margin: .5em 0 .9em; font-size: 8.8pt; }
+    th, td { border: 1px solid var(--line); padding: 6px 7px; vertical-align: top; text-align: left; }
+    th { background: var(--bg); color: var(--navy-ink); }
+    tr:nth-child(even) td { background: #fafcfd; }
+    .shot {
+      margin: 8px 0 14px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+      break-inside: avoid; page-break-inside: avoid; background: #fff;
+    }
+    .shot img { display: block; width: 100%; height: auto; }
+    .shot figcaption {
+      padding: 7px 10px; background: var(--bg); font-size: 8.5pt; color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+    .step {
+      border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 0 0 10px;
+      break-inside: avoid; background: #fff;
+    }
+    .step-h { display: flex; gap: 8px; align-items: baseline; margin-bottom: 4px; }
+    .n {
+      flex: none; min-width: 22px; height: 22px; display: inline-grid; place-items: center;
+      background: var(--navy); color: #fff; border-radius: 6px; font-size: 8pt; font-weight: 800;
+    }
+    .path {
+      background: var(--bg); border-left: 3px solid var(--gold); padding: 7px 10px; margin: 6px 0;
+      font-size: 8.8pt;
+    }
+    .note {
+      background: #FFF8D6; border: 1px solid #F0D96A; border-radius: 8px; padding: 8px 10px;
+      font-size: 9pt; margin: 8px 0;
+    }
+    .ok { background: #E6F6EF; border: 1px solid #B7E4CF; border-radius: 8px; padding: 8px 10px; font-size: 9pt; margin: 8px 0; }
+    .tag { display: inline-block; font-size: 7.5pt; font-weight: 700; padding: 2px 6px; border-radius: 999px; }
+    .tag-b2c { background: #E5F1FB; color: #1B5F99; }
+    .tag-b2b { background: #E6F6EF; color: #126A47; }
+    .tag-crm { background: #FFF3A6; color: #7A5A00; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .card { border: 1px solid var(--line); border-radius: 8px; padding: 10px; break-inside: avoid; }
+    .card h3 { margin-top: 0; }
+    .page-break { page-break-before: always; }
+    .footer-note { margin-top: 1.5em; padding-top: 8px; border-top: 1px solid var(--line); font-size: 8pt; color: var(--muted); }
+    ul.tight li { margin-bottom: .2em; }
+    @media print {
+      .cover { min-height: auto; height: 255mm; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== COVER ===================== -->
+<section class="cover">
+  <div>
+    <span class="badge">INSTRUCTION MANUAL · DEMO PROTOTYPE</span>
+    <h1 style="margin-top:18px">24 Carat Vacations</h1>
+    <h2 style="font-size:14pt;font-weight:400;opacity:.95">Kai vastu kya enter karvi · Kem manage thase<br>Entry &amp; management guide (with screenshots)</h2>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>Apps — B2C · B2B · CRM</span></div>
+      <div class="stat"><b>F1–F19</b><span>Click-through demo flows</span></div>
+      <div class="stat"><b>1 PDF</b><span>Where + how for every module</span></div>
+    </div>
+  </div>
+  <div class="meta">
+    <div><strong>Audience:</strong> Client / ops / sales training · Letvar handoff</div>
+    <div><strong>Prototype:</strong> Static HTML (no real payments / OTP / supplier API)</div>
+    <div><strong>Password (all demo logins):</strong> Demo@123</div>
+    <div><strong>Open:</strong> index.html → choose app · or http://localhost:5500/</div>
+    <div><strong>Design &amp; Development:</strong> Letvar Solution · 16 Dec 2026</div>
+  </div>
+</section>
+
+<!-- ===================== TOC ===================== -->
+<section class="toc">
+  <h1>Contents</h1>
+  <ol>
+    <li>Open prototype &amp; demo logins</li>
+    <li>Three apps — kon shu kare</li>
+    <li>B2C Website — customer entry &amp; booking</li>
+    <li>B2B Portal — agent / partner booking</li>
+    <li>CRM Dashboard — daily work</li>
+    <li>Leads — enquiry thi booking sudhi</li>
+    <li>Custom Quote (Sembark-style) — field-by-field</li>
+    <li>Packages, Destinations, Pricing — catalogue entry</li>
+    <li>Bookings, Documents, Wallet — operations</li>
+    <li>Agents &amp; Partners — approval &amp; credit</li>
+    <li>Website content &amp; promo lightbox</li>
+    <li>Status lifecycle cheat-sheet</li>
+    <li>Who creates / who sees (cross-app)</li>
+    <li>Reset demo data &amp; tips</li>
+  </ol>
+  <div class="note">
+    <strong>Gujarati short:</strong> Aa PDF ma screenshot sathe batavyu chhe ke <em>kyan thi login</em>, <em>kyan entry</em>, ane <em>kem manage</em> karvu. Badhu demo data chhe — real payment / SMS nathi.
+  </div>
+</section>
+
+<!-- ===================== 1 OPEN ===================== -->
+<h2>1. Open prototype &amp; demo logins</h2>
+<p>Root file <code>index.html</code> launcher khole. Three cards: Customer website (B2C), Partner portal (B2B), CRM &amp; Admin.</p>
+<figure class="shot">
+  <img src="instruction-shots/01-launcher.jpg" alt="Prototype launcher">
+  <figcaption>Fig 1 — Launcher: three apps + demo login chips. Bottom-right <strong>Demo guide</strong> floating button every page par.</figcaption>
+</figure>
+<table>
+  <thead><tr><th>Role</th><th>Email</th><th>Lands on</th></tr></thead>
+  <tbody>
+    <tr><td>Customer</td><td>customer@demo.24carat.in</td><td>B2C → My Trips</td></tr>
+    <tr><td>Travel Agent</td><td>agent@skylineholidays.in</td><td>B2B → Agent dashboard</td></tr>
+    <tr><td>Sales Partner</td><td>partner@demo.24carat.in</td><td>B2B → Partner dashboard</td></tr>
+    <tr><td>Pending B2B</td><td>pending@demo.24carat.in</td><td>B2B → Awaiting approval</td></tr>
+    <tr><td>Admin</td><td>admin@demo.24carat.in</td><td>CRM → Dashboard</td></tr>
+    <tr><td>Manager / Sales / Ops</td><td>manager@ / sales@ / ops@ demo.24carat.in</td><td>CRM (role-filtered menu)</td></tr>
+  </tbody>
+</table>
+<p class="small muted">Password everywhere: <strong>Demo@123</strong>. Login pages par one-click chips. Wrong password → real error state.</p>
+
+<!-- ===================== 2 THREE APPS ===================== -->
+<div class="page-break"></div>
+<h2>2. Three apps — kon shu kare</h2>
+<div class="grid-2">
+  <div class="card">
+    <h3><span class="tag tag-b2c">B2C</span> Customer website</h3>
+    <ul class="tight">
+      <li>Browse destinations / packages / hotels / flights</li>
+      <li>Build Your Trip wizard</li>
+      <li>Checkout + fake payment gateway</li>
+      <li>My Trips, wallet, documents upload</li>
+      <li>Enquiry form → CRM lead</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3><span class="tag tag-b2b">B2B</span> Agent / Partner</h3>
+    <ul class="tight">
+      <li>Net rates + margin</li>
+      <li>Book package / flight / hotel for customer</li>
+      <li>Pay: Wallet / Credit / Gateway</li>
+      <li>Enquiries + quote accept</li>
+      <li>Company profile, offline top-up request</li>
+    </ul>
+  </div>
+</div>
+<div class="card" style="margin-top:10px">
+  <h3><span class="tag tag-crm">CRM</span> Admin / Sales / Ops</h3>
+  <p class="m-0">Leads, customers, custom quotes, publish packages, approve partners, verify documents, bookings timeline, wallet adjustments, website content, reports.</p>
+</div>
+
+<!-- ===================== 3 B2C ===================== -->
+<div class="page-break"></div>
+<h2>3. B2C Website — customer entry &amp; booking</h2>
+<figure class="shot">
+  <img src="instruction-shots/02-b2c-home.jpg" alt="B2C home">
+  <figcaption>Fig 2 — Home: hero, quick search (Holidays / Hotels / Flights), destinations, fixed departures, reviews, enquiry CTA, promo lightbox (once per session).</figcaption>
+</figure>
+
+<h3>Kai entry kyan?</h3>
+<table>
+  <thead><tr><th>Customer action</th><th>Screen</th><th>Fields / notes</th></tr></thead>
+  <tbody>
+    <tr><td>Search holiday</td><td>Home quick search</td><td>Destination, month/dates, travellers, theme chips</td></tr>
+    <tr><td>Filter packages</td><td>Packages list</td><td>Destination, tag, duration, budget, month · sort · grid/list</td></tr>
+    <tr><td>Pick date &amp; book</td><td>Package detail</td><td>Price calendar, fixed departure seats, vehicle, Book / Enquire / Customise</td></tr>
+    <tr><td>Custom trip</td><td>Build Your Trip</td><td>Destinations → dates+pax → flights → hotels → vehicle → add-ons → Book / Request quote</td></tr>
+    <tr><td>Checkout</td><td>Checkout steps</td><td>Travellers → passport/Aadhaar upload (intl) → price re-check → Gateway / Wallet / Split</td></tr>
+    <tr><td>Pay (demo)</td><td>Fake gateway</td><td>Card / UPI / Netbanking tabs → Success / Failed / Pending buttons</td></tr>
+    <tr><td>Enquiry</td><td>Contact / Enquiry</td><td>Name, phone, destination, dates, budget → creates CRM lead</td></tr>
+    <tr><td>Register / login</td><td>Auth pages</td><td>Demo chips; session in browser localStorage</td></tr>
+  </tbody>
+</table>
+
+<figure class="shot">
+  <img src="instruction-shots/03-b2c-packages.jpg" alt="Packages list">
+  <figcaption>Fig 3 — Packages list with filters. Wishlist heart saves locally.</figcaption>
+</figure>
+<figure class="shot">
+  <img src="instruction-shots/04-b2c-package-detail.jpg" alt="Package detail">
+  <figcaption>Fig 4 — Package detail: gallery, itinerary, inclusions, date calendar, departures, sticky booking card.</figcaption>
+</figure>
+
+<div class="step">
+  <div class="step-h"><span class="n">F1</span><strong>Discover → Book (demo path)</strong></div>
+  <div class="path">Packages → open Bali FD → pick calendar date → Book Now → travellers → documents → re-check → gateway Success → booking ref TCV-xxxxx → My Trips</div>
+</div>
+
+<figure class="shot">
+  <img src="instruction-shots/05-b2c-login.jpg" alt="B2C login">
+  <figcaption>Fig 5 — Login with demo chips. After login → My Trips / Account.</figcaption>
+</figure>
+<figure class="shot">
+  <img src="instruction-shots/06-b2c-trips.jpg" alt="My Trips">
+  <figcaption>Fig 6 — My Trips tabs: Upcoming / Past / Cancelled / Custom plans. Trip detail: itinerary, docs, payments, voucher/invoice, change request.</figcaption>
+</figure>
+
+<!-- ===================== 4 B2B ===================== -->
+<div class="page-break"></div>
+<h2>4. B2B Portal — agent / partner</h2>
+<figure class="shot">
+  <img src="instruction-shots/07-b2b-dashboard.jpg" alt="B2B agent dashboard">
+  <figcaption>Fig 7 — Agent dashboard: wallet, credit gauge, today’s bookings, quick search, pending enquiries.</figcaption>
+</figure>
+<table>
+  <thead><tr><th>Entry / action</th><th>Where</th><th>How it is managed</th></tr></thead>
+  <tbody>
+    <tr><td>Register agency</td><td>B2B Register</td><td>GST/PAN → Check email → Awaiting approval until CRM Admin approves</td></tr>
+    <tr><td>Search package (net)</td><td>Package search</td><td>Partner price = net; margin visible to agent</td></tr>
+    <tr><td>Book for customer</td><td>Checkout</td><td>Customer + travellers → Pay Wallet / Credit / Gateway (credit-limit block if exceeded)</td></tr>
+    <tr><td>New enquiry</td><td>Enquiries → New</td><td>Shows in CRM as lead / notification</td></tr>
+    <tr><td>Wallet top-up</td><td>Wallet → Offline request</td><td>CRM records offline top-up (demo)</td></tr>
+    <tr><td>Amend / cancel</td><td>Booking detail modal</td><td>Status → Amendment/Cancel requested → CRM ops handles</td></tr>
+  </tbody>
+</table>
+<div class="path"><strong>Demo:</strong> Login agent@skylineholidays.in → open package → Book → pay from Wallet → Booking history.</div>
+
+<!-- ===================== 5 CRM DASH ===================== -->
+<div class="page-break"></div>
+<h2>5. CRM Dashboard — daily work</h2>
+<figure class="shot">
+  <img src="instruction-shots/08-crm-login.jpg" alt="CRM login">
+  <figcaption>Fig 8 — CRM login. Use Admin chip for full menu.</figcaption>
+</figure>
+<figure class="shot">
+  <img src="instruction-shots/09-crm-dashboard.jpg" alt="CRM dashboard">
+  <figcaption>Fig 9 — Dashboard KPIs, revenue by channel, leads by stage, my tasks, pending approvals.</figcaption>
+</figure>
+<table>
+  <thead><tr><th>Sidebar group</th><th>Modules</th><th>Primary user</th></tr></thead>
+  <tbody>
+    <tr><td>Sales</td><td>Leads, Customers, Agents &amp; Partners, Custom packages</td><td>Sales / Manager</td></tr>
+    <tr><td>Catalogue</td><td>Packages, Destinations, Tags, Vehicles, Pricing</td><td>Admin / Manager</td></tr>
+    <tr><td>Operations</td><td>Bookings, Documents, Wallet &amp; Credit</td><td>Ops / Manager</td></tr>
+    <tr><td>Admin</td><td>Website content, Reports, Employees, Roles, Settings, Audit</td><td>Admin</td></tr>
+    <tr><td>Add-ons (yellow)</td><td>Movement, Visas, Suppliers, Check-in/out, …</td><td>Optional Sembark-style</td></tr>
+  </tbody>
+</table>
+<div class="note"><strong>Role filter:</strong> Sales employee sidebar ma Packages editor / Roles / Settings nathi. Demo guide thi role switch kari shake.</div>
+
+<!-- ===================== 6 LEADS ===================== -->
+<div class="page-break"></div>
+<h2>6. Leads — enquiry thi booking sudhi</h2>
+<figure class="shot">
+  <img src="instruction-shots/10-crm-leads.jpg" alt="CRM leads">
+  <figcaption>Fig 10 — Leads list + filters. Pipeline board = drag stages. Add lead drawer for phone/walk-in.</figcaption>
+</figure>
+
+<h3>Lead entry — kai fields</h3>
+<table>
+  <thead><tr><th>Field</th><th>Example</th><th>Note</th></tr></thead>
+  <tbody>
+    <tr><td>Name / Phone / Email</td><td>Mr. Vishwas · +91…</td><td>Required for contact</td></tr>
+    <tr><td>Source</td><td>Website / Agent / Walk-in / Phone</td><td>B2C enquiry auto-creates lead</td></tr>
+    <tr><td>Destination / Dates / Pax</td><td>Thailand · 14 Mar · 24A</td><td>Trip query basics</td></tr>
+    <tr><td>Budget / Notes</td><td>₹2,50,000</td><td>Sales uses for quote</td></tr>
+    <tr><td>Assign to</td><td>Rakesh (Sales)</td><td>Task / follow-up</td></tr>
+    <tr><td>Status</td><td>New → Contacted → Quoted → Follow-up → Won / Lost</td><td>Board drag persists</td></tr>
+  </tbody>
+</table>
+<div class="step">
+  <div class="step-h"><span class="n">F3</span><strong>Enquiry → Lead</strong></div>
+  <div class="path">B2C Enquiry submit → CRM Leads (New) → open → notes/call → Quote (Custom packages) → Won → Customer + Booking</div>
+</div>
+<div class="step">
+  <div class="step-h"><span class="n">F11</span><strong>Lead → Booking</strong></div>
+  <div class="path">Lead detail → Convert / Create booking → Bookings list → status timeline Confirmed</div>
+</div>
+
+<!-- ===================== 7 QUOTE ===================== -->
+<div class="page-break"></div>
+<h2>7. Custom Quote (Sembark-style) — field-by-field</h2>
+<p><strong>Path:</strong> CRM → Custom packages → Quote builder (<code>custom-package-builder.html</code>). Customer accepts from B2C My Trips → Custom plans.</p>
+<figure class="shot">
+  <img src="instruction-shots/11-crm-quote-builder.jpg" alt="New Quote builder">
+  <figcaption>Fig 11 — New Quote: Basic Details + Hotels / Transport / Flights / Visa sections; right Summary = markup, GST, FOC, pricing strategy.</figcaption>
+</figure>
+
+<h3>Step order (follow aa rite)</h3>
+<ol>
+  <li><strong>Basic Details</strong> — Customer (ya pehla Customers ma add), Destinations chips, Start date, Adults / Children.</li>
+  <li><strong>Hotels</strong> — Add Hotel (room + nights + net). Optional: special inclusions (cake, dinner).</li>
+  <li><strong>Transports and Activities</strong> — Add cab/vehicle; tick “Same Cab Type for All”; sightseeing extras.</li>
+  <li><strong>Flight Details</strong> — Add from catalogue (demo).</li>
+  <li><strong>Visa Details</strong> — Tourist / E-visa / Business net per pax (intl).</li>
+  <li><strong>Other special services</strong> — custom lines.</li>
+  <li><strong>Internal comments</strong> — ops only (customer ne nathi dikhatu).</li>
+  <li><strong>Summary (right)</strong> — Pricing Strategy (Overall / Per-Person / …), FOC, Markup %, Tax on Cost+Markup or Only Markup, GST included, Remarks for customer (20+ chars), Valid days → <strong>Save &amp; Send Quote</strong>.</li>
+</ol>
+<table>
+  <thead><tr><th>Summary field</th><th>Meaning</th></tr></thead>
+  <tbody>
+    <tr><td>Total cost</td><td>Sum of all net (supplier) lines — customer ne nathi</td></tr>
+    <tr><td>Markup %</td><td>Profit; &lt;8% needs manager approval (demo confirm)</td></tr>
+    <tr><td>GST included</td><td>On = selling price ma 5% fold; Off = GST extra</td></tr>
+    <tr><td>Total FOC</td><td>Free pax — per-person divide ma exclude</td></tr>
+    <tr><td>Get Prices</td><td>Demo toast — real build ma supplier API</td></tr>
+  </tbody>
+</table>
+<div class="ok"><strong>After Send:</strong> Status = Quoted · Customer My Trips → Accept → Checkout. CRM history ma quote line add.</div>
+
+<!-- ===================== 8 CATALOGUE ===================== -->
+<div class="page-break"></div>
+<h2>8. Packages, Destinations, Pricing — catalogue entry</h2>
+<figure class="shot">
+  <img src="instruction-shots/13-crm-packages.jpg" alt="CRM packages">
+  <figcaption>Fig 12 — Packages list (Draft / Published). Open editor = 7 tabs.</figcaption>
+</figure>
+<table>
+  <thead><tr><th>Module</th><th>Kai enter karvu</th><th>Kem manage</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Packages · 7 tabs</strong></td><td>Basic (title, dest, tags, hero) · Itinerary days · Inclusions/policies · Fixed departures + seats · Seasonal pricing · Vehicles · Publish checklist</td><td>Draft → Publish → B2C/B2B ma live (demo JSON + localStorage overrides)</td></tr>
+    <tr><td>Destinations</td><td>Name, region, about, best time, images, SEO</td><td>Used in filters + destination pages</td></tr>
+    <tr><td>Vacation tags</td><td>FD, Honeymoon, Family…</td><td>Mega menu + package filters</td></tr>
+    <tr><td>Vehicles</td><td>Type, seats, rate/day, photo</td><td>Builder + package vehicle option</td></tr>
+    <tr><td>Pricing groups</td><td>B2C / Agent / Partner levels</td><td>Assign on Partner detail</td></tr>
+    <tr><td>Seasons</td><td>Date ranges + multipliers</td><td>Overlap = validation error state</td></tr>
+  </tbody>
+</table>
+<div class="path"><strong>F12:</strong> Packages → New / Edit → fill 7 tabs → Publish checklist → Preview → Publish.</div>
+
+<!-- ===================== 9 OPS ===================== -->
+<div class="page-break"></div>
+<h2>9. Bookings, Documents, Wallet — operations</h2>
+<figure class="shot">
+  <img src="instruction-shots/12-crm-bookings.jpg" alt="CRM bookings">
+  <figcaption>Fig 13 — Bookings list: channel / status / payment filters. Detail = travellers, services, docs, payment, supplier ref, timeline, amend/cancel, refund.</figcaption>
+</figure>
+<table>
+  <thead><tr><th>Screen</th><th>Entry</th><th>Management</th></tr></thead>
+  <tbody>
+    <tr><td>Bookings → Create</td><td>Employee creates for walk-in / phone</td><td>Status timeline through Confirmed / Completed</td></tr>
+    <tr><td>Documents queue</td><td>Customer / agent uploads passport etc.</td><td>Secure viewer (5:00 expiry + watermark) → Verify or Reject+reason → customer Action required</td></tr>
+    <tr><td>Wallet overview</td><td>—</td><td>Balances, top-ups, credit limits, manual adjustment (reason mandatory), ledger export</td></tr>
+    <tr><td>Tasks</td><td>New task drawer</td><td>List + drag board · To Do → In Progress → Done</td></tr>
+  </tbody>
+</table>
+<div class="path"><strong>F16 docs:</strong> Customer uploads on trip → CRM Documents → Reject → Customer sees Action required → re-upload → Verified.</div>
+
+<!-- ===================== 10 PARTNERS ===================== -->
+<h2>10. Agents &amp; Partners — approval &amp; credit</h2>
+<figure class="shot">
+  <img src="instruction-shots/14-crm-partners.jpg" alt="CRM partners">
+  <figcaption>Fig 14 — Partners tabs: Pending / Active / Suspended. Detail: approve/reject, pricing group, credit limit, activity.</figcaption>
+</figure>
+<table>
+  <thead><tr><th>Action</th><th>Where</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>Approve pending</td><td>Partner detail</td><td>B2B login enabled (pending@ becomes Active in demo)</td></tr>
+    <tr><td>Set pricing group</td><td>Partner detail</td><td>Net rates for that partner</td></tr>
+    <tr><td>Credit limit</td><td>Partner detail / Wallet</td><td>B2B checkout blocks if exceeded</td></tr>
+    <tr><td>Suspend</td><td>Partner detail</td><td>Cannot book</td></tr>
+  </tbody>
+</table>
+<div class="path"><strong>F14:</strong> Login pending@ → Awaiting approval screen → Admin Partners → Approve + pricing + credit → Partner can book.</div>
+
+<!-- ===================== 11 CONTENT ===================== -->
+<div class="page-break"></div>
+<h2>11. Website content &amp; promo lightbox</h2>
+<table>
+  <thead><tr><th>Edit in CRM</th><th>Shows on B2C</th></tr></thead>
+  <tbody>
+    <tr><td>Home sections / banners / headline</td><td>Home page (localStorage override)</td></tr>
+    <tr><td>Promo lightbox (dates, pages, frequency)</td><td>Once per session on selected pages</td></tr>
+    <tr><td>Static pages (About, FAQ, Terms…)</td><td>Matching B2C pages</td></tr>
+  </tbody>
+</table>
+<div class="path"><strong>F19:</strong> CRM Website content → change home headline → Publish → open B2C home (same browser) → text updates.</div>
+
+<!-- ===================== 12 STATUSES ===================== -->
+<h2>12. Status lifecycle cheat-sheet</h2>
+<table>
+  <thead><tr><th>Object</th><th>Statuses (exact demo labels)</th></tr></thead>
+  <tbody>
+    <tr><td>Booking</td><td>Draft → Payment pending → Paid → Supplier pending → Confirmed → Amendment requested / Cancel requested → Cancelled · Completed · Action required</td></tr>
+    <tr><td>Payment</td><td>Initiated · Pending · Success · Failed · Partially paid · Refunded · Partially refunded</td></tr>
+    <tr><td>Lead</td><td>New · Contacted · Quoted · Follow-up · Won · Lost</td></tr>
+    <tr><td>Custom package</td><td>Requested · In review · Quoted · Accepted · Booked · Rejected · Expired</td></tr>
+    <tr><td>Task</td><td>To Do · In Progress · On Hold · Completed</td></tr>
+    <tr><td>B2B account</td><td>Pending approval · Active · Rejected · Suspended</td></tr>
+    <tr><td>Document</td><td>Uploaded · Under review · Verified · Rejected–re-upload</td></tr>
+  </tbody>
+</table>
+
+<!-- ===================== 13 MATRIX ===================== -->
+<h2>13. Who creates / who sees (cross-app)</h2>
+<table>
+  <thead><tr><th>Created in</th><th>Appears in</th></tr></thead>
+  <tbody>
+    <tr><td>B2C Enquiry</td><td>CRM Leads</td></tr>
+    <tr><td>B2C / B2B Booking</td><td>CRM Bookings + Customer/Partner history + My Trips / B2B history</td></tr>
+    <tr><td>CRM Quote send</td><td>B2C My Trips → Custom plans</td></tr>
+    <tr><td>Customer doc upload</td><td>CRM Documents queue</td></tr>
+    <tr><td>CRM partner Approve</td><td>B2B can login &amp; book</td></tr>
+    <tr><td>CRM content Publish</td><td>B2C home / lightbox</td></tr>
+    <tr><td>B2B enquiry</td><td>CRM notification + lead note</td></tr>
+  </tbody>
+</table>
+
+<!-- ===================== 14 TIPS ===================== -->
+<div class="page-break"></div>
+<h2>14. Reset demo data &amp; tips</h2>
+<ul>
+  <li><strong>Demo guide</strong> (compass button, bottom-right) — jump flows F1–F19, one-click role switch.</li>
+  <li><strong>Reset demo data</strong> — footer / demo guide; clears all <code>tcv_*</code> localStorage keys.</li>
+  <li>Open via static server (<code>npx serve .</code> / Live Server) — <code>file://</code> also works with components bundle fallback.</li>
+  <li>No real Razorpay / TBO / SMS — Success/Failed buttons simulate payment.</li>
+  <li>Yellow <strong>ADDON</strong> CRM items = Sembark-inspired extras (client approve to keep in real build).</li>
+</ul>
+<div class="note">
+  <strong>Client training tip:</strong> Ek browser ma pehla Reset → Customer book (F1) → Ops verify docs → Sales quote (F11) → Agent wallet book (F7). Shared data joi ne “ek platform” feel thatu.
+</div>
+
+<div class="footer-note">
+  24 Carat Vacations — Instruction Manual · Screenshots from static prototype · Design &amp; Development by
+  <a href="https://www.letvarsolution.com/" rel="noopener">Letvar Solution</a> ·
+  Source HTML: <code>docs/instruction-manual.html</code> · PDF: <code>docs/24Carat-Instruction-Manual.pdf</code>
+</div>
+
+</body>
+</html>

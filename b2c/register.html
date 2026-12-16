@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Create your account | 24 Carat Vacations</title>
+  <meta name="description" content="Create a free 24 Carat Vacations account to book faster and track every trip.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B4668">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/layouts/auth.css">
+  <link rel="stylesheet" href="../assets/css/pages/account.css">
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="register">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main class="auth" id="main">
+    <section class="auth__visual" aria-hidden="true">
+      <img src="../assets/images/banners/auth-tropical-beach-palms-1920.webp" srcset="../assets/images/banners/auth-tropical-beach-palms-960.webp 960w, ../assets/images/banners/auth-tropical-beach-palms-1920.webp 1920w" sizes="50vw" width="1920" height="1080" alt="">
+      <div class="auth__quote"><h2>Plan less. Travel more.</h2><p>Join 40,000+ travellers who book with 24 Carat.</p><ul class="auth__perks" role="list"><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-shield-check"></use></svg> IATA-accredited since 2011</li><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-star"></use></svg> 4.8 on Google · 1,240 reviews</li><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-headset"></use></svg> 24×7 on-trip support</li></ul></div>
+    </section>
+    <section class="auth__panel">
+      <div class="auth__card">
+        <a class="brand" href="index.html"><img src="../logo.png" width="564" height="322" alt="24 Carat Vacations — home"></a>
+
+        <div data-state="form"><h1 class="h2">Create your account</h1><p class="text-muted">Free forever. Takes 30 seconds.</p>
+        <form class="stack" data-validate data-register novalidate>
+          <div class="field"><label class="field__label" for="r-name">Full name</label><input class="input" id="r-name" name="name" required autocomplete="name" placeholder="As on your ID" minlength="3"></div>
+          <div class="form-grid"><div class="field"><label class="field__label" for="r-email">Email</label><input class="input" id="r-email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label class="field__label" for="r-phone">Mobile</label><input class="input" id="r-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+91 98XXX XXXXX"></div></div>
+          <div class="field"><label class="field__label" for="r-pass">Password</label><div class="input-group pw"><input class="input" id="r-pass" name="password" type="password" required autocomplete="new-password" minlength="8" data-rule="strong"><button class="pw__toggle" type="button" data-pw-toggle aria-label="Show password"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-eye"></use></svg></button></div></div>
+          <div class="pw-meter" data-pw-meter aria-live="polite"><span></span><span></span><span></span><span></span><small>Use 8+ characters with a number and a symbol</small></div>
+          <div class="field"><label class="field__label" for="r-pass2">Confirm password</label><div class="input-group pw"><input class="input" id="r-pass2" name="password2" type="password" required autocomplete="new-password" data-match="password"><button class="pw__toggle" type="button" data-pw-toggle aria-label="Show password"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-eye"></use></svg></button></div></div>
+          <label class="check field"><input type="checkbox" name="terms" required> <span>I agree to the <a class="link" href="terms.html" target="_blank">terms</a> and <a class="link" href="privacy.html" target="_blank">privacy policy</a></span></label>
+          <label class="check"><input type="checkbox" name="offers" checked> Send me deals and fixed-departure alerts</label>
+          <div class="alert alert--danger" data-reg-err role="alert" hidden></div>
+          <button class="btn btn--accent btn--block btn--lg" type="submit"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-user-plus"></use></svg> Create account</button>
+        </form>
+        <p class="text-center text-sm">Already have an account? <a class="link" href="login.html" data-keep-next>Log in</a></p></div>
+        <div data-state="sent" hidden class="auth-state"><span class="auth-state__icon"><svg class="icon icon--xl" aria-hidden="true"><use href="#i-mail-check"></use></svg></span><h2 class="h2 h1">Check your email</h2><p>We sent a verification link to <strong data-sent-to></strong>. Click it to activate your account.</p>
+          <div class="mail-mock" aria-label="Demo inbox"><p class="mail-mock__from"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-mail"></use></svg> 24 Carat Vacations · <small>just now</small></p><strong>Verify your email to start booking</strong><p class="text-sm text-muted">Hi <span data-sent-name></span>, confirm your email to activate your account. This link expires in 24 hours.</p><button class="btn btn--accent" type="button" data-verify><svg class="icon icon--sm" aria-hidden="true"><use href="#i-badge-check"></use></svg> Verify my email (demo)</button></div>
+          <p class="text-sm text-muted">Didn’t get it? <button class="link" type="button" data-resend>Resend</button> <span data-resend-timer></span> · <button class="link" type="button" data-change-email>Use a different email</button></p></div>
+        <div data-state="welcome" hidden class="auth-state"><span class="auth-state__icon auth-state__icon--ok"><svg class="icon icon--xl" aria-hidden="true"><use href="#i-party-popper"></use></svg></span><h2 class="h2 h1">Welcome aboard, <span data-welcome-name></span>!</h2><p>Your account is verified. Here’s a little something for your first trip:</p>
+          <div class="coupon-ticket"><span><svg class="icon " aria-hidden="true"><use href="#i-ticket"></use></svg></span><div><strong>FIRSTTRIP</strong><small>5% off your first booking (up to ₹5,000)</small></div><button class="btn btn--outline btn--sm" type="button" data-copy-code>Copy</button></div>
+          <div class="cluster"><a class="btn btn--accent" href="packages.html" data-welcome-next>Start exploring</a><a class="btn btn--outline" href="account/profile.html">Complete profile</a></div></div>
+        <p class="auth__foot"><a href="index.html"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-left"></use></svg> Back to website</a> · <a href="../b2b/login.html">Partner login</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/pages/auth.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

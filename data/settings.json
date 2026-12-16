@@ -1,0 +1,29 @@
+{
+  "company": {
+    "name": "24 Carat Vacations",
+    "legalName": "24 Carat Vacations Pvt Ltd",
+    "gstin": "24AAFCT2412C1Z9",
+    "phone": "+91 98250 24024",
+    "whatsapp": "+91 98250 24024",
+    "email": "hello@24caratvacations.com",
+    "address": "402, Shivalik Plaza, Ambawadi, Ahmedabad, Gujarat 380015"
+  },
+  "gst": {
+    "packages": 5,
+    "services": 18
+  },
+  "integrations": [
+    {
+      "name": "Payment gateway (Razorpay-style)",
+      "status": "Test mode"
+    },
+    {
+      "name": "Supplier API (TBO / TripJack)",
+      "status": "Pending decision"
+    },
+    {
+      "name": "Google Reviews",
+      "status": "Static JSON"
+    }
+  ]
+}

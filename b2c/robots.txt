@@ -1,0 +1,7 @@
+# Production: serve from the site root. B2B portal and CRM are never indexed.
+User-agent: *
+Allow: /
+Disallow: /b2b/
+Disallow: /crm/
+Disallow: /account/
+Sitemap: https://24caratvacations.com/sitemap.xml

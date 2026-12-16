@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pay securely — Test gateway | 24 Carat Vacations</title>
+  <meta name="description" content="Demo payment gateway for 24 Carat Vacations.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B4668">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/pages/discovery.css">
+  <link rel="stylesheet" href="../assets/css/pages/booking.css">
+</head>
+<body class="theme-b2c gw-body" data-app="b2c" data-nav="payment" data-bare>
+  <main id="main" class="gw" data-gw>
+    <div class="gw__side">
+      <div class="gw__brand"><img src="../logo.png" alt="" width="44" height="44"><div><strong>24 Carat Vacations</strong><small>Ahmedabad · Trusted business</small></div></div>
+      <div class="gw__amt"><small>Amount payable</small><strong data-gw-amt>₹0</strong></div>
+      <div class="gw__items" data-gw-items></div>
+      <p class="gw__timer"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock"></use></svg> Session expires in <b data-gw-timer>10:00</b></p>
+      <p class="gw__secure"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-shield-check"></use></svg> Secured by PaySecure (demo) · PCI-DSS</p>
+    </div>
+    <div class="gw__main">
+      <h1 class="h4 m-0">Choose a payment method</h1>
+      <p class="gw__test"><span class="badge badge--warning">Test mode</span> No real money moves. Use the demo buttons below or pay to simulate success.</p>
+      <div class="tabs tabs--pill" data-tabs>
+        <div class="tabs__list gw-methods" role="tablist" aria-label="Payment methods">
+          <button class="tabs__tab" role="tab" id="t-upi" aria-controls="p-upi" aria-selected="true" data-tab="upi"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-smartphone"></use></svg> UPI</button>
+          <button class="tabs__tab" role="tab" id="t-card" aria-controls="p-card" aria-selected="false" data-tab="card"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-credit-card"></use></svg> Card</button>
+          <button class="tabs__tab" role="tab" id="t-nb" aria-controls="p-nb" aria-selected="false" data-tab="netbanking"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-landmark"></use></svg> Net banking</button>
+        </div>
+        <div class="tabs__panel gw-panel" role="tabpanel" id="p-upi" aria-labelledby="t-upi">
+          <div class="qr"><svg viewBox="0 0 29 29" role="img" aria-label="Demo UPI QR code" data-qr></svg><div class="stack"><strong>Scan with any UPI app</strong><p class="text-sm text-muted m-0">or pay to UPI ID below</p><div class="upi-apps"><span>GPay</span><span>PhonePe</span><span>Paytm</span><span>BHIM</span></div></div></div>
+          <form class="stack" data-gw-form="upi" novalidate><div class="field"><label class="field__label" for="gw-vpa">UPI ID</label><input class="input" id="gw-vpa" name="vpa" placeholder="yourname@okhdfc" autocomplete="off" required pattern="[\w.\-]{2,}@[a-zA-Z]{2,}" data-msg="Enter a valid UPI ID, e.g. riya@okhdfc"></div><button class="btn btn--accent btn--block btn--lg" type="submit" data-pay-btn>Verify &amp; pay</button></form>
+        </div>
+        <div class="tabs__panel gw-panel" role="tabpanel" id="p-card" aria-labelledby="t-card" hidden>
+          <form class="stack" data-gw-form="card" novalidate>
+            <div class="field"><label class="field__label" for="gw-cn">Card number</label><div class="input-group"><input class="input" id="gw-cn" name="number" inputmode="numeric" autocomplete="cc-number" placeholder="4111 1111 1111 1111" required data-msg="Enter a 16-digit card number"><span class="card-brand" data-card-brand></span></div></div>
+            <div class="form-grid"><div class="field"><label class="field__label" for="gw-exp">Expiry</label><input class="input" id="gw-exp" name="exp" placeholder="MM / YY" inputmode="numeric" autocomplete="cc-exp" required pattern="(0[1-9]|1[0-2]) ?/ ?\d{2}" data-msg="Use MM / YY"></div><div class="field"><label class="field__label" for="gw-cvv">CVV</label><input class="input" id="gw-cvv" name="cvv" type="password" inputmode="numeric" autocomplete="cc-csc" maxlength="4" placeholder="•••" required pattern="\d{3,4}" data-msg="3 or 4 digits"></div></div>
+            <div class="field"><label class="field__label" for="gw-name">Name on card</label><input class="input" id="gw-name" name="cname" autocomplete="cc-name" required data-msg="Enter the name on your card"></div>
+            <label class="check"><input type="checkbox" name="save"> Save this card securely for faster checkout</label>
+            <button class="btn btn--accent btn--block btn--lg" type="submit" data-pay-btn>Pay now</button>
+          </form>
+        </div>
+        <div class="tabs__panel gw-panel" role="tabpanel" id="p-nb" aria-labelledby="t-nb" hidden>
+          <form class="stack" data-gw-form="netbanking" novalidate>
+            <fieldset><legend class="field__label">Popular banks</legend><div class="banks"><label><input type="radio" name="bank" value="SBI" checked><b>SB</b>State Bank</label><label><input type="radio" name="bank" value="HDFC" ><b>HD</b>HDFC Bank</label><label><input type="radio" name="bank" value="ICICI" ><b>IC</b>ICICI Bank</label><label><input type="radio" name="bank" value="AXIS" ><b>AX</b>Axis Bank</label><label><input type="radio" name="bank" value="KOTAK" ><b>KO</b>Kotak</label><label><input type="radio" name="bank" value="YES" ><b>YE</b>Yes Bank</label></div></fieldset>
+            <button class="btn btn--accent btn--block btn--lg" type="submit" data-pay-btn>Continue to bank</button>
+          </form>
+        </div>
+      </div>
+      <div class="gw-demo"><p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-flask-conical"></use></svg> Demo controls — simulate the bank's response</p><div><button class="btn btn--success btn--sm" type="button" data-sim="success"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-circle-check"></use></svg> Success</button><button class="btn btn--danger btn--sm" type="button" data-sim="failed"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-x-circle"></use></svg> Failed</button><button class="btn btn--outline btn--sm" type="button" data-sim="pending"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-hourglass"></use></svg> Pending</button></div></div>
+      <div class="gw__foot"><span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-lock"></use></svg> Booking <b data-gw-ref></b></span><button type="button" data-gw-cancel>Cancel payment</button></div>
+    </div>
+  </main>
+  <div class="demo-ribbon" aria-hidden="true">Demo mode</div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/site-header.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/modules/trip.js" defer></script>
+  <script src="../assets/js/pages/payment.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

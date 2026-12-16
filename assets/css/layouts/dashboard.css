@@ -1,0 +1,60 @@
+/* Dashboard shell — shared by B2B and CRM. Theme sets --sidebar-* tokens. */
+.app{display:grid;grid-template-columns:var(--sidebar-w) 1fr;min-height:100vh;transition:grid-template-columns var(--dur-3) var(--ease-out)}
+.app.is-collapsed{grid-template-columns:var(--sidebar-w-collapsed) 1fr}
+.sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;background:var(--sidebar-bg);color:var(--sidebar-fg);border-right:1px solid var(--sidebar-line);overflow:hidden}
+.sidebar__brand{display:flex;align-items:center;gap:var(--sp-3);height:var(--topbar-h);padding:0 var(--sp-5);border-bottom:1px solid var(--sidebar-line)}
+.sidebar__brand img{height:36px;width:auto}
+.sidebar__brand-chip{display:grid;place-items:center;padding:4px 6px;border-radius:var(--r-sm);background:var(--white)}
+.sidebar__nav{flex:1;overflow-y:auto;padding:var(--sp-4) var(--sp-3);display:grid;align-content:start;gap:2px;scrollbar-width:thin}
+.sidebar__group{margin:var(--sp-4) var(--sp-3) var(--sp-2);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+.sidebar__link{display:flex;align-items:center;gap:var(--sp-3);min-height:42px;padding:0 var(--sp-3);border-radius:var(--r-sm);font-size:var(--fs-sm);font-weight:500;white-space:nowrap;transition:background-color var(--dur-1),color var(--dur-1)}
+.sidebar__link:hover{background:var(--sidebar-active-bg);color:var(--sidebar-active-fg)}
+.sidebar__link[aria-current="page"]{background:var(--sidebar-active-bg);color:var(--sidebar-active-fg);font-weight:600;box-shadow:inset 3px 0 0 var(--brand-gold)}
+.sidebar__link .badge{margin-left:auto}
+.sidebar__foot{padding:var(--sp-4);border-top:1px solid var(--sidebar-line);font-size:var(--fs-xs);display:grid;gap:var(--sp-3)}
+.sidebar__who{margin:0;display:grid;gap:2px;line-height:1.35;opacity:.85}
+.sidebar__who span{opacity:.7;text-transform:capitalize}
+.sidebar__logout{
+  display:flex;align-items:center;gap:var(--sp-3);width:100%;min-height:40px;padding:0 var(--sp-3);
+  border-radius:var(--r-sm);border:1px solid var(--sidebar-line);background:transparent;
+  color:inherit;font:inherit;font-size:var(--fs-sm);font-weight:600;cursor:pointer;
+  transition:background-color var(--dur-1),border-color var(--dur-1),color var(--dur-1);
+}
+.sidebar__logout:hover{background:var(--sidebar-active-bg);border-color:transparent;color:var(--brand-gold)}
+.sidebar__logout .icon{flex:none}
+.app.is-collapsed .sidebar__label,.app.is-collapsed .sidebar__group,.app.is-collapsed .sidebar__link .badge,.app.is-collapsed .sidebar__who{display:none}
+.app.is-collapsed .sidebar__link,.app.is-collapsed .sidebar__logout{justify-content:center}
+.app.is-collapsed .sidebar__foot{padding:var(--sp-3)}
+.main{min-width:0;display:flex;flex-direction:column}
+.topbar{position:sticky;top:0;z-index:var(--z-header);height:var(--topbar-h);display:flex;align-items:center;gap:var(--sp-3);padding:0 var(--sp-5);background:var(--white-92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-2)}
+.topbar__search{flex:1;max-width:440px}
+.topbar__actions{margin-left:auto;display:flex;align-items:center;gap:var(--sp-2)}
+.topbar__user{gap:8px;padding:4px 8px 4px 4px;border-radius:var(--r-pill);border:1px solid var(--line-2);background:var(--surface)}
+.topbar__user:hover{border-color:var(--brand-navy-100);background:var(--surface-2)}
+.topbar__chev{color:var(--ink-3)}
+.topbar__who{display:grid;gap:2px;padding:4px 12px 8px;margin:0;font-size:var(--fs-sm);color:var(--ink-2)}
+.topbar__who span{font-size:var(--fs-xs);color:var(--ink-3)}
+.topbar__logout{color:var(--danger-ink);border-color:transparent}
+.topbar__logout:hover{background:var(--danger-50);color:var(--danger-ink);border-color:transparent}
+.page{padding:var(--sp-5) clamp(16px,2.5vw,32px) var(--sp-7);display:grid;gap:var(--sp-5);align-content:start}
+.page>*{min-width:0}
+.page-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:var(--sp-4)}
+.page-head h1{font-size:var(--fs-xl)}
+.page-head__actions{display:flex;gap:var(--sp-2);flex-wrap:wrap}
+.app-footer{margin-top:auto;padding:var(--sp-4) var(--sp-5);display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--sp-3);font-size:var(--fs-xs);color:var(--color-muted);border-top:1px solid var(--line-2)}
+.app-footer a{color:var(--color-primary);font-weight:600}
+@media (max-width:1023px){
+  .app,.app.is-collapsed{grid-template-columns:1fr}
+  .sidebar{position:fixed;left:0;z-index:var(--z-drawer);width:var(--sidebar-w);transform:translateX(-100%);transition:transform var(--dur-3) var(--ease-out)}
+  .app.is-nav-open .sidebar{transform:none;box-shadow:var(--sh-lg)}
+}
+@media (max-width:600px){
+  .topbar__user .text-sm,
+  .topbar__user .topbar__chev{display:none}
+  .topbar__logout span{display:none}
+  .topbar__logout{min-width:40px;padding-inline:10px}
+}
+
+/* One rhythm: sections inside a dashboard page are spaced by the page gap only, never by extra utility margins */
+.page > :is(.mt-1,.mt-2,.mt-3,.mt-4,.mt-5,.mt-6,.mt-7,.mt-8){margin-top:0}
+.page > :is(.pager,.dash-grid,.b2b-grid){margin-top:0}

@@ -1,0 +1,90 @@
+<!-- B2C footer (Phase 11 creative): route line + plane, newsletter, destination quick links, trust badges, giant wordmark. -->
+<footer class="site-footer">
+  <div class="site-footer__route" aria-hidden="true">
+    <svg class="site-footer__route-svg" viewBox="0 0 1200 120" preserveAspectRatio="none" focusable="false">
+      <path id="footer-route" d="M0 92 C 200 18, 380 112, 600 54 S 1000 4, 1200 60" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+      <!-- Plane lives in the SVG so it rides the same path geometry at every viewport width -->
+      <g class="site-footer__plane">
+        <g transform="rotate(45)">
+          <use href="#i-plane" width="32" height="32" x="-16" y="-16"/>
+        </g>
+      </g>
+    </svg>
+    <span class="site-footer__stop site-footer__stop--a">Ahmedabad</span><span class="site-footer__stop site-footer__stop--b">Bali</span><span class="site-footer__stop site-footer__stop--c">Dubai</span>
+  </div>
+  <div class="container">
+    <div class="site-footer__news">
+      <div>
+        <p class="eyebrow">Travel letters</p>
+        <h2 class="mt-2">Get handpicked deals &amp; fixed-departure alerts</h2>
+        <p class="mt-2">One email a fortnight. No spam, unsubscribe anytime.</p>
+      </div>
+      <form class="news-form" data-validate data-newsletter novalidate>
+        <div class="field"><label class="sr-only" for="news-email-f">Email address</label><input class="input" id="news-email-f" name="email" type="email" required placeholder="Your email address" autocomplete="email"></div>
+        <button class="btn btn--accent" type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="{{root}}logo.png" width="564" height="322" alt="24 Carat Vacations" loading="lazy">
+        <p>Handcrafted holidays across India and the world since 2012 — flights, stays and memories, all in one place.</p>
+        <div class="site-footer__pay" aria-label="Payment options"><span>UPI</span><span>Visa</span><span>Mastercard</span><span>RuPay</span><span>Net banking</span><span>EMI</span></div>
+      </div>
+      <div><h3>Holidays</h3><ul role="list">
+        <li><a href="{{root}}b2c/packages.html?tag=FD">Fixed departures</a></li>
+        <li><a href="{{root}}b2c/packages.html?tag=HONEYMOON">Honeymoon packages</a></li>
+        <li><a href="{{root}}b2c/packages.html?tag=FAMILY">Family holidays</a></li>
+        <li><a href="{{root}}b2c/destinations.html">All destinations</a></li>
+        <li><a href="{{root}}b2c/build-your-trip.html">Build your trip</a></li>
+      </ul></div>
+      <div><h3>Company</h3><ul role="list">
+        <li><a href="{{root}}b2c/about.html">About us</a></li>
+        <li><a href="{{root}}b2c/faq.html">FAQ</a></li>
+        <li><a href="{{root}}b2c/contact.html">Contact</a></li>
+        <li><a href="{{root}}b2b/register.html">Become a partner</a></li>
+        <li><a href="{{root}}b2c/account/trips.html">Manage my trip</a></li>
+      </ul></div>
+      <div><h3>Reach us</h3><ul role="list" class="site-footer__contact">
+        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+919825024024">+91 98250 24024</a></li>
+        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle"></use></svg><a href="https://wa.me/919825024024" target="_blank" rel="noopener">WhatsApp us</a></li>
+        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-mail"></use></svg><a href="mailto:hello@24caratvacations.com">hello@24caratvacations.com</a></li>
+        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map-pin"></use></svg><span>402, Shivalik Plaza, Ambawadi, Ahmedabad 380015</span></li>
+      </ul></div>
+    </div>
+    <div class="site-footer__dest" aria-label="Popular destinations">
+      <h3>Popular destinations</h3>
+      <ul role="list">
+        <li><a href="{{root}}b2c/destination.html?id=bali">Bali</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=dubai">Dubai</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=maldives">Maldives</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=thailand">Thailand</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=singapore">Singapore</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=kashmir">Kashmir</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=kerala">Kerala</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=goa">Goa</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=rajasthan">Rajasthan</a></li>
+        <li><a href="{{root}}b2c/destination.html?id=europe">Europe</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__band">
+      <ul class="site-footer__trust" role="list" aria-label="Why travellers trust us">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"></use></svg><span><strong>Secure payments</strong>256-bit encrypted</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-headphones"></use></svg><span><strong>24×7 trip support</strong>Call or WhatsApp</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span><strong>4.8★ on Google</strong>1,240 reviews</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-badge-check"></use></svg><span><strong>Since 2012</strong>25,000+ travellers</span></li>
+      </ul>
+      <a class="site-footer__wa" href="https://wa.me/919825024024?text=Hi%2024%20Carat%2C%20I%27d%20like%20help%20planning%20a%20trip" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-message-circle"></use></svg>Plan my trip on WhatsApp</a>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="site-footer__legal">
+        <span>© 2026 24 Carat Vacations Pvt Ltd</span>
+        <a href="{{root}}b2c/terms.html">Terms</a>
+        <a href="{{root}}b2c/privacy.html">Privacy</a>
+        <a href="{{root}}b2c/cancellation.html">Cancellation policy</a>
+        <button type="button" class="link" data-reset-demo>Reset demo data</button>
+      </div>
+      <span class="credit">Design &amp; Development by <a href="https://www.letvarsolution.com/" target="_blank" rel="noopener">Letvar Solution</a></span>
+    </div>
+  </div>
+  <div class="site-footer__mark" aria-hidden="true">24 CARAT</div>
+</footer>

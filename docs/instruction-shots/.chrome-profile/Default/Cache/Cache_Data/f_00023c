@@ -1,0 +1,3851 @@
+[
+  {
+    "id": "TCV-10452",
+    "channel": "B2C",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "type": "package",
+    "packageId": "PKG-1001",
+    "title": "Bali Bliss Honeymoon",
+    "image": "assets/images/packages/bali-rice-terraces",
+    "travelOffset": 18,
+    "nights": 6,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 123898,
+    "paid": 123898,
+    "due": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -20,
+    "method": "UPI",
+    "supplierRef": "TBO-BL-77821",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Bliss Honeymoon · 6N/7D",
+        "detail": "2 adults × ₹58,999",
+        "amount": 117998
+      }
+    ],
+    "gst": 5900,
+    "tcs": 0,
+    "discount": 0,
+    "travellers": [
+      {
+        "title": "Ms",
+        "first": "Riya",
+        "last": "Sharma",
+        "dob": "1994-03-12",
+        "type": "adult",
+        "passport": "Z4821937",
+        "expiry": "2031-05-20"
+      },
+      {
+        "title": "Mr",
+        "first": "Arjun",
+        "last": "Sharma",
+        "dob": "1992-07-08",
+        "type": "adult",
+        "passport": "Z5530184",
+        "expiry": "2030-11-02"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_Q8KX2M1R4T",
+        "atOffset": -20,
+        "amount": 30975,
+        "method": "UPI",
+        "status": "Success"
+      },
+      {
+        "id": "pay_Q9AB7C2D1E",
+        "atOffset": -3,
+        "amount": 92923,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -20,
+        "status": "Draft",
+        "note": "Booking created on website"
+      },
+      {
+        "atOffset": -20,
+        "status": "Partially paid",
+        "note": "₹30,975 advance received"
+      },
+      {
+        "atOffset": -19,
+        "status": "Supplier pending",
+        "note": "Villa and transfers requested"
+      },
+      {
+        "atOffset": -18,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-BL-77821"
+      },
+      {
+        "atOffset": -3,
+        "status": "Paid",
+        "note": "Balance ₹92,923 received"
+      }
+    ],
+    "owner": "U-007"
+  },
+  {
+    "id": "TCV-10466",
+    "channel": "B2C",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "type": "package",
+    "packageId": "PKG-1006",
+    "title": "Kashmir — Paradise on Earth",
+    "image": "assets/images/destinations/kashmir-dal-lake-houseboats",
+    "travelOffset": 64,
+    "nights": 5,
+    "pax": {
+      "adults": 2,
+      "children": 1
+    },
+    "amount": 65203,
+    "paid": 16700,
+    "due": 48503,
+    "status": "Confirmed",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -5,
+    "method": "Gateway",
+    "supplierRef": "TBO-KS-80244",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Kashmir — Paradise on Earth · 5N/6D",
+        "detail": "2 adults × ₹22,999",
+        "amount": 45998
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹16,100",
+        "amount": 16100
+      }
+    ],
+    "gst": 3105,
+    "tcs": 0,
+    "discount": 0,
+    "travellers": [
+      {
+        "title": "Ms",
+        "first": "Riya",
+        "last": "Sharma",
+        "dob": "1994-03-12",
+        "type": "adult",
+        "passport": "Z4821937",
+        "expiry": "2031-05-20"
+      },
+      {
+        "title": "Mr",
+        "first": "Arjun",
+        "last": "Sharma",
+        "dob": "1992-07-08",
+        "type": "adult",
+        "passport": "Z5530184",
+        "expiry": "2030-11-02"
+      },
+      {
+        "title": "Master",
+        "first": "Aarav",
+        "last": "Sharma",
+        "dob": "2017-09-21",
+        "type": "child",
+        "passport": "Z7702615",
+        "expiry": "2029-02-14"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_R2LM8N4P0Q",
+        "atOffset": -5,
+        "amount": 16700,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -5,
+        "status": "Draft",
+        "note": "Booking created on website"
+      },
+      {
+        "atOffset": -5,
+        "status": "Partially paid",
+        "note": "25% advance received"
+      },
+      {
+        "atOffset": -4,
+        "status": "Supplier pending",
+        "note": "Houseboat + hotel requested"
+      },
+      {
+        "atOffset": -3,
+        "status": "Confirmed",
+        "note": "Confirmed · TBO-KS-80244"
+      }
+    ],
+    "owner": "U-007"
+  },
+  {
+    "id": "TCV-10474",
+    "channel": "B2C",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "type": "package",
+    "packageId": "PKG-1005",
+    "title": "Singapore & Malaysia Family Combo",
+    "image": "assets/images/destinations/singapore-marina-bay",
+    "travelOffset": 40,
+    "nights": 7,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 187423,
+    "paid": 187423,
+    "due": 0,
+    "status": "Action required",
+    "paymentStatus": "Success",
+    "createdOffset": -9,
+    "method": "Gateway",
+    "supplierRef": "TBO-SG-81102",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Singapore & Malaysia Family Combo · 7N/8D",
+        "detail": "2 adults × ₹84,999",
+        "amount": 169998
+      }
+    ],
+    "gst": 8500,
+    "tcs": 8925,
+    "discount": 0,
+    "travellers": [
+      {
+        "title": "Ms",
+        "first": "Riya",
+        "last": "Sharma",
+        "dob": "1994-03-12",
+        "type": "adult",
+        "passport": "Z4821937",
+        "expiry": "2031-05-20"
+      },
+      {
+        "title": "Mr",
+        "first": "Arjun",
+        "last": "Sharma",
+        "dob": "1992-07-08",
+        "type": "adult",
+        "passport": "Z5530184",
+        "expiry": "2030-11-02"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_R5TU1V9W3X",
+        "atOffset": -9,
+        "amount": 187423,
+        "method": "Net banking",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -9,
+        "status": "Draft",
+        "note": "Booking created on website"
+      },
+      {
+        "atOffset": -9,
+        "status": "Paid",
+        "note": "Full payment received"
+      },
+      {
+        "atOffset": -8,
+        "status": "Supplier pending",
+        "note": "Hotels and Genting transfer requested"
+      },
+      {
+        "atOffset": -7,
+        "status": "Confirmed",
+        "note": "Confirmed · TBO-SG-81102"
+      },
+      {
+        "atOffset": -2,
+        "status": "Action required",
+        "note": "Passport scan for Arjun is blurry — please re-upload"
+      }
+    ],
+    "actionNote": "Re-upload Arjun Sharma’s passport (photo page was unreadable).",
+    "owner": "U-007"
+  },
+  {
+    "id": "TCV-10431",
+    "channel": "B2C",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "type": "package",
+    "packageId": "PKG-1007",
+    "title": "Kerala Backwaters & Hills",
+    "image": "assets/images/packages/kerala-houseboat-boatman",
+    "travelOffset": -95,
+    "nights": 5,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 41998,
+    "paid": 41998,
+    "due": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -140,
+    "method": "Gateway",
+    "supplierRef": "TBO-KL-70122",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Kerala Backwaters & Hills · 5N/6D",
+        "detail": "2 adults × ₹19,999",
+        "amount": 39998
+      }
+    ],
+    "gst": 2000,
+    "tcs": 0,
+    "discount": 0,
+    "travellers": [
+      {
+        "title": "Ms",
+        "first": "Riya",
+        "last": "Sharma",
+        "dob": "1994-03-12",
+        "type": "adult",
+        "passport": "Z4821937",
+        "expiry": "2031-05-20"
+      },
+      {
+        "title": "Mr",
+        "first": "Arjun",
+        "last": "Sharma",
+        "dob": "1992-07-08",
+        "type": "adult",
+        "passport": "Z5530184",
+        "expiry": "2030-11-02"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_N4QR8S2T6U",
+        "atOffset": -140,
+        "amount": 41998,
+        "method": "UPI",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -140,
+        "status": "Draft",
+        "note": "Booking created on website"
+      },
+      {
+        "atOffset": -140,
+        "status": "Paid",
+        "note": "Full payment received"
+      },
+      {
+        "atOffset": -139,
+        "status": "Confirmed",
+        "note": "Confirmed · TBO-KL-70122"
+      },
+      {
+        "atOffset": -90,
+        "status": "Completed",
+        "note": "Trip completed · ₹1,500 cashback added to wallet"
+      }
+    ],
+    "reviewed": true,
+    "owner": "U-007"
+  },
+  {
+    "id": "TCV-10398",
+    "channel": "B2C",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "type": "package",
+    "packageId": "PKG-1017",
+    "title": "Dubai Desert & Marina",
+    "image": "assets/images/packages/dubai-marina-camels",
+    "travelOffset": -210,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 81583,
+    "paid": 81583,
+    "due": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -260,
+    "method": "Gateway",
+    "supplierRef": "TBO-DX-66410",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Dubai Desert & Marina · 4N/5D",
+        "detail": "2 adults × ₹36,999",
+        "amount": 73998
+      }
+    ],
+    "gst": 3700,
+    "tcs": 3885,
+    "discount": 0,
+    "travellers": [
+      {
+        "title": "Ms",
+        "first": "Riya",
+        "last": "Sharma",
+        "dob": "1994-03-12",
+        "type": "adult",
+        "passport": "Z4821937",
+        "expiry": "2031-05-20"
+      },
+      {
+        "title": "Mr",
+        "first": "Arjun",
+        "last": "Sharma",
+        "dob": "1992-07-08",
+        "type": "adult",
+        "passport": "Z5530184",
+        "expiry": "2030-11-02"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_K1LM5N9P3Q",
+        "atOffset": -260,
+        "amount": 81583,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -260,
+        "status": "Draft",
+        "note": "Booking created on website"
+      },
+      {
+        "atOffset": -260,
+        "status": "Paid",
+        "note": "Full payment received"
+      },
+      {
+        "atOffset": -259,
+        "status": "Confirmed",
+        "note": "Confirmed · TBO-DX-66410"
+      },
+      {
+        "atOffset": -206,
+        "status": "Completed",
+        "note": "Trip completed"
+      }
+    ],
+    "reviewed": false,
+    "owner": "U-007"
+  },
+  {
+    "id": "TCV-10447",
+    "channel": "B2C",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "type": "package",
+    "packageId": "PKG-1030",
+    "title": "Goa Luxury Villa Stay",
+    "image": "assets/images/destinations/goa-palm-beach",
+    "travelOffset": 10,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 60898,
+    "paid": 60898,
+    "due": 0,
+    "status": "Cancelled",
+    "paymentStatus": "Partially refunded",
+    "createdOffset": -30,
+    "method": "Gateway",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Luxury Villa Stay · 4N/5D",
+        "detail": "2 adults × ₹28,999",
+        "amount": 57998
+      }
+    ],
+    "gst": 2900,
+    "tcs": 0,
+    "discount": 0,
+    "travellers": [
+      {
+        "title": "Ms",
+        "first": "Riya",
+        "last": "Sharma",
+        "dob": "1994-03-12",
+        "type": "adult",
+        "passport": "Z4821937",
+        "expiry": "2031-05-20"
+      },
+      {
+        "title": "Mr",
+        "first": "Arjun",
+        "last": "Sharma",
+        "dob": "1992-07-08",
+        "type": "adult",
+        "passport": "Z5530184",
+        "expiry": "2030-11-02"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_P7QR3S1T5U",
+        "atOffset": -30,
+        "amount": 60898,
+        "method": "UPI",
+        "status": "Success"
+      },
+      {
+        "id": "rfnd_P7QR3S1T5U",
+        "atOffset": -11,
+        "amount": 43174,
+        "method": "Refund to source",
+        "status": "Refunded"
+      },
+      {
+        "id": "rfnd_WLT10447",
+        "atOffset": -11,
+        "amount": 2500,
+        "method": "Refund to wallet",
+        "status": "Refunded"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -30,
+        "status": "Draft",
+        "note": "Booking created on website"
+      },
+      {
+        "atOffset": -30,
+        "status": "Paid",
+        "note": "Full payment received"
+      },
+      {
+        "atOffset": -29,
+        "status": "Confirmed",
+        "note": "Villa confirmed"
+      },
+      {
+        "atOffset": -13,
+        "status": "Cancel requested",
+        "note": "Customer: change of plans"
+      },
+      {
+        "atOffset": -12,
+        "status": "Cancelled",
+        "note": "25% cancellation charge applied (30–44 days)"
+      },
+      {
+        "atOffset": -11,
+        "status": "Refunded",
+        "note": "Refund to source + ₹2,500 to wallet"
+      }
+    ],
+    "refunded": 45674,
+    "cancellationCharge": 15224,
+    "owner": "U-007"
+  },
+  {
+    "id": "TCV-10453",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Mehul Shah (via Skyline Holidays)",
+    "packageId": "PKG-1002",
+    "title": "Dubai Family Fiesta",
+    "travelOffset": 12,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 183996,
+    "paid": 91998,
+    "status": "Supplier pending",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -6,
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10382",
+    "channel": "B2C",
+    "customerId": "C-5520",
+    "customer": "Aditya Menon",
+    "email": "aditya.menon88@yahoo.co.in",
+    "phone": "+91 99438 27665",
+    "type": "package",
+    "packageId": "PKG-1001",
+    "title": "Bali Bliss Honeymoon",
+    "image": "assets/images/packages/bali-rice-terraces",
+    "travelOffset": 120,
+    "nights": 6,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 210626,
+    "paid": 52657,
+    "due": 157969,
+    "status": "Confirmed",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -1,
+    "owner": "U-012",
+    "supplierRef": "TBO-738882",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Bliss Honeymoon · 6N/7D",
+        "detail": "2 adults + 2 child",
+        "amount": 200596
+      }
+    ],
+    "gst": 10030,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJDGXS",
+        "atOffset": -1,
+        "amount": 52657,
+        "method": "UPI",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Confirmed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10386",
+    "channel": "B2C",
+    "customerId": "C-5498",
+    "customer": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@gmail.com",
+    "phone": "+91 99390 19311",
+    "type": "package",
+    "packageId": "PKG-1008",
+    "title": "Royal Rajasthan Heritage Trail",
+    "image": "assets/images/packages/rajasthan-amer-fort",
+    "travelOffset": 96,
+    "nights": 7,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 69298,
+    "paid": 69298,
+    "due": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "owner": "U-007",
+    "supplierRef": "TBO-943069",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Royal Rajasthan Heritage Trail · 7N/8D",
+        "detail": "2 adults",
+        "amount": 65998
+      }
+    ],
+    "gst": 3300,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJDN1R",
+        "atOffset": -1,
+        "amount": 69298,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Confirmed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10388",
+    "channel": "B2B",
+    "customerId": "C-5471",
+    "customer": "Harpreet Gill",
+    "email": "harpreet.gill88@gmail.com",
+    "phone": "+91 98120 99415",
+    "partnerId": "P-0388",
+    "type": "package",
+    "packageId": "PKG-1015",
+    "title": "Bali Island Explorer",
+    "image": "assets/images/packages/bali-nusa-penida-cliff",
+    "travelOffset": 62,
+    "nights": 5,
+    "pax": {
+      "adults": 3,
+      "children": 0
+    },
+    "amount": 141747,
+    "paid": 141747,
+    "due": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "owner": "U-009",
+    "supplierRef": "TBO-924092",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Island Explorer · 5N/6D",
+        "detail": "3 adults",
+        "amount": 134997
+      }
+    ],
+    "gst": 6750,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJDT5Q",
+        "atOffset": -1,
+        "amount": 141747,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Confirmed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10392",
+    "channel": "CRM",
+    "customerId": "C-5466",
+    "customer": "Farhan Qureshi",
+    "email": "farhan.qureshi@gmail.com",
+    "phone": "+91 90241 50843",
+    "type": "package",
+    "packageId": "PKG-1022",
+    "title": "Singapore & Malaysia Combo",
+    "image": "assets/images/destinations/malaysia-kuala-lumpur-petronas",
+    "travelOffset": -199,
+    "nights": 6,
+    "pax": {
+      "adults": 3,
+      "children": 1
+    },
+    "amount": 271946,
+    "paid": 271946,
+    "due": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -254,
+    "owner": "U-012",
+    "supplierRef": "TBO-833077",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Singapore & Malaysia Combo · 6N/7D",
+        "detail": "3 adults + 1 child",
+        "amount": 258996
+      }
+    ],
+    "gst": 12950,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJDZ9P",
+        "atOffset": -219,
+        "amount": 271946,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -229,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -228,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": -224,
+        "status": "Completed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10395",
+    "channel": "B2C",
+    "customerId": "C-5459",
+    "customer": "Lakshmi Iyer",
+    "email": "lakshmi.iyer88@hotmail.com",
+    "phone": "+91 99715 45944",
+    "type": "package",
+    "packageId": "PKG-1029",
+    "title": "Goa Beach Escape",
+    "image": "assets/images/packages/goa-beach-umbrella",
+    "travelOffset": -120,
+    "nights": 3,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 44621,
+    "paid": 11155,
+    "due": 33466,
+    "status": "Completed",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -140,
+    "owner": "U-007",
+    "supplierRef": "TBO-882557",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Beach Escape · 3N/4D",
+        "detail": "2 adults + 2 child",
+        "amount": 42496
+      }
+    ],
+    "gst": 2125,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJE5DO",
+        "atOffset": -140,
+        "amount": 11155,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -150,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -149,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": -145,
+        "status": "Completed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10397",
+    "channel": "B2C",
+    "customerId": "C-5440",
+    "customer": "Rohan Desai",
+    "email": "rohan.desai91@gmail.com",
+    "phone": "+91 99556 56904",
+    "type": "package",
+    "packageId": "PKG-1036",
+    "title": "Greece Island Romance",
+    "image": "assets/images/packages/santorini-oia-village",
+    "travelOffset": 88,
+    "nights": 6,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 535496,
+    "paid": 535496,
+    "due": 0,
+    "status": "Paid",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "owner": "U-010",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Greece Island Romance · 6N/7D",
+        "detail": "2 adults + 2 child",
+        "amount": 509996
+      }
+    ],
+    "gst": 25500,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJEBHN",
+        "atOffset": -1,
+        "amount": 535496,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      }
+    ]
+  },
+  {
+    "id": "TCV-10399",
+    "channel": "B2C",
+    "customerId": "C-5431",
+    "customer": "Pooja Bhatt",
+    "email": "pooja.bhatt88@hotmail.com",
+    "phone": "+91 97979 38802",
+    "type": "package",
+    "packageId": "PKG-1002",
+    "title": "Dubai Family Fiesta",
+    "image": "assets/images/destinations/dubai-skyline-dusk",
+    "travelOffset": 100,
+    "nights": 5,
+    "pax": {
+      "adults": 3,
+      "children": 0
+    },
+    "amount": 157497,
+    "paid": 39374,
+    "due": 118123,
+    "status": "Supplier pending",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -1,
+    "owner": "U-009",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Dubai Family Fiesta · 5N/6D",
+        "detail": "3 adults",
+        "amount": 149997
+      }
+    ],
+    "gst": 7500,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJEHLM",
+        "atOffset": -1,
+        "amount": 39374,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Supplier pending",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10401",
+    "channel": "B2B",
+    "customerId": "C-5422",
+    "customer": "Vikram Rathore",
+    "email": "vikram.rathore88@yahoo.co.in",
+    "phone": "+91 98540 51061",
+    "partnerId": "P-0388",
+    "type": "package",
+    "packageId": "PKG-1009",
+    "title": "Manali Snow Adventure",
+    "image": "assets/images/packages/himachal-snow-trek",
+    "travelOffset": 72,
+    "nights": 4,
+    "pax": {
+      "adults": 3,
+      "children": 2
+    },
+    "amount": 69295,
+    "paid": 0,
+    "due": 69295,
+    "status": "Payment pending",
+    "paymentStatus": "Pending",
+    "createdOffset": -1,
+    "owner": "U-009",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Manali Snow Adventure · 4N/5D",
+        "detail": "3 adults + 2 child",
+        "amount": 65995
+      }
+    ],
+    "gst": 3300,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      }
+    ]
+  },
+  {
+    "id": "TCV-10405",
+    "channel": "B2C",
+    "customerId": "C-5415",
+    "customer": "Ananya Ghosh",
+    "email": "ananya.ghosh@yahoo.co.in",
+    "phone": "+91 70116 53015",
+    "type": "package",
+    "packageId": "PKG-1016",
+    "title": "Bali Wellness Retreat",
+    "image": "assets/images/packages/bali-tegallalang-terraces",
+    "travelOffset": 38,
+    "nights": 4,
+    "pax": {
+      "adults": 3,
+      "children": 1
+    },
+    "amount": 205901,
+    "paid": 51475,
+    "due": 154426,
+    "status": "Amendment requested",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -1,
+    "owner": "U-009",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Wellness Retreat · 4N/5D",
+        "detail": "3 adults + 1 child",
+        "amount": 196096
+      }
+    ],
+    "gst": 9805,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJETTK",
+        "atOffset": -1,
+        "amount": 51475,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Amendment requested",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10408",
+    "channel": "B2C",
+    "customerId": "C-5539",
+    "customer": "Karthik Subramanian",
+    "email": "karthik.subramanian@gmail.com",
+    "phone": "+91 99654 28379",
+    "type": "package",
+    "packageId": "PKG-1023",
+    "title": "Kashmir Snow Special",
+    "image": "assets/images/destinations/kashmir-dal-lake-houseboats",
+    "travelOffset": 65,
+    "nights": 5,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 92396,
+    "paid": 92396,
+    "due": 0,
+    "status": "Cancel requested",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "owner": "U-007",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Kashmir Snow Special · 5N/6D",
+        "detail": "4 adults",
+        "amount": 87996
+      }
+    ],
+    "gst": 4400,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJEZXJ",
+        "atOffset": -1,
+        "amount": 92396,
+        "method": "UPI",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Cancel requested",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10411",
+    "channel": "CRM",
+    "customerId": "C-5540",
+    "customer": "Ishita Bose",
+    "email": "ishita.bose@hotmail.com",
+    "phone": "+91 88630 56584",
+    "type": "package",
+    "packageId": "PKG-1030",
+    "title": "Goa Luxury Villa Stay",
+    "image": "assets/images/destinations/goa-palm-beach",
+    "travelOffset": 89,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 103526,
+    "paid": 103526,
+    "due": 0,
+    "status": "Cancelled",
+    "paymentStatus": "Refunded",
+    "createdOffset": -1,
+    "owner": "U-009",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Luxury Villa Stay · 4N/5D",
+        "detail": "2 adults + 2 child",
+        "amount": 98596
+      }
+    ],
+    "gst": 4930,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJF61I",
+        "atOffset": -1,
+        "amount": 103526,
+        "method": "Net banking",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Cancelled",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10415",
+    "channel": "B2C",
+    "customerId": "C-5541",
+    "customer": "Manish Agarwal",
+    "email": "manish.agarwal88@gmail.com",
+    "phone": "+91 97582 27258",
+    "type": "package",
+    "packageId": "PKG-1037",
+    "title": "London & Scottish Highlands",
+    "image": "assets/images/packages/london-big-ben-bridge",
+    "travelOffset": 81,
+    "nights": 7,
+    "pax": {
+      "adults": 4,
+      "children": 1
+    },
+    "amount": 888295,
+    "paid": 888295,
+    "due": 0,
+    "status": "Action required",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "owner": "U-007",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "London & Scottish Highlands · 7N/8D",
+        "detail": "4 adults + 1 child",
+        "amount": 845995
+      }
+    ],
+    "gst": 42300,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJFC5H",
+        "atOffset": -1,
+        "amount": 888295,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Action required",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10418",
+    "channel": "B2B",
+    "customerId": "C-5542",
+    "customer": "Kavya Reddy",
+    "email": "kavya.reddy@yahoo.co.in",
+    "phone": "+91 88903 21061",
+    "partnerId": "P-0388",
+    "type": "package",
+    "packageId": "PKG-1003",
+    "title": "Maldives Overwater Escape",
+    "image": "assets/images/packages/maldives-overwater-jetty",
+    "travelOffset": 69,
+    "nights": 4,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 377996,
+    "paid": 94499,
+    "due": 283497,
+    "status": "Confirmed",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -1,
+    "owner": "U-010",
+    "supplierRef": "TBO-828180",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Maldives Overwater Escape · 4N/5D",
+        "detail": "4 adults",
+        "amount": 359996
+      }
+    ],
+    "gst": 18000,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJFI9G",
+        "atOffset": -1,
+        "amount": 94499,
+        "method": "UPI",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Confirmed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10422",
+    "channel": "B2C",
+    "customerId": "C-5543",
+    "customer": "Siddharth Malhotra",
+    "email": "siddharth.malhotra91@gmail.com",
+    "phone": "+91 99403 77088",
+    "type": "package",
+    "packageId": "PKG-1010",
+    "title": "Swiss & Paris Explorer",
+    "image": "assets/images/packages/switzerland-lauterbrunnen-valley",
+    "travelOffset": 47,
+    "nights": 9,
+    "pax": {
+      "adults": 2,
+      "children": 1
+    },
+    "amount": 609522,
+    "paid": 609522,
+    "due": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "owner": "U-012",
+    "supplierRef": "TBO-755602",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Swiss & Paris Explorer · 9N/10D",
+        "detail": "2 adults + 1 child",
+        "amount": 580497
+      }
+    ],
+    "gst": 29025,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJFODF",
+        "atOffset": -1,
+        "amount": 609522,
+        "method": "UPI",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Confirmed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10425",
+    "channel": "B2C",
+    "customerId": "C-5544",
+    "customer": "Neha Chopra",
+    "email": "neha.chopra@yahoo.co.in",
+    "phone": "+91 98614 64563",
+    "type": "package",
+    "packageId": "PKG-1017",
+    "title": "Dubai Desert & Marina",
+    "image": "assets/images/packages/dubai-marina-camels",
+    "travelOffset": 5,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 132086,
+    "paid": 132086,
+    "due": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -38,
+    "owner": "U-010",
+    "supplierRef": "TBO-719827",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Dubai Desert & Marina · 4N/5D",
+        "detail": "2 adults + 2 child",
+        "amount": 125796
+      }
+    ],
+    "gst": 6290,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJFUHE",
+        "atOffset": -15,
+        "amount": 132086,
+        "method": "Net banking",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -25,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -24,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": -20,
+        "status": "Confirmed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10428",
+    "channel": "B2C",
+    "customerId": "C-5545",
+    "customer": "Arjun Kapoor",
+    "email": "arjun.kapoor@hotmail.com",
+    "phone": "+91 99144 51359",
+    "type": "package",
+    "packageId": "PKG-1024",
+    "title": "Kerala Ayurveda & Backwaters",
+    "image": "assets/images/packages/kerala-backwater-canoe",
+    "travelOffset": -54,
+    "nights": 6,
+    "pax": {
+      "adults": 2,
+      "children": 2
+    },
+    "amount": 117806,
+    "paid": 117806,
+    "due": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -107,
+    "owner": "U-009",
+    "supplierRef": "TBO-729832",
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Kerala Ayurveda & Backwaters · 6N/7D",
+        "detail": "2 adults + 2 child",
+        "amount": 112196
+      }
+    ],
+    "gst": 5610,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJG0LD",
+        "atOffset": -74,
+        "amount": 117806,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -84,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -83,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": -79,
+        "status": "Completed",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10434",
+    "channel": "B2B",
+    "customerId": "C-5547",
+    "customer": "Rahul Bansal",
+    "email": "rahul.bansal88@hotmail.com",
+    "phone": "+91 98133 53270",
+    "partnerId": "P-0388",
+    "type": "package",
+    "packageId": "PKG-1038",
+    "title": "Central Europe Highlights",
+    "image": "assets/images/packages/berlin-spree-skyline",
+    "travelOffset": 12,
+    "nights": 9,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 797996,
+    "paid": 797996,
+    "due": 0,
+    "status": "Paid",
+    "paymentStatus": "Success",
+    "createdOffset": -37,
+    "owner": "U-007",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Central Europe Highlights · 9N/10D",
+        "detail": "4 adults",
+        "amount": 759996
+      }
+    ],
+    "gst": 38000,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJGCTB",
+        "atOffset": -8,
+        "amount": 797996,
+        "method": "Net banking",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -18,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -17,
+        "status": "Paid",
+        "note": "Payment received"
+      }
+    ]
+  },
+  {
+    "id": "TCV-10438",
+    "channel": "B2C",
+    "customerId": "C-5548",
+    "customer": "Tanvi Shah",
+    "email": "tanvi.shah88@gmail.com",
+    "phone": "+91 97983 97206",
+    "type": "package",
+    "packageId": "PKG-1004",
+    "title": "Thailand Islands: Phuket & Krabi",
+    "image": "assets/images/destinations/thailand-chiang-mai-temple",
+    "travelOffset": 66,
+    "nights": 6,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 167996,
+    "paid": 41999,
+    "due": 125997,
+    "status": "Supplier pending",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -1,
+    "owner": "U-007",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Thailand Islands: Phuket & Krabi · 6N/7D",
+        "detail": "4 adults",
+        "amount": 159996
+      }
+    ],
+    "gst": 8000,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJGIXA",
+        "atOffset": -1,
+        "amount": 41999,
+        "method": "Card",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Supplier pending",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10441",
+    "channel": "B2C",
+    "customerId": "C-5549",
+    "customer": "Gaurav Saxena",
+    "email": "gaurav.saxena91@hotmail.com",
+    "phone": "+91 98527 15094",
+    "type": "package",
+    "packageId": "PKG-1011",
+    "title": "Turkey: Istanbul & Cappadocia",
+    "image": "assets/images/destinations/turkey-cappadocia-balloons",
+    "travelOffset": 96,
+    "nights": 7,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 237298,
+    "paid": 0,
+    "due": 237298,
+    "status": "Payment pending",
+    "paymentStatus": "Pending",
+    "createdOffset": -1,
+    "owner": "U-009",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Turkey: Istanbul & Cappadocia · 7N/8D",
+        "detail": "2 adults",
+        "amount": 225998
+      }
+    ],
+    "gst": 11300,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      }
+    ]
+  },
+  {
+    "id": "TCV-10444",
+    "channel": "B2C",
+    "customerId": "C-5550",
+    "customer": "Priyanka Joshi",
+    "email": "priyanka.joshi07@hotmail.com",
+    "phone": "+91 99293 69231",
+    "type": "package",
+    "packageId": "PKG-1018",
+    "title": "Dubai & Abu Dhabi Luxe",
+    "image": "assets/images/destinations/dubai-skyline-dusk",
+    "travelOffset": 32,
+    "nights": 6,
+    "pax": {
+      "adults": 3,
+      "children": 0
+    },
+    "amount": 204747,
+    "paid": 51187,
+    "due": 153560,
+    "status": "Amendment requested",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -19,
+    "owner": "U-009",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Dubai & Abu Dhabi Luxe · 6N/7D",
+        "detail": "3 adults",
+        "amount": 194997
+      }
+    ],
+    "gst": 9750,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJGV58",
+        "atOffset": -1,
+        "amount": 51187,
+        "method": "Net banking",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -1,
+        "status": "Partially paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": 0,
+        "status": "Amendment requested",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10448",
+    "channel": "B2C",
+    "customerId": "C-5551",
+    "customer": "Amit Trivedi",
+    "email": "amit.trivedi@hotmail.com",
+    "phone": "+91 98187 33784",
+    "type": "package",
+    "packageId": "PKG-1025",
+    "title": "Golden Triangle Classic",
+    "image": "assets/images/packages/agra-taj-reflection",
+    "travelOffset": 23,
+    "nights": 5,
+    "pax": {
+      "adults": 3,
+      "children": 0
+    },
+    "amount": 78747,
+    "paid": 78747,
+    "due": 0,
+    "status": "Cancel requested",
+    "paymentStatus": "Success",
+    "createdOffset": -36,
+    "owner": "U-007",
+    "supplierRef": null,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Golden Triangle Classic · 5N/6D",
+        "detail": "3 adults",
+        "amount": 74997
+      }
+    ],
+    "gst": 3750,
+    "tcs": 0,
+    "travellers": [],
+    "payments": [
+      {
+        "id": "pay_GJH197",
+        "atOffset": -1,
+        "amount": 78747,
+        "method": "UPI",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -7,
+        "status": "Payment pending",
+        "note": "Booking created"
+      },
+      {
+        "atOffset": -6,
+        "status": "Paid",
+        "note": "Payment received"
+      },
+      {
+        "atOffset": -2,
+        "status": "Cancel requested",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "TCV-10475",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Mehul Shah (via Skyline Holidays)",
+    "email": "mehul.shah@gmail.com",
+    "phone": "+91 9856063100",
+    "type": "package",
+    "packageId": "PKG-1035",
+    "title": "Italy Grand Tour",
+    "image": "assets/images/packages/venice-grand-canal",
+    "travelOffset": 12,
+    "nights": 8,
+    "pax": {
+      "adults": 3,
+      "children": 1
+    },
+    "amount": 634677,
+    "paid": 253871,
+    "due": 380806,
+    "payNow": 634677,
+    "method": "Credit",
+    "walletUsed": 0,
+    "creditUsed": 253871,
+    "status": "Supplier pending",
+    "paymentStatus": "Partially paid",
+    "createdOffset": -34,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Italy Grand Tour · 8N/9D",
+        "detail": "3 adults × ₹1,55,590",
+        "amount": 466770
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹1,08,900",
+        "amount": 108900
+      }
+    ],
+    "gst": 28784,
+    "tcs": 30223,
+    "discount": 0,
+    "retailTotal": 660446,
+    "margin": 25769,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Mehul",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1997-08-14",
+        "passport": "Z3391872"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1971-09-12",
+        "passport": "Z1623285"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1995-04-12",
+        "passport": "Z7525480"
+      },
+      {
+        "title": "Mstr",
+        "first": "Junior",
+        "last": "Shah",
+        "type": "child",
+        "dob": "1996-01-11",
+        "passport": "Z3518209"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_6G5QYG",
+        "atOffset": -34,
+        "amount": 253871,
+        "method": "Credit",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -34,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -34,
+        "status": "Partially paid",
+        "note": "Advance via Credit"
+      },
+      {
+        "atOffset": -33,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      }
+    ],
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10476",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Kavita Desai (via Skyline Holidays)",
+    "email": "kavita.desai@gmail.com",
+    "phone": "+91 9412383401",
+    "type": "package",
+    "packageId": "PKG-1002",
+    "title": "Dubai Family Fiesta",
+    "image": "assets/images/destinations/dubai-skyline-dusk",
+    "travelOffset": 25,
+    "nights": 5,
+    "pax": {
+      "adults": 2,
+      "children": 1
+    },
+    "amount": 136181,
+    "paid": 136181,
+    "due": 0,
+    "payNow": 136181,
+    "method": "Wallet",
+    "walletUsed": 136181,
+    "creditUsed": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -24,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Dubai Family Fiesta · 5N/6D",
+        "detail": "2 adults × ₹45,760",
+        "amount": 91520
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹32,000",
+        "amount": 32000
+      }
+    ],
+    "gst": 6176,
+    "tcs": 6485,
+    "discount": 0,
+    "retailTotal": 141747,
+    "margin": 5566,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Kavita",
+        "last": "Desai",
+        "type": "adult",
+        "dob": "1981-09-10",
+        "passport": "Z7331310"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Desai",
+        "type": "adult",
+        "dob": "1974-02-18",
+        "passport": "Z7752023"
+      },
+      {
+        "title": "Mstr",
+        "first": "Junior",
+        "last": "Desai",
+        "type": "child",
+        "dob": "1978-02-14",
+        "passport": "Z7152160"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_Z1B7C",
+        "atOffset": -24,
+        "amount": 136181,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -24,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -24,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -23,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -22,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1002-88021"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1002-59870"
+  },
+  {
+    "id": "TCV-10477",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Rohit Bansal (via Skyline Holidays)",
+    "email": "rohit.bansal@gmail.com",
+    "phone": "+91 9606262002",
+    "type": "package",
+    "packageId": "PKG-1003",
+    "title": "Maldives Overwater Escape",
+    "image": "assets/images/packages/maldives-overwater-jetty",
+    "travelOffset": 41,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 181626,
+    "paid": 0,
+    "due": 181626,
+    "payNow": 181626,
+    "method": "Wallet",
+    "walletUsed": 0,
+    "creditUsed": 0,
+    "status": "Payment pending",
+    "paymentStatus": "Initiated",
+    "createdOffset": -17,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Maldives Overwater Escape · 4N/5D",
+        "detail": "2 adults × ₹82,370",
+        "amount": 164740
+      }
+    ],
+    "gst": 8237,
+    "tcs": 8649,
+    "discount": 0,
+    "retailTotal": 188998,
+    "margin": 7372,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Rohit",
+        "last": "Bansal",
+        "type": "adult",
+        "dob": "1991-04-13",
+        "passport": "Z8315534"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Bansal",
+        "type": "adult",
+        "dob": "1983-08-15",
+        "passport": "Z1460528"
+      }
+    ],
+    "payments": [],
+    "timeline": [
+      {
+        "atOffset": -17,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      }
+    ],
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10478",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Aarti Kulkarni (via Skyline Holidays)",
+    "email": "aarti.kulkarni@gmail.com",
+    "phone": "+91 9620510973",
+    "type": "package",
+    "packageId": "PKG-1006",
+    "title": "Kashmir — Paradise on Earth",
+    "image": "assets/images/destinations/kashmir-dal-lake-houseboats",
+    "travelOffset": 60,
+    "nights": 5,
+    "pax": {
+      "adults": 3,
+      "children": 0
+    },
+    "amount": 66308,
+    "paid": 66308,
+    "due": 0,
+    "payNow": 66308,
+    "method": "Credit",
+    "walletUsed": 0,
+    "creditUsed": 66308,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Kashmir — Paradise on Earth · 5N/6D",
+        "detail": "3 adults × ₹21,050",
+        "amount": 63150
+      }
+    ],
+    "gst": 3158,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 72447,
+    "margin": 6139,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Aarti",
+        "last": "Kulkarni",
+        "type": "adult",
+        "dob": "1993-03-15",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Kulkarni",
+        "type": "adult",
+        "dob": "1992-08-12",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Kulkarni",
+        "type": "adult",
+        "dob": "1999-05-15",
+        "passport": ""
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_D9IBRP",
+        "atOffset": -1,
+        "amount": 66308,
+        "method": "Credit",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Full payment via Credit"
+      },
+      {
+        "atOffset": 0,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": 1,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1006-89630"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1006-91895"
+  },
+  {
+    "id": "TCV-10479",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Sanjay Gill (via Skyline Holidays)",
+    "email": "sanjay.gill@gmail.com",
+    "phone": "+91 9445538408",
+    "type": "package",
+    "packageId": "PKG-1029",
+    "title": "Goa Beach Escape",
+    "image": "assets/images/packages/goa-beach-umbrella",
+    "travelOffset": -20,
+    "nights": 3,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 24024,
+    "paid": 24024,
+    "due": 0,
+    "payNow": 24024,
+    "method": "Wallet",
+    "walletUsed": 24024,
+    "creditUsed": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -62,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Beach Escape · 3N/4D",
+        "detail": "2 adults × ₹11,440",
+        "amount": 22880
+      }
+    ],
+    "gst": 1144,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 26248,
+    "margin": 2224,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Sanjay",
+        "last": "Gill",
+        "type": "adult",
+        "dob": "1995-09-12",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Gill",
+        "type": "adult",
+        "dob": "1985-08-15",
+        "passport": ""
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_8PWPSJ",
+        "atOffset": -62,
+        "amount": 24024,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -62,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -62,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -61,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -60,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1029-81103"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1029-21563"
+  },
+  {
+    "id": "TCV-10480",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Priyanka Nambiar (via Skyline Holidays)",
+    "email": "priyanka.nambiar@gmail.com",
+    "phone": "+91 9588405349",
+    "type": "package",
+    "packageId": "PKG-1010",
+    "title": "Swiss & Paris Explorer",
+    "image": "assets/images/packages/switzerland-lauterbrunnen-valley",
+    "travelOffset": -45,
+    "nights": 9,
+    "pax": {
+      "adults": 2,
+      "children": 1
+    },
+    "amount": 585714,
+    "paid": 585714,
+    "due": 0,
+    "payNow": 585714,
+    "method": "Wallet",
+    "walletUsed": 585714,
+    "creditUsed": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -98,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Swiss & Paris Explorer · 9N/10D",
+        "detail": "2 adults × ₹1,96,780",
+        "amount": 393560
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹1,37,700",
+        "amount": 137700
+      }
+    ],
+    "gst": 26563,
+    "tcs": 27891,
+    "discount": 0,
+    "retailTotal": 609522,
+    "margin": 23808,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Priyanka",
+        "last": "Nambiar",
+        "type": "adult",
+        "dob": "1992-06-11",
+        "passport": "Z8136796"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Nambiar",
+        "type": "adult",
+        "dob": "1988-01-12",
+        "passport": "Z3783847"
+      },
+      {
+        "title": "Mstr",
+        "first": "Junior",
+        "last": "Nambiar",
+        "type": "child",
+        "dob": "1993-04-11",
+        "passport": "Z7496742"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_8TXVUS",
+        "atOffset": -98,
+        "amount": 585714,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -98,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -98,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -97,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -96,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1010-53750"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1010-21154"
+  },
+  {
+    "id": "TCV-10481",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Harish Rao (via Skyline Holidays)",
+    "email": "harish.rao@gmail.com",
+    "phone": "+91 9187143347",
+    "type": "package",
+    "packageId": "PKG-1040",
+    "title": "Vietnam North to South",
+    "image": "assets/images/packages/saigon-skyline-dusk",
+    "travelOffset": 18,
+    "nights": 7,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 127140,
+    "paid": 127140,
+    "due": 0,
+    "payNow": 127140,
+    "method": "Credit",
+    "walletUsed": 0,
+    "creditUsed": 127140,
+    "status": "Amendment requested",
+    "paymentStatus": "Success",
+    "createdOffset": -37,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Vietnam North to South · 7N/8D",
+        "detail": "2 adults × ₹57,660",
+        "amount": 115320
+      }
+    ],
+    "gst": 5766,
+    "tcs": 6054,
+    "discount": 0,
+    "retailTotal": 132298,
+    "margin": 5158,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Harish",
+        "last": "Rao",
+        "type": "adult",
+        "dob": "1991-06-12",
+        "passport": "Z1153943"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Rao",
+        "type": "adult",
+        "dob": "1975-01-16",
+        "passport": "Z8883299"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_5ZBMHR",
+        "atOffset": -37,
+        "amount": 127140,
+        "method": "Credit",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -37,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -37,
+        "status": "Paid",
+        "note": "Full payment via Credit"
+      },
+      {
+        "atOffset": -36,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -35,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1040-57867"
+      }
+    ],
+    "owner": "U-012",
+    "requestNote": "Change hotel to a beachfront resort · customer will pay the difference",
+    "supplierRef": "TBO-1040-10827"
+  },
+  {
+    "id": "TCV-10482",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Divya Menon (via Skyline Holidays)",
+    "email": "divya.menon@gmail.com",
+    "phone": "+91 9359639917",
+    "type": "package",
+    "packageId": "PKG-1029",
+    "title": "Goa Beach Escape",
+    "image": "assets/images/packages/goa-beach-umbrella",
+    "travelOffset": 33,
+    "nights": 3,
+    "pax": {
+      "adults": 3,
+      "children": 1
+    },
+    "amount": 44436,
+    "paid": 44436,
+    "due": 0,
+    "payNow": 44436,
+    "method": "Wallet",
+    "walletUsed": 44436,
+    "creditUsed": 0,
+    "status": "Action required",
+    "paymentStatus": "Success",
+    "createdOffset": -26,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Beach Escape · 3N/4D",
+        "detail": "3 adults × ₹11,440",
+        "amount": 34320
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹8,000",
+        "amount": 8000
+      }
+    ],
+    "gst": 2116,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 48559,
+    "margin": 4123,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Divya",
+        "last": "Menon",
+        "type": "adult",
+        "dob": "1985-08-12",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Menon",
+        "type": "adult",
+        "dob": "1974-09-18",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Menon",
+        "type": "adult",
+        "dob": "1970-08-14",
+        "passport": ""
+      },
+      {
+        "title": "Mstr",
+        "first": "Junior",
+        "last": "Menon",
+        "type": "child",
+        "dob": "1986-08-12",
+        "passport": ""
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_E20M1M",
+        "atOffset": -26,
+        "amount": 44436,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -26,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -26,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -25,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -24,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1029-23847"
+      }
+    ],
+    "owner": "U-012",
+    "actionNote": "Passport for Partner Menon: photo page is blurred. Please re-upload.",
+    "supplierRef": "TBO-1029-33751"
+  },
+  {
+    "id": "TCV-10483",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Tarun Khanna (via Skyline Holidays)",
+    "email": "tarun.khanna@gmail.com",
+    "phone": "+91 9852283950",
+    "type": "package",
+    "packageId": "PKG-1035",
+    "title": "Italy Grand Tour",
+    "image": "assets/images/packages/venice-grand-canal",
+    "travelOffset": -8,
+    "nights": 8,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 343076,
+    "paid": 0,
+    "due": 343076,
+    "payNow": 343076,
+    "method": "Wallet",
+    "walletUsed": 0,
+    "creditUsed": 0,
+    "status": "Cancelled",
+    "paymentStatus": "Refunded",
+    "createdOffset": -62,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Italy Grand Tour · 8N/9D",
+        "detail": "2 adults × ₹1,55,590",
+        "amount": 311180
+      }
+    ],
+    "gst": 15559,
+    "tcs": 16337,
+    "discount": 0,
+    "retailTotal": 356998,
+    "margin": 13922,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Tarun",
+        "last": "Khanna",
+        "type": "adult",
+        "dob": "1989-06-14",
+        "passport": "Z7014437"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Khanna",
+        "type": "adult",
+        "dob": "1992-04-11",
+        "passport": "Z1114163"
+      }
+    ],
+    "payments": [],
+    "timeline": [
+      {
+        "atOffset": -62,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -28,
+        "status": "Cancelled",
+        "note": "Cancelled at partner request · refunded to wallet"
+      }
+    ],
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10484",
+    "channel": "B2B",
+    "partnerId": "P-0388",
+    "customer": "Shreya Bose (via Skyline Holidays)",
+    "email": "shreya.bose@gmail.com",
+    "phone": "+91 9765980795",
+    "type": "package",
+    "packageId": "PKG-1017",
+    "title": "Dubai Desert & Marina",
+    "image": "assets/images/packages/dubai-marina-camels",
+    "travelOffset": 74,
+    "nights": 4,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 149323,
+    "paid": 149323,
+    "due": 0,
+    "payNow": 149323,
+    "method": "Credit",
+    "walletUsed": 0,
+    "creditUsed": 149323,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Dubai Desert & Marina · 4N/5D",
+        "detail": "4 adults × ₹33,860",
+        "amount": 135440
+      }
+    ],
+    "gst": 6772,
+    "tcs": 7111,
+    "discount": 0,
+    "retailTotal": 155396,
+    "margin": 6073,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Shreya",
+        "last": "Bose",
+        "type": "adult",
+        "dob": "1991-06-18",
+        "passport": "Z8755212"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Bose",
+        "type": "adult",
+        "dob": "1988-09-10",
+        "passport": "Z8130658"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Bose",
+        "type": "adult",
+        "dob": "1984-04-17",
+        "passport": "Z7868244"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest2",
+        "last": "Bose",
+        "type": "adult",
+        "dob": "1982-01-14",
+        "passport": "Z4906241"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_1601QK",
+        "atOffset": -1,
+        "amount": 149323,
+        "method": "Credit",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Draft",
+        "note": "Booking created by Karan Mehta"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Full payment via Credit"
+      },
+      {
+        "atOffset": 0,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": 1,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1017-73472"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1017-42474"
+  },
+  {
+    "id": "TCV-10485",
+    "channel": "B2B",
+    "partnerId": "P-0412",
+    "customer": "Imran Qureshi (via Wanderlust Partners LLP)",
+    "email": "imran.qureshi@gmail.com",
+    "phone": "+91 9124389574",
+    "type": "package",
+    "packageId": "PKG-1011",
+    "title": "Turkey: Istanbul & Cappadocia",
+    "image": "assets/images/destinations/turkey-cappadocia-balloons",
+    "travelOffset": 15,
+    "nights": 7,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 236486,
+    "paid": 236486,
+    "due": 0,
+    "payNow": 236486,
+    "method": "Wallet",
+    "walletUsed": 236486,
+    "creditUsed": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -29,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Turkey: Istanbul & Cappadocia · 7N/8D",
+        "detail": "2 adults × ₹1,07,250",
+        "amount": 214500
+      }
+    ],
+    "gst": 10725,
+    "tcs": 11261,
+    "discount": 0,
+    "retailTotal": 237298,
+    "margin": 812,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Imran",
+        "last": "Qureshi",
+        "type": "adult",
+        "dob": "1981-03-11",
+        "passport": "Z8760973"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Qureshi",
+        "type": "adult",
+        "dob": "1979-04-16",
+        "passport": "Z1124074"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_CQSY47",
+        "atOffset": -29,
+        "amount": 236486,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -29,
+        "status": "Draft",
+        "note": "Booking created by Sunita Rao"
+      },
+      {
+        "atOffset": -29,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -28,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -27,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1011-51664"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1011-72887"
+  },
+  {
+    "id": "TCV-10486",
+    "channel": "B2B",
+    "partnerId": "P-0412",
+    "customer": "Neelam Chawla (via Wanderlust Partners LLP)",
+    "email": "neelam.chawla@gmail.com",
+    "phone": "+91 9702109053",
+    "type": "package",
+    "packageId": "PKG-1013",
+    "title": "Goa Beach Weekend",
+    "image": "assets/images/destinations/goa-palm-beach",
+    "travelOffset": 29,
+    "nights": 3,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 49812,
+    "paid": 49812,
+    "due": 0,
+    "payNow": 49812,
+    "method": "Wallet",
+    "walletUsed": 49812,
+    "creditUsed": 0,
+    "status": "Supplier pending",
+    "paymentStatus": "Success",
+    "createdOffset": -12,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Beach Weekend · 3N/4D",
+        "detail": "4 adults × ₹11,860",
+        "amount": 47440
+      }
+    ],
+    "gst": 2372,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 52496,
+    "margin": 2684,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Neelam",
+        "last": "Chawla",
+        "type": "adult",
+        "dob": "1973-04-15",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Chawla",
+        "type": "adult",
+        "dob": "1985-07-14",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Chawla",
+        "type": "adult",
+        "dob": "1989-09-18",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest2",
+        "last": "Chawla",
+        "type": "adult",
+        "dob": "1997-04-14",
+        "passport": ""
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_7YSLHH",
+        "atOffset": -12,
+        "amount": 49812,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -12,
+        "status": "Draft",
+        "note": "Booking created by Sunita Rao"
+      },
+      {
+        "atOffset": -12,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -11,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      }
+    ],
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10487",
+    "channel": "B2B",
+    "partnerId": "P-0412",
+    "customer": "Yash Thakkar (via Wanderlust Partners LLP)",
+    "email": "yash.thakkar@gmail.com",
+    "phone": "+91 9245054869",
+    "type": "package",
+    "packageId": "PKG-1021",
+    "title": "Bangkok & Pattaya Saver",
+    "image": "assets/images/packages/bangkok-chinatown-night",
+    "travelOffset": -12,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 1
+    },
+    "amount": 76249,
+    "paid": 76249,
+    "due": 0,
+    "payNow": 76249,
+    "method": "Wallet",
+    "walletUsed": 76249,
+    "creditUsed": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -62,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bangkok & Pattaya Saver · 4N/5D",
+        "detail": "2 adults × ₹25,630",
+        "amount": 51260
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹17,900",
+        "amount": 17900
+      }
+    ],
+    "gst": 3458,
+    "tcs": 3631,
+    "discount": 0,
+    "retailTotal": 76542,
+    "margin": 293,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Yash",
+        "last": "Thakkar",
+        "type": "adult",
+        "dob": "1991-05-17",
+        "passport": "Z6699176"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Thakkar",
+        "type": "adult",
+        "dob": "1976-08-18",
+        "passport": "Z3325651"
+      },
+      {
+        "title": "Mstr",
+        "first": "Junior",
+        "last": "Thakkar",
+        "type": "child",
+        "dob": "1972-07-11",
+        "passport": "Z7919204"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_AU9MWK",
+        "atOffset": -62,
+        "amount": 76249,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -62,
+        "status": "Draft",
+        "note": "Booking created by Sunita Rao"
+      },
+      {
+        "atOffset": -62,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -61,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -60,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1021-68618"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1021-11370"
+  },
+  {
+    "id": "TCV-10488",
+    "channel": "B2B",
+    "partnerId": "P-0412",
+    "customer": "Lata Pawar (via Wanderlust Partners LLP)",
+    "email": "lata.pawar@gmail.com",
+    "phone": "+91 9647054183",
+    "type": "package",
+    "packageId": "PKG-1032",
+    "title": "Sikkim & Darjeeling Delight",
+    "image": "assets/images/packages/darjeeling-cloud-hills",
+    "travelOffset": 48,
+    "nights": 6,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 95676,
+    "paid": 0,
+    "due": 95676,
+    "payNow": 95676,
+    "method": "Wallet",
+    "walletUsed": 0,
+    "creditUsed": 0,
+    "status": "Payment pending",
+    "paymentStatus": "Initiated",
+    "createdOffset": -2,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Sikkim & Darjeeling Delight · 6N/7D",
+        "detail": "4 adults × ₹22,780",
+        "amount": 91120
+      }
+    ],
+    "gst": 4556,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 100796,
+    "margin": 5120,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Lata",
+        "last": "Pawar",
+        "type": "adult",
+        "dob": "1996-08-15",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Pawar",
+        "type": "adult",
+        "dob": "1975-01-15",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Pawar",
+        "type": "adult",
+        "dob": "1973-05-17",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest2",
+        "last": "Pawar",
+        "type": "adult",
+        "dob": "1974-05-17",
+        "passport": ""
+      }
+    ],
+    "payments": [],
+    "timeline": [
+      {
+        "atOffset": -2,
+        "status": "Draft",
+        "note": "Booking created by Sunita Rao"
+      }
+    ],
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10489",
+    "channel": "B2B",
+    "partnerId": "P-0412",
+    "customer": "Gaurav Saxena (via Wanderlust Partners LLP)",
+    "email": "gaurav.saxena@gmail.com",
+    "phone": "+91 9172685185",
+    "type": "package",
+    "packageId": "PKG-1015",
+    "title": "Bali Island Explorer",
+    "image": "assets/images/packages/bali-nusa-penida-cliff",
+    "travelOffset": 22,
+    "nights": 5,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 188351,
+    "paid": 188351,
+    "due": 0,
+    "payNow": 188351,
+    "method": "Wallet",
+    "walletUsed": 188351,
+    "creditUsed": 0,
+    "status": "Cancel requested",
+    "paymentStatus": "Success",
+    "createdOffset": -32,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Island Explorer · 5N/6D",
+        "detail": "4 adults × ₹42,710",
+        "amount": 170840
+      }
+    ],
+    "gst": 8542,
+    "tcs": 8969,
+    "discount": 0,
+    "retailTotal": 188996,
+    "margin": 645,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Gaurav",
+        "last": "Saxena",
+        "type": "adult",
+        "dob": "1982-09-17",
+        "passport": "Z8595919"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Saxena",
+        "type": "adult",
+        "dob": "1982-02-17",
+        "passport": "Z1806755"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Saxena",
+        "type": "adult",
+        "dob": "1974-05-13",
+        "passport": "Z2589609"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest2",
+        "last": "Saxena",
+        "type": "adult",
+        "dob": "1979-06-16",
+        "passport": "Z7290157"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_4F8HX6",
+        "atOffset": -32,
+        "amount": 188351,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -32,
+        "status": "Draft",
+        "note": "Booking created by Sunita Rao"
+      },
+      {
+        "atOffset": -32,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -31,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -30,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1015-37537"
+      }
+    ],
+    "owner": "U-012",
+    "requestNote": "Customer’s father is unwell — wants to cancel and keep credit note",
+    "supplierRef": "TBO-1015-83274"
+  },
+  {
+    "id": "TCV-10490",
+    "channel": "B2B",
+    "partnerId": "P-0412",
+    "customer": "Ritu Malhotra (via Wanderlust Partners LLP)",
+    "email": "ritu.malhotra@gmail.com",
+    "phone": "+91 9492362825",
+    "type": "package",
+    "packageId": "PKG-1030",
+    "title": "Goa Luxury Villa Stay",
+    "image": "assets/images/destinations/goa-palm-beach",
+    "travelOffset": 55,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 57792,
+    "paid": 57792,
+    "due": 0,
+    "payNow": 57792,
+    "method": "Wallet",
+    "walletUsed": 57792,
+    "creditUsed": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -1,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Goa Luxury Villa Stay · 4N/5D",
+        "detail": "2 adults × ₹27,520",
+        "amount": 55040
+      }
+    ],
+    "gst": 2752,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 60898,
+    "margin": 3106,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Ritu",
+        "last": "Malhotra",
+        "type": "adult",
+        "dob": "1999-09-16",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Malhotra",
+        "type": "adult",
+        "dob": "1970-05-17",
+        "passport": ""
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_F7IQSL",
+        "atOffset": -1,
+        "amount": 57792,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -1,
+        "status": "Draft",
+        "note": "Booking created by Sunita Rao"
+      },
+      {
+        "atOffset": -1,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": 0,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": 1,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1030-80213"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1030-67478"
+  },
+  {
+    "id": "TCV-10491",
+    "channel": "B2B",
+    "partnerId": "P-0392",
+    "customer": "Deepak Joshi (via Wanderlust Tours & Travels)",
+    "email": "deepak.joshi@gmail.com",
+    "phone": "+91 9430195473",
+    "type": "package",
+    "packageId": "PKG-1015",
+    "title": "Bali Island Explorer",
+    "image": "assets/images/packages/bali-nusa-penida-cliff",
+    "travelOffset": 20,
+    "nights": 5,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 93338,
+    "paid": 93338,
+    "due": 0,
+    "payNow": 93338,
+    "method": "Wallet",
+    "walletUsed": 93338,
+    "creditUsed": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -32,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Island Explorer · 5N/6D",
+        "detail": "2 adults × ₹42,330",
+        "amount": 84660
+      }
+    ],
+    "gst": 4233,
+    "tcs": 4445,
+    "discount": 0,
+    "retailTotal": 94498,
+    "margin": 1160,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Deepak",
+        "last": "Joshi",
+        "type": "adult",
+        "dob": "1989-04-15",
+        "passport": "Z1979526"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Joshi",
+        "type": "adult",
+        "dob": "1971-08-12",
+        "passport": "Z4951680"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_2F6REJ",
+        "atOffset": -32,
+        "amount": 93338,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -32,
+        "status": "Draft",
+        "note": "Booking created by Nikita Desai"
+      },
+      {
+        "atOffset": -32,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -31,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -30,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1015-58034"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1015-34189"
+  },
+  {
+    "id": "TCV-10492",
+    "channel": "B2B",
+    "partnerId": "P-0392",
+    "customer": "Anita Ghosh (via Wanderlust Tours & Travels)",
+    "email": "anita.ghosh@gmail.com",
+    "phone": "+91 9799303840",
+    "type": "package",
+    "packageId": "PKG-1003",
+    "title": "Maldives Overwater Escape",
+    "image": "assets/images/packages/maldives-overwater-jetty",
+    "travelOffset": -30,
+    "nights": 4,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "amount": 186675,
+    "paid": 186675,
+    "due": 0,
+    "payNow": 186675,
+    "method": "Wallet",
+    "walletUsed": 186675,
+    "creditUsed": 0,
+    "status": "Completed",
+    "paymentStatus": "Success",
+    "createdOffset": -81,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Maldives Overwater Escape · 4N/5D",
+        "detail": "2 adults × ₹84,660",
+        "amount": 169320
+      }
+    ],
+    "gst": 8466,
+    "tcs": 8889,
+    "discount": 0,
+    "retailTotal": 188998,
+    "margin": 2323,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Anita",
+        "last": "Ghosh",
+        "type": "adult",
+        "dob": "1990-04-13",
+        "passport": "Z4386659"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Ghosh",
+        "type": "adult",
+        "dob": "1988-09-10",
+        "passport": "Z5153052"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_85A5HP",
+        "atOffset": -81,
+        "amount": 186675,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -81,
+        "status": "Draft",
+        "note": "Booking created by Nikita Desai"
+      },
+      {
+        "atOffset": -81,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -80,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -79,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1003-68818"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1003-90528"
+  },
+  {
+    "id": "TCV-10493",
+    "channel": "B2B",
+    "partnerId": "P-0409",
+    "customer": "Mehul Shah (via Blue Lagoon Travels)",
+    "email": "mehul.shah@gmail.com",
+    "phone": "+91 9159218106",
+    "type": "package",
+    "packageId": "PKG-1016",
+    "title": "Bali Wellness Retreat",
+    "image": "assets/images/packages/bali-tegallalang-terraces",
+    "travelOffset": 35,
+    "nights": 4,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "amount": 213929,
+    "paid": 213929,
+    "due": 0,
+    "payNow": 213929,
+    "method": "Credit",
+    "walletUsed": 0,
+    "creditUsed": 213929,
+    "status": "Supplier pending",
+    "paymentStatus": "Success",
+    "createdOffset": -6,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Bali Wellness Retreat · 4N/5D",
+        "detail": "4 adults × ₹48,510",
+        "amount": 194040
+      }
+    ],
+    "gst": 9702,
+    "tcs": 10187,
+    "discount": 0,
+    "retailTotal": 222596,
+    "margin": 8667,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Mehul",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1980-07-12",
+        "passport": "Z1526303"
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1973-04-14",
+        "passport": "Z6802983"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1997-02-18",
+        "passport": "Z2367729"
+      },
+      {
+        "title": "Mr",
+        "first": "Guest2",
+        "last": "Shah",
+        "type": "adult",
+        "dob": "1981-03-15",
+        "passport": "Z5603257"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_BIA7QS",
+        "atOffset": -6,
+        "amount": 213929,
+        "method": "Credit",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -6,
+        "status": "Draft",
+        "note": "Booking created by Joseph Mathew"
+      },
+      {
+        "atOffset": -6,
+        "status": "Paid",
+        "note": "Full payment via Credit"
+      },
+      {
+        "atOffset": -5,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      }
+    ],
+    "owner": "U-012"
+  },
+  {
+    "id": "TCV-10494",
+    "channel": "B2B",
+    "partnerId": "P-0409",
+    "customer": "Kavita Desai (via Blue Lagoon Travels)",
+    "email": "kavita.desai@gmail.com",
+    "phone": "+91 9271917009",
+    "type": "package",
+    "packageId": "PKG-1008",
+    "title": "Royal Rajasthan Heritage Trail",
+    "image": "assets/images/packages/rajasthan-amer-fort",
+    "travelOffset": 9,
+    "nights": 7,
+    "pax": {
+      "adults": 3,
+      "children": 1
+    },
+    "amount": 117285,
+    "paid": 117285,
+    "due": 0,
+    "payNow": 117285,
+    "method": "Wallet",
+    "walletUsed": 117285,
+    "creditUsed": 0,
+    "status": "Confirmed",
+    "paymentStatus": "Success",
+    "createdOffset": -43,
+    "lines": [
+      {
+        "group": "Package",
+        "label": "Royal Rajasthan Heritage Trail · 7N/8D",
+        "detail": "3 adults × ₹30,200",
+        "amount": 90600
+      },
+      {
+        "group": "Package",
+        "label": "Children (2–11 yrs)",
+        "detail": "1 × ₹21,100",
+        "amount": 21100
+      }
+    ],
+    "gst": 5585,
+    "tcs": 0,
+    "discount": 0,
+    "retailTotal": 128201,
+    "margin": 10916,
+    "travellers": [
+      {
+        "title": "Mr",
+        "first": "Kavita",
+        "last": "Desai",
+        "type": "adult",
+        "dob": "1991-03-13",
+        "passport": ""
+      },
+      {
+        "title": "Mrs",
+        "first": "Partner",
+        "last": "Desai",
+        "type": "adult",
+        "dob": "1982-07-16",
+        "passport": ""
+      },
+      {
+        "title": "Mr",
+        "first": "Guest1",
+        "last": "Desai",
+        "type": "adult",
+        "dob": "1976-04-11",
+        "passport": ""
+      },
+      {
+        "title": "Mstr",
+        "first": "Junior",
+        "last": "Desai",
+        "type": "child",
+        "dob": "1988-07-10",
+        "passport": ""
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_FWFAOU",
+        "atOffset": -43,
+        "amount": 117285,
+        "method": "Wallet",
+        "status": "Success"
+      }
+    ],
+    "timeline": [
+      {
+        "atOffset": -43,
+        "status": "Draft",
+        "note": "Booking created by Joseph Mathew"
+      },
+      {
+        "atOffset": -43,
+        "status": "Paid",
+        "note": "Full payment via Wallet"
+      },
+      {
+        "atOffset": -42,
+        "status": "Supplier pending",
+        "note": "Hotels and transfers requested"
+      },
+      {
+        "atOffset": -41,
+        "status": "Confirmed",
+        "note": "All services confirmed · TBO-1008-96293"
+      }
+    ],
+    "owner": "U-012",
+    "supplierRef": "TBO-1008-72586"
+  }
+]

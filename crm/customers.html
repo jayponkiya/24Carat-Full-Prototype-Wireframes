@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customers · CRM · 24 Carat Vacations</title>
+  <meta name="description" content="24 Carat Vacations CRM — Customers.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-crm.css">
+  <link rel="stylesheet" href="../assets/css/pages/crm.css">
+</head>
+<body class="theme-crm" data-app="crm" data-auth="required" data-perm="customers" data-nav="customers">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <div data-include="sidebar-crm"></div>
+    <div class="main">
+      <div data-include="topbar"></div>
+      <main id="main" class="page">
+        <div class="page-head">
+          <div><nav aria-label="Breadcrumb"><ol class="breadcrumb" role="list" data-crumbs><li><a href="dashboard.html">Dashboard</a></li><li><span aria-current="page">Customers</span></li></ol></nav><h1 data-h1>Customers</h1><p class="page-head__sub" data-sub>Everyone who has booked or holds an account.</p></div>
+          <div class="page-head__actions" data-actions><button class="btn btn--accent" type="button" data-new-cust><svg class="icon icon--sm" aria-hidden="true"><use href="#i-user-plus"></use></svg> Add customer</button></div>
+        </div>
+        <section class="kpi-grid kpi-grid--sm" data-kpis></section>
+        <div class="table-card" data-table>
+          <div class="table-toolbar" data-toolbar><div class="input-group"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"></use></svg><label class="sr-only" for="tsearch">Search customers</label><input class="input" id="tsearch" type="search" placeholder="Search customers…" data-table-search></div><div class="cluster" data-filters></div><div class="table-toolbar__end"><button class="btn btn--outline btn--sm" type="button" data-table-export><svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>Export</button></div></div>
+          <div class="bulk-bar" data-bulk><span><strong data-bulk-count>0</strong> selected</span><div class="cluster" data-bulk-actions></div></div>
+          <div class="table-wrap"><table class="table"><caption class="sr-only">customers</caption><thead><tr data-table-head></tr></thead><tbody data-table-body></tbody></table></div>
+          <div class="table-foot"><span data-table-count></span><nav data-table-pager aria-label="Pagination"></nav></div>
+        </div>
+      </main>
+      <div data-include="app-footer"></div>
+    </div>
+  </div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/crm.js" defer></script>
+  <script src="../assets/js/modules/table.js" defer></script>
+  <script src="../assets/js/pages/crm-customers.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

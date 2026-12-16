@@ -1,0 +1,7140 @@
+[
+  {
+    "id": "PKG-1001",
+    "slug": "bali-bliss-honeymoon-6n",
+    "title": "Bali Bliss Honeymoon",
+    "destinationId": "DST-101",
+    "destination": "Bali",
+    "type": "international",
+    "tags": [
+      "HONEYMOON",
+      "BEACH",
+      "LUXURY"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Ubud",
+      "Kuta",
+      "Nusa Dua"
+    ],
+    "priceFrom": 58999,
+    "originalPrice": 66999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 54300,
+    "partnerPrice": 56000,
+    "rating": 4.9,
+    "reviewCount": 214,
+    "image": "assets/images/packages/bali-rice-terraces",
+    "gallery": [
+      "assets/images/destinations/bali-ulun-danu-temple",
+      "assets/images/packages/bali-rice-terraces"
+    ],
+    "highlights": [
+      "Private pool villa in Ubud",
+      "Floating breakfast",
+      "Candle-light dinner at Jimbaran",
+      "Nusa Penida day cruise"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Bali · Transfer to Ubud",
+        "description": "Meet our representative at Ngurah Rai airport and drive to your private pool villa in Ubud. Evening at leisure.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 2,
+        "title": "Kintamani volcano & coffee plantation",
+        "description": "Drive to Kintamani for views of Mt Batur, stop at Tegallalang rice terraces and taste luwak coffee.",
+        "meals": "Breakfast, Lunch"
+      },
+      {
+        "day": 3,
+        "title": "Ubud monkey forest & swing",
+        "description": "Morning floating breakfast in the villa, followed by the Bali swing and the Sacred Monkey Forest.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 4,
+        "title": "Transfer to Nusa Dua · Uluwatu sunset",
+        "description": "Check in to a beach resort. Evening visit to Uluwatu temple with the Kecak fire dance.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 5,
+        "title": "Nusa Penida day cruise",
+        "description": "Full-day cruise to Nusa Penida — Kelingking beach, Angel’s Billabong and Broken beach.",
+        "meals": "Breakfast, Lunch"
+      },
+      {
+        "day": 6,
+        "title": "Beach day · Jimbaran dinner",
+        "description": "Leisure at the resort; evening candle-light seafood dinner on Jimbaran beach.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart Bali",
+        "description": "Check out and transfer to the airport for your flight home.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1001-1",
+        "dateOffset": 18,
+        "seats": 30,
+        "seatsLeft": 6,
+        "price": 58999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1001-2",
+        "dateOffset": 32,
+        "seats": 30,
+        "seatsLeft": 14,
+        "price": 60999,
+        "priceDelta": 2000,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1001-3",
+        "dateOffset": 46,
+        "seats": 30,
+        "seatsLeft": 22,
+        "price": 58999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1001-4",
+        "dateOffset": 60,
+        "seats": 30,
+        "seatsLeft": 30,
+        "price": 58999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1002",
+    "slug": "dubai-family-fiesta-5n",
+    "title": "Dubai Family Fiesta",
+    "destinationId": "DST-102",
+    "destination": "Dubai",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Dubai",
+      "Abu Dhabi"
+    ],
+    "priceFrom": 49999,
+    "originalPrice": 56999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 46000,
+    "partnerPrice": 47500,
+    "rating": 4.7,
+    "reviewCount": 388,
+    "image": "assets/images/destinations/dubai-skyline-dusk",
+    "gallery": [
+      "assets/images/destinations/dubai-skyline-dusk"
+    ],
+    "highlights": [
+      "Burj Khalifa 124th floor",
+      "Desert safari with BBQ",
+      "Ferrari World or Yas Waterworld",
+      "Dhow cruise dinner"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Dubai · Dhow cruise",
+        "description": "Airport pickup, hotel check-in and an evening dhow cruise at Dubai Marina with dinner.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "City tour & Burj Khalifa",
+        "description": "Half-day city tour — Jumeirah Mosque, Palm Jumeirah, Atlantis — then Burj Khalifa At The Top.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 3,
+        "title": "Desert safari",
+        "description": "Free morning. Afternoon dune-bashing, camel ride, henna and BBQ dinner with live shows.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Abu Dhabi day trip",
+        "description": "Sheikh Zayed Grand Mosque and a choice of Ferrari World or Yas Waterworld.",
+        "meals": "Breakfast, Lunch"
+      },
+      {
+        "day": 5,
+        "title": "Global Village & shopping",
+        "description": "Day at leisure for Dubai Mall; evening at Global Village.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 6,
+        "title": "Depart Dubai",
+        "description": "Check out and transfer to DXB for your flight home.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1002-1",
+        "dateOffset": 12,
+        "seats": 35,
+        "seatsLeft": 3,
+        "price": 49999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1002-2",
+        "dateOffset": 26,
+        "seats": 35,
+        "seatsLeft": 11,
+        "price": 49999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1002-3",
+        "dateOffset": 40,
+        "seats": 35,
+        "seatsLeft": 0,
+        "price": 49999,
+        "priceDelta": 0,
+        "status": "sold_out"
+      },
+      {
+        "id": "DEP-1002-4",
+        "dateOffset": 54,
+        "seats": 35,
+        "seatsLeft": 27,
+        "price": 51499,
+        "priceDelta": 1500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1003",
+    "slug": "maldives-overwater-escape-4n",
+    "title": "Maldives Overwater Escape",
+    "destinationId": "DST-103",
+    "destination": "Maldives",
+    "type": "international",
+    "tags": [
+      "HONEYMOON",
+      "LUXURY",
+      "BEACH"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "South Malé Atoll"
+    ],
+    "priceFrom": 89999,
+    "originalPrice": 104999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 82800,
+    "partnerPrice": 85500,
+    "rating": 4.9,
+    "reviewCount": 167,
+    "image": "assets/images/packages/maldives-overwater-jetty",
+    "gallery": [
+      "assets/images/packages/maldives-overwater-jetty",
+      "assets/images/destinations/maldives-overwater-villas"
+    ],
+    "highlights": [
+      "2 nights beach villa + 2 nights water villa",
+      "Half-board meals",
+      "Speedboat transfers",
+      "Sunset dolphin cruise"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Malé · Speedboat to resort",
+        "description": "Arrive at Velana airport; 45-minute speedboat to your island resort. Check in to a beach villa.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Snorkelling & spa",
+        "description": "House-reef snorkelling with turtles; couples’ spa session included.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Move to water villa",
+        "description": "Shift to your overwater villa with direct lagoon access. Sunset dolphin cruise.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Sandbank picnic",
+        "description": "Private sandbank picnic and photoshoot. Evening at leisure.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Depart Malé",
+        "description": "Speedboat back to Malé for your flight.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          12,
+          1,
+          2,
+          4
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1004",
+    "slug": "thailand-phuket-krabi-6n",
+    "title": "Thailand Islands: Phuket & Krabi",
+    "destinationId": "DST-104",
+    "destination": "Thailand",
+    "type": "international",
+    "tags": [
+      "BEACH",
+      "SUMMER",
+      "FD"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Phuket",
+      "Krabi",
+      "Bangkok"
+    ],
+    "priceFrom": 39999,
+    "originalPrice": 45999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 36800,
+    "partnerPrice": 38000,
+    "rating": 4.6,
+    "reviewCount": 512,
+    "image": "assets/images/destinations/thailand-chiang-mai-temple",
+    "gallery": [
+      "assets/images/destinations/thailand-chiang-mai-temple"
+    ],
+    "highlights": [
+      "Phi Phi island speedboat",
+      "4-island tour in Krabi",
+      "Bangkok temples",
+      "Indian dinners daily"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Phuket",
+        "description": "Transfer to Patong beach hotel; evening Bangla Road walk.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Phi Phi island tour",
+        "description": "Speedboat to Maya Bay, Pileh lagoon and Khai island with lunch.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Phuket city tour · Transfer to Krabi",
+        "description": "Big Buddha, Wat Chalong and Karon viewpoint, then drive to Ao Nang.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Krabi 4-island tour",
+        "description": "Longtail boat to Phra Nang cave beach, Chicken and Tup islands.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Fly to Bangkok",
+        "description": "Morning flight; afternoon temple tour — Golden Buddha and Marble temple.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Safari World",
+        "description": "Full-day Safari World & Marine Park with lunch.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart Bangkok",
+        "description": "Shopping at Pratunam, transfer to airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          11,
+          12,
+          1,
+          4
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1004-1",
+        "dateOffset": 9,
+        "seats": 40,
+        "seatsLeft": 2,
+        "price": 39999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1004-2",
+        "dateOffset": 23,
+        "seats": 40,
+        "seatsLeft": 17,
+        "price": 39999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1004-3",
+        "dateOffset": 37,
+        "seats": 40,
+        "seatsLeft": 31,
+        "price": 39999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1004-4",
+        "dateOffset": 65,
+        "seats": 40,
+        "seatsLeft": 40,
+        "price": 38999,
+        "priceDelta": -1000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1005",
+    "slug": "singapore-malaysia-combo-7n",
+    "title": "Singapore & Malaysia Family Combo",
+    "destinationId": "DST-105",
+    "destination": "Singapore",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "FD",
+      "SUMMER"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "Singapore",
+      "Genting",
+      "Kuala Lumpur"
+    ],
+    "priceFrom": 84999,
+    "originalPrice": 94999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 78200,
+    "partnerPrice": 80700,
+    "rating": 4.7,
+    "reviewCount": 296,
+    "image": "assets/images/destinations/singapore-marina-bay",
+    "gallery": [
+      "assets/images/destinations/singapore-marina-bay",
+      "assets/images/destinations/malaysia-kuala-lumpur-petronas"
+    ],
+    "highlights": [
+      "Universal Studios",
+      "Gardens by the Bay",
+      "Genting Skyway",
+      "Petronas Towers photo stop"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Singapore · Night Safari",
+        "description": "Airport pickup; evening Night Safari with tram ride.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Universal Studios",
+        "description": "Full day at Universal Studios Singapore on Sentosa.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "City tour & Gardens by the Bay",
+        "description": "Merlion Park, Marina Bay, Flower Dome and Cloud Forest; Supertree light show.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Sentosa · Wings of Time",
+        "description": "Cable car, S.E.A. Aquarium and the Wings of Time show.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Coach to Genting Highlands",
+        "description": "Cross into Malaysia by coach; Genting Skyway and Skytropolis.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Kuala Lumpur city tour",
+        "description": "Batu Caves, King’s Palace and Petronas Towers photo stop.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Leisure in KL",
+        "description": "Day free for Bukit Bintang shopping.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 8,
+        "title": "Depart Kuala Lumpur",
+        "description": "Transfer to KLIA for your flight home.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          2,
+          3,
+          9
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          5,
+          6,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1005-1",
+        "dateOffset": 15,
+        "seats": 30,
+        "seatsLeft": 4,
+        "price": 84999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1005-2",
+        "dateOffset": 29,
+        "seats": 30,
+        "seatsLeft": 19,
+        "price": 84999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1005-3",
+        "dateOffset": 43,
+        "seats": 30,
+        "seatsLeft": 25,
+        "price": 84999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1006",
+    "slug": "kashmir-paradise-5n",
+    "title": "Kashmir — Paradise on Earth",
+    "destinationId": "DST-106",
+    "destination": "Kashmir",
+    "type": "domestic",
+    "tags": [
+      "HONEYMOON",
+      "FAMILY",
+      "SUMMER"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Srinagar",
+      "Gulmarg",
+      "Pahalgam"
+    ],
+    "priceFrom": 22999,
+    "originalPrice": 26499,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 21200,
+    "partnerPrice": 21800,
+    "rating": 4.8,
+    "reviewCount": 441,
+    "image": "assets/images/destinations/kashmir-dal-lake-houseboats",
+    "gallery": [
+      "assets/images/destinations/kashmir-dal-lake-houseboats"
+    ],
+    "highlights": [
+      "Deluxe houseboat night",
+      "Gulmarg Gondola",
+      "Pahalgam valleys",
+      "Shikara ride on Dal Lake"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Srinagar · Shikara ride",
+        "description": "Pickup from Srinagar airport, check in to a houseboat; sunset shikara ride on Dal Lake.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Gulmarg day trip",
+        "description": "Drive to Gulmarg; ride the Gondola (own cost) to Kongdoori.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Transfer to Pahalgam",
+        "description": "Saffron fields and Avantipura ruins en route; evening by the Lidder river.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Pahalgam valleys",
+        "description": "Aru, Betaab and Chandanwari valleys by local cab.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Srinagar Mughal gardens",
+        "description": "Return to Srinagar; Nishat, Shalimar and Chashme Shahi gardens.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart Srinagar",
+        "description": "Transfer to Srinagar airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          7,
+          8,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          4,
+          5,
+          6,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [],
+    "vehicleOptions": [
+      "Sedan (Dzire/Etios)",
+      "Innova Crysta (+₹2,200 pp)",
+      "Tempo Traveller (groups 8+)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1007",
+    "slug": "kerala-backwaters-hills-5n",
+    "title": "Kerala Backwaters & Hills",
+    "destinationId": "DST-107",
+    "destination": "Kerala",
+    "type": "domestic",
+    "tags": [
+      "FAMILY",
+      "HONEYMOON"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Munnar",
+      "Thekkady",
+      "Alleppey"
+    ],
+    "priceFrom": 19999,
+    "originalPrice": 23499,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 18400,
+    "partnerPrice": 19000,
+    "rating": 4.7,
+    "reviewCount": 356,
+    "image": "assets/images/packages/kerala-houseboat-boatman",
+    "gallery": [
+      "assets/images/destinations/kerala-alleppey-houseboat",
+      "assets/images/packages/kerala-backwater-canoe",
+      "assets/images/packages/kerala-houseboat-boatman"
+    ],
+    "highlights": [
+      "Private houseboat overnight",
+      "Munnar tea gardens",
+      "Periyar boat safari",
+      "Private Innova throughout"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Kochi · Drive to Munnar",
+        "description": "Pickup at Kochi; scenic drive past Cheeyappara waterfalls to Munnar.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Munnar sightseeing",
+        "description": "Eravikulam National Park, Mattupetty dam and the tea museum.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Munnar to Thekkady",
+        "description": "Spice plantation walk; optional Kathakali and Kalaripayattu shows.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Thekkady to Alleppey houseboat",
+        "description": "Board a private houseboat for an overnight cruise on Vembanad lake.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Kochi city tour",
+        "description": "Chinese fishing nets, St Francis church and Jew Town.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 6,
+        "title": "Depart Kochi",
+        "description": "Drop at Kochi airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [],
+    "vehicleOptions": [
+      "Sedan (Dzire/Etios)",
+      "Innova Crysta (+₹2,200 pp)",
+      "Tempo Traveller (groups 8+)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1008",
+    "slug": "royal-rajasthan-7n",
+    "title": "Royal Rajasthan Heritage Trail",
+    "destinationId": "DST-109",
+    "destination": "Rajasthan",
+    "type": "domestic",
+    "tags": [
+      "FD",
+      "FAMILY",
+      "LUXURY"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "Jaipur",
+      "Jodhpur",
+      "Jaisalmer",
+      "Udaipur"
+    ],
+    "priceFrom": 32999,
+    "originalPrice": 37999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 30400,
+    "partnerPrice": 31300,
+    "rating": 4.7,
+    "reviewCount": 203,
+    "image": "assets/images/packages/rajasthan-amer-fort",
+    "gallery": [
+      "assets/images/packages/rajasthan-amer-fort",
+      "assets/images/destinations/rajasthan-jaipur-hawa-mahal"
+    ],
+    "highlights": [
+      "Heritage haveli stays",
+      "Sam dunes desert camp",
+      "Lake Pichola boat ride",
+      "Amber Fort jeep ride"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Jaipur",
+        "description": "Check in to a heritage hotel; evening at Chokhi Dhani.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Jaipur sightseeing",
+        "description": "Amer Fort, Hawa Mahal, City Palace and Jantar Mantar.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 3,
+        "title": "Jaipur to Jodhpur",
+        "description": "Drive to the Blue City; evening at Clock Tower market.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 4,
+        "title": "Jodhpur to Jaisalmer",
+        "description": "Mehrangarh Fort, then drive to the Golden City.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 5,
+        "title": "Jaisalmer & desert camp",
+        "description": "Jaisalmer Fort and Patwon ki Haveli; camel safari and folk night at Sam dunes.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Jaisalmer to Udaipur",
+        "description": "Long scenic drive to the City of Lakes.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 7,
+        "title": "Udaipur sightseeing",
+        "description": "City Palace, Saheliyon ki Bari and a sunset boat ride on Lake Pichola.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 8,
+        "title": "Depart Udaipur",
+        "description": "Transfer to Udaipur airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1008-1",
+        "dateOffset": 21,
+        "seats": 24,
+        "seatsLeft": 9,
+        "price": 32999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1008-2",
+        "dateOffset": 49,
+        "seats": 24,
+        "seatsLeft": 20,
+        "price": 32999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (Dzire/Etios)",
+      "Innova Crysta (+₹2,200 pp)",
+      "Tempo Traveller (groups 8+)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1009",
+    "slug": "manali-snow-adventure-4n",
+    "title": "Manali Snow Adventure",
+    "destinationId": "DST-110",
+    "destination": "Himachal",
+    "type": "domestic",
+    "tags": [
+      "ADVENTURE",
+      "WEEKEND",
+      "FD"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "Manali",
+      "Solang",
+      "Sissu"
+    ],
+    "priceFrom": 14999,
+    "originalPrice": 17499,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 13800,
+    "partnerPrice": 14200,
+    "rating": 4.6,
+    "reviewCount": 389,
+    "image": "assets/images/packages/himachal-snow-trek",
+    "gallery": [
+      "assets/images/packages/himachal-snow-trek",
+      "assets/images/destinations/himachal-manali-valley",
+      "assets/images/packages/himachal-mountain-river"
+    ],
+    "highlights": [
+      "Volvo from Delhi",
+      "Solang snow activities",
+      "Atal Tunnel & Sissu",
+      "Bonfire night"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Overnight Volvo from Delhi",
+        "description": "Board the semi-sleeper Volvo from Majnu ka Tilla in the evening.",
+        "meals": "—"
+      },
+      {
+        "day": 2,
+        "title": "Arrive Manali · Local tour",
+        "description": "Check in; Hadimba temple, Vashisht hot springs and Mall Road.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Solang valley",
+        "description": "Snow activities, paragliding and ATV rides (own cost).",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Atal Tunnel & Sissu",
+        "description": "Drive through the Atal Tunnel to Sissu waterfall; bonfire evening.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Return Volvo to Delhi",
+        "description": "Leisure morning at Old Manali cafés; evening Volvo to Delhi.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          5,
+          6,
+          12,
+          1
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1009-1",
+        "dateOffset": 4,
+        "seats": 36,
+        "seatsLeft": 1,
+        "price": 14999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1009-2",
+        "dateOffset": 11,
+        "seats": 36,
+        "seatsLeft": 8,
+        "price": 14999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1009-3",
+        "dateOffset": 18,
+        "seats": 36,
+        "seatsLeft": 29,
+        "price": 14999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1009-4",
+        "dateOffset": 25,
+        "seats": 36,
+        "seatsLeft": 36,
+        "price": 14999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (Dzire/Etios)",
+      "Innova Crysta (+₹2,200 pp)",
+      "Tempo Traveller (groups 8+)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1010",
+    "slug": "swiss-paris-europe-9n",
+    "title": "Swiss & Paris Explorer",
+    "destinationId": "DST-112",
+    "destination": "Europe",
+    "type": "international",
+    "tags": [
+      "FD",
+      "FAMILY",
+      "LUXURY"
+    ],
+    "nights": 9,
+    "days": 10,
+    "cities": [
+      "Paris",
+      "Interlaken",
+      "Lucerne",
+      "Zurich"
+    ],
+    "priceFrom": 214999,
+    "originalPrice": 239999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 197800,
+    "partnerPrice": 204200,
+    "rating": 4.8,
+    "reviewCount": 128,
+    "image": "assets/images/packages/switzerland-lauterbrunnen-valley",
+    "gallery": [
+      "assets/images/packages/switzerland-lauterbrunnen-valley",
+      "assets/images/destinations/europe-swiss-alps-lake",
+      "assets/images/destinations/europe-paris-eiffel-seine"
+    ],
+    "highlights": [
+      "Eiffel Tower 2nd level",
+      "Mt Titlis with Ice Flyer",
+      "Jungfraujoch (optional)",
+      "Indian meals & tour manager"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Paris",
+        "description": "Meet your tour manager; evening Seine cruise.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Paris city tour",
+        "description": "Eiffel Tower 2nd level, Arc de Triomphe and Champs-Élysées.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Disneyland or Louvre",
+        "description": "Choose Disneyland Paris or the Louvre and Montmartre.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "TGV to Switzerland",
+        "description": "High-speed train to Basel; coach to Interlaken.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Jungfraujoch (optional)",
+        "description": "Top of Europe excursion or a free day in Interlaken.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Lauterbrunnen & Grindelwald",
+        "description": "Valley of 72 waterfalls and First Cliff Walk.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Mt Titlis & Lucerne",
+        "description": "Rotair cable car to Mt Titlis; Lucerne Chapel Bridge.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Rhine Falls & Zurich",
+        "description": "Boat ride at Rhine Falls; Zurich old town.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 9,
+        "title": "Leisure in Zurich",
+        "description": "Shopping on Bahnhofstrasse.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 10,
+        "title": "Depart Zurich",
+        "description": "Transfer to Zurich airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          3,
+          10
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          5,
+          6
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1010-1",
+        "dateOffset": 38,
+        "seats": 30,
+        "seatsLeft": 7,
+        "price": 214999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1010-2",
+        "dateOffset": 66,
+        "seats": 30,
+        "seatsLeft": 18,
+        "price": 214999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1010-3",
+        "dateOffset": 94,
+        "seats": 30,
+        "seatsLeft": 30,
+        "price": 222999,
+        "priceDelta": 8000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1011",
+    "slug": "turkey-cappadocia-istanbul-7n",
+    "title": "Turkey: Istanbul & Cappadocia",
+    "destinationId": "DST-113",
+    "destination": "Turkey",
+    "type": "international",
+    "tags": [
+      "HONEYMOON",
+      "ADVENTURE"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "Istanbul",
+      "Cappadocia",
+      "Pamukkale"
+    ],
+    "priceFrom": 112999,
+    "originalPrice": 124999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 104000,
+    "partnerPrice": 107300,
+    "rating": 4.7,
+    "reviewCount": 96,
+    "image": "assets/images/destinations/turkey-cappadocia-balloons",
+    "gallery": [
+      "assets/images/destinations/turkey-cappadocia-balloons",
+      "assets/images/destinations/turkey-istanbul-galata"
+    ],
+    "highlights": [
+      "Sunrise balloon flight",
+      "Cave hotel stay",
+      "Bosphorus dinner cruise",
+      "Pamukkale travertines"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Istanbul",
+        "description": "Airport pickup; evening Bosphorus dinner cruise with Turkish night show.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Istanbul old city",
+        "description": "Hagia Sophia, Blue Mosque, Topkapi Palace and the Grand Bazaar.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 3,
+        "title": "Istanbul at leisure",
+        "description": "Galata Tower and Istiklal Street on your own.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 4,
+        "title": "Fly to Cappadocia",
+        "description": "Check in to a cave hotel; sunset at Love Valley.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Balloon flight & Göreme",
+        "description": "Sunrise hot-air balloon ride, Göreme open-air museum.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Drive to Pamukkale",
+        "description": "Travertine terraces and ancient Hierapolis.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Pamukkale to Istanbul",
+        "description": "Fly back to Istanbul; free evening.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 8,
+        "title": "Depart Istanbul",
+        "description": "Transfer to IST airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          5,
+          6,
+          9
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1012",
+    "slug": "vietnam-north-to-central-6n",
+    "title": "Vietnam: Ha Long Bay & Da Nang",
+    "destinationId": "DST-114",
+    "destination": "Vietnam",
+    "type": "international",
+    "tags": [
+      "ADVENTURE",
+      "FD"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Hanoi",
+      "Ha Long",
+      "Da Nang",
+      "Hoi An"
+    ],
+    "priceFrom": 64999,
+    "originalPrice": 72999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 59800,
+    "partnerPrice": 61700,
+    "rating": 4.6,
+    "reviewCount": 74,
+    "image": "assets/images/packages/vietnam-golden-bridge-da-nang",
+    "gallery": [
+      "assets/images/packages/vietnam-golden-bridge-da-nang",
+      "assets/images/destinations/vietnam-ha-long-bay"
+    ],
+    "highlights": [
+      "Overnight Ha Long cruise",
+      "Golden Bridge at Ba Na Hills",
+      "Hoi An lantern walk",
+      "Hanoi street-food tour"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Hanoi",
+        "description": "Old Quarter walk and water-puppet show.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Ha Long Bay cruise",
+        "description": "Board an overnight cruise; kayaking at Luon cave.",
+        "meals": "Breakfast, Lunch, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Cruise to Hanoi · Fly to Da Nang",
+        "description": "Tai chi on deck, disembark and fly south.",
+        "meals": "Breakfast, Lunch"
+      },
+      {
+        "day": 4,
+        "title": "Ba Na Hills",
+        "description": "Cable car to Ba Na Hills and the Golden Bridge.",
+        "meals": "Breakfast, Lunch"
+      },
+      {
+        "day": 5,
+        "title": "Hoi An ancient town",
+        "description": "Japanese bridge, tailor shops and a lantern-lit river boat.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 6,
+        "title": "My Khe beach day",
+        "description": "Leisure on one of Asia’s best city beaches.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 7,
+        "title": "Depart Da Nang",
+        "description": "Transfer to Da Nang airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          6,
+          7
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          2,
+          3,
+          4
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1012-1",
+        "dateOffset": 27,
+        "seats": 25,
+        "seatsLeft": 12,
+        "price": 64999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1012-2",
+        "dateOffset": 55,
+        "seats": 25,
+        "seatsLeft": 25,
+        "price": 64999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1013",
+    "slug": "goa-beach-weekend-3n",
+    "title": "Goa Beach Weekend",
+    "destinationId": "DST-108",
+    "destination": "Goa",
+    "type": "domestic",
+    "tags": [
+      "WEEKEND",
+      "BEACH"
+    ],
+    "nights": 3,
+    "days": 4,
+    "cities": [
+      "North Goa"
+    ],
+    "priceFrom": 12499,
+    "originalPrice": 14999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 11500,
+    "partnerPrice": 11900,
+    "rating": 4.5,
+    "reviewCount": 622,
+    "image": "assets/images/destinations/goa-palm-beach",
+    "gallery": [
+      "assets/images/destinations/goa-palm-beach"
+    ],
+    "highlights": [
+      "4★ resort near Calangute",
+      "North Goa tour",
+      "Mandovi sunset cruise",
+      "Airport transfers"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Goa",
+        "description": "Pickup from Mopa/Dabolim; evening at Baga beach.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 2,
+        "title": "North Goa tour",
+        "description": "Fort Aguada, Anjuna, Vagator and Chapora fort.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 3,
+        "title": "Old Goa & river cruise",
+        "description": "Basilica of Bom Jesus, Panjim Latin quarter and a Mandovi sunset cruise.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 4,
+        "title": "Depart Goa",
+        "description": "Transfer to the airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          12,
+          1
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [],
+    "vehicleOptions": [
+      "Sedan (Dzire/Etios)",
+      "Innova Crysta (+₹2,200 pp)",
+      "Tempo Traveller (groups 8+)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1014",
+    "slug": "andaman-island-hopper-5n",
+    "title": "Andaman Island Hopper",
+    "destinationId": "DST-111",
+    "destination": "Andaman",
+    "type": "domestic",
+    "tags": [
+      "BEACH",
+      "HONEYMOON",
+      "ADVENTURE"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Port Blair",
+      "Havelock",
+      "Neil"
+    ],
+    "priceFrom": 31999,
+    "originalPrice": 36999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 29400,
+    "partnerPrice": 30400,
+    "rating": 4.7,
+    "reviewCount": 187,
+    "image": "assets/images/destinations/andaman-white-sand-beach",
+    "gallery": [
+      "assets/images/destinations/andaman-white-sand-beach"
+    ],
+    "highlights": [
+      "Private ferry tickets",
+      "Radhanagar sunset",
+      "Try-scuba at Havelock",
+      "Cellular Jail show"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Port Blair",
+        "description": "Corbyn’s Cove beach and the Cellular Jail light & sound show.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 2,
+        "title": "Ferry to Havelock",
+        "description": "Makruzz to Havelock; sunset at Radhanagar beach.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 3,
+        "title": "Elephant beach & scuba",
+        "description": "Glass-bottom boat and try-scuba dive (own cost).",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 4,
+        "title": "Ferry to Neil",
+        "description": "Natural bridge, Laxmanpur and Bharatpur beaches.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 5,
+        "title": "Return to Port Blair",
+        "description": "Ferry back; Chidiya Tapu sunset.",
+        "meals": "Breakfast"
+      },
+      {
+        "day": 6,
+        "title": "Depart Port Blair",
+        "description": "Airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          12,
+          1,
+          4
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [],
+    "vehicleOptions": [
+      "Sedan (Dzire/Etios)",
+      "Innova Crysta (+₹2,200 pp)",
+      "Tempo Traveller (groups 8+)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1015",
+    "slug": "bali-island-explorer-5n",
+    "title": "Bali Island Explorer",
+    "destinationId": "DST-101",
+    "destination": "Bali",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "ADVENTURE"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Kuta",
+      "Ubud",
+      "Nusa Penida"
+    ],
+    "priceFrom": 44999,
+    "originalPrice": 51999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 41400,
+    "partnerPrice": 42700,
+    "rating": 4.7,
+    "reviewCount": 162,
+    "image": "assets/images/packages/bali-nusa-penida-cliff",
+    "gallery": [
+      "assets/images/packages/bali-nusa-penida-cliff",
+      "assets/images/packages/bali-tegallalang-terraces"
+    ],
+    "highlights": [
+      "Kelingking cliff viewpoint",
+      "ATV ride in Ubud",
+      "Tanah Lot sunset",
+      "Water sports at Tanjung Benoa"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Bali",
+        "description": "Airport pick-up and transfer to Kuta. Evening at Kuta beach.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Water sports & Tanah Lot",
+        "description": "Banana boat and parasailing at Tanjung Benoa, then sunset at Tanah Lot temple.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Nusa Penida day trip",
+        "description": "Fast boat to Nusa Penida — Kelingking, Broken Beach and Crystal Bay.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Ubud & ATV ride",
+        "description": "Quad-bike through rice fields and jungle, Tegallalang terraces and Ubud market.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Kintamani",
+        "description": "Mt Batur view lunch and coffee plantation tasting.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart Bali",
+        "description": "Shopping time and airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1015-1",
+        "dateOffset": 13,
+        "seats": 20,
+        "seatsLeft": 5,
+        "price": 44999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1015-2",
+        "dateOffset": 27,
+        "seats": 20,
+        "seatsLeft": 4,
+        "price": 46999,
+        "priceDelta": 2000,
+        "status": "filling_fast"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1016",
+    "slug": "bali-wellness-retreat-4n",
+    "title": "Bali Wellness Retreat",
+    "destinationId": "DST-101",
+    "destination": "Bali",
+    "type": "international",
+    "tags": [
+      "LUXURY",
+      "HONEYMOON"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "Ubud",
+      "Seminyak"
+    ],
+    "priceFrom": 52999,
+    "originalPrice": 59999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 48800,
+    "partnerPrice": 50300,
+    "rating": 4.8,
+    "reviewCount": 88,
+    "image": "assets/images/packages/bali-tegallalang-terraces",
+    "gallery": [
+      "assets/images/packages/bali-tegallalang-terraces",
+      "assets/images/packages/bali-nusa-penida-cliff"
+    ],
+    "highlights": [
+      "Balinese spa ritual daily",
+      "Yoga by the rice fields",
+      "Seminyak beach club",
+      "Organic cooking class"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive & unwind",
+        "description": "Private transfer to an Ubud jungle resort, welcome flower bath.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Yoga & rice terraces",
+        "description": "Sunrise yoga, Tegallalang walk and a 90-minute Balinese massage.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Cooking class",
+        "description": "Market tour and organic cooking class; evening Kecak dance.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Seminyak",
+        "description": "Move to Seminyak; sunset at a beach club.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Depart",
+        "description": "Breakfast and airport transfer.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1016-1",
+        "dateOffset": 14,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 52999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1016-2",
+        "dateOffset": 28,
+        "seats": 20,
+        "seatsLeft": 17,
+        "price": 55499,
+        "priceDelta": 2500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1017",
+    "slug": "dubai-desert-and-marina-4n",
+    "title": "Dubai Desert & Marina",
+    "destinationId": "DST-102",
+    "destination": "Dubai",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "WEEKEND"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "Dubai"
+    ],
+    "priceFrom": 36999,
+    "originalPrice": 41999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 34000,
+    "partnerPrice": 35100,
+    "rating": 4.6,
+    "reviewCount": 301,
+    "image": "assets/images/packages/dubai-marina-camels",
+    "gallery": [
+      "assets/images/packages/dubai-marina-camels",
+      "assets/images/destinations/dubai-skyline-dusk"
+    ],
+    "highlights": [
+      "Dhow cruise dinner at Marina",
+      "Desert safari with BBQ",
+      "Burj Khalifa 124th floor",
+      "Miracle Garden"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Dubai",
+        "description": "Transfer to hotel; evening Marina dhow cruise with dinner.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "City tour & Burj Khalifa",
+        "description": "Old Dubai, gold souk and abra ride; At the Top at sunset.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Desert safari",
+        "description": "Dune bashing, camel ride, henna and BBQ dinner with shows.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Miracle Garden & Global Village",
+        "description": "Flower gardens by day, Global Village by night.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Depart",
+        "description": "Check out and airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1017-1",
+        "dateOffset": 6,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 36999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1017-2",
+        "dateOffset": 20,
+        "seats": 20,
+        "seatsLeft": 10,
+        "price": 38999,
+        "priceDelta": 2000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1018",
+    "slug": "dubai-and-abu-dhabi-luxe-6n",
+    "title": "Dubai & Abu Dhabi Luxe",
+    "destinationId": "DST-102",
+    "destination": "Dubai",
+    "type": "international",
+    "tags": [
+      "LUXURY",
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Dubai",
+      "Abu Dhabi"
+    ],
+    "priceFrom": 64999,
+    "originalPrice": 72999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 59800,
+    "partnerPrice": 61700,
+    "rating": 4.8,
+    "reviewCount": 142,
+    "image": "assets/images/destinations/dubai-skyline-dusk",
+    "gallery": [
+      "assets/images/destinations/dubai-skyline-dusk",
+      "assets/images/packages/dubai-marina-camels"
+    ],
+    "highlights": [
+      "Ferrari World tickets",
+      "Sheikh Zayed Grand Mosque",
+      "Atlantis Aquaventure",
+      "Tour manager from Mumbai"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Dubai",
+        "description": "Meet our tour manager and check in.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Dubai city tour",
+        "description": "Jumeirah mosque, Palm Jumeirah, Museum of the Future photo stop.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Atlantis Aquaventure",
+        "description": "Full day at the waterpark; dinner at an Indian restaurant.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Desert safari",
+        "description": "Afternoon dunes, camp dinner and Tanoura show.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Abu Dhabi",
+        "description": "Grand Mosque, Qasr Al Watan and Ferrari World.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Leisure & shopping",
+        "description": "Dubai Mall, fountain show.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Airport transfer with packed breakfast.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1018-1",
+        "dateOffset": 7,
+        "seats": 36,
+        "seatsLeft": 2,
+        "price": 64999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1018-2",
+        "dateOffset": 21,
+        "seats": 36,
+        "seatsLeft": 27,
+        "price": 67999,
+        "priceDelta": 3000,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1018-3",
+        "dateOffset": 35,
+        "seats": 36,
+        "seatsLeft": 16,
+        "price": 64999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1018-4",
+        "dateOffset": 49,
+        "seats": 36,
+        "seatsLeft": 5,
+        "price": 64999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1019",
+    "slug": "maldives-family-lagoon-4n",
+    "title": "Maldives Family Lagoon",
+    "destinationId": "DST-103",
+    "destination": "Maldives",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "BEACH"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "South Malé Atoll"
+    ],
+    "priceFrom": 79999,
+    "originalPrice": 89999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 73600,
+    "partnerPrice": 76000,
+    "rating": 4.8,
+    "reviewCount": 74,
+    "image": "assets/images/packages/maldives-aerial-speedboat",
+    "gallery": [
+      "assets/images/packages/maldives-aerial-speedboat",
+      "assets/images/destinations/maldives-overwater-villas"
+    ],
+    "highlights": [
+      "Kids stay free",
+      "Speedboat transfers",
+      "Half-board meals",
+      "Snorkelling with turtles"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Malé",
+        "description": "Speedboat to the resort; beach villa check-in.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Snorkel safari",
+        "description": "House reef snorkelling and kids’ club activities.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Sandbank picnic",
+        "description": "Private sandbank lunch and dolphin cruise at sunset.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Leisure",
+        "description": "Spa or water sports at your pace.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Depart",
+        "description": "Speedboat to Malé airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1019-1",
+        "dateOffset": 8,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 79999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1019-2",
+        "dateOffset": 22,
+        "seats": 20,
+        "seatsLeft": 16,
+        "price": 83999,
+        "priceDelta": 4000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1020",
+    "slug": "phuket-and-krabi-island-hop-6n",
+    "title": "Phuket & Krabi Island Hop",
+    "destinationId": "DST-104",
+    "destination": "Thailand",
+    "type": "international",
+    "tags": [
+      "BEACH",
+      "SUMMER",
+      "ADVENTURE"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Phuket",
+      "Krabi"
+    ],
+    "priceFrom": 39999,
+    "originalPrice": 45999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 36800,
+    "partnerPrice": 38000,
+    "rating": 4.7,
+    "reviewCount": 233,
+    "image": "assets/images/packages/phuket-maya-bay",
+    "gallery": [
+      "assets/images/packages/phuket-maya-bay",
+      "assets/images/packages/krabi-lagoon-longtail"
+    ],
+    "highlights": [
+      "Phi Phi island speedboat",
+      "Four-island longtail tour",
+      "Phuket FantaSea show",
+      "Big Buddha"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Phuket",
+        "description": "Transfer to Patong; evening on Bangla Road.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Phi Phi by speedboat",
+        "description": "Maya Bay, Pileh lagoon and snorkelling with lunch.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Phuket city",
+        "description": "Big Buddha, Wat Chalong and FantaSea show with buffet.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Transfer to Krabi",
+        "description": "Scenic drive; Ao Nang beach sunset.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Four-island tour",
+        "description": "Longtail boat to Phra Nang, Chicken and Tup islands.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Leisure",
+        "description": "Optional Tiger Cave temple climb.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Krabi airport transfer.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1020-1",
+        "dateOffset": 9,
+        "seats": 20,
+        "seatsLeft": 10,
+        "price": 39999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1020-2",
+        "dateOffset": 23,
+        "seats": 20,
+        "seatsLeft": 9,
+        "price": 41999,
+        "priceDelta": 2000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1021",
+    "slug": "bangkok-and-pattaya-saver-4n",
+    "title": "Bangkok & Pattaya Saver",
+    "destinationId": "DST-104",
+    "destination": "Thailand",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "WEEKEND",
+      "FD"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "Bangkok",
+      "Pattaya"
+    ],
+    "priceFrom": 26999,
+    "originalPrice": 31999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 24800,
+    "partnerPrice": 25600,
+    "rating": 4.5,
+    "reviewCount": 412,
+    "image": "assets/images/packages/bangkok-chinatown-night",
+    "gallery": [
+      "assets/images/packages/bangkok-chinatown-night",
+      "assets/images/destinations/thailand-chiang-mai-temple"
+    ],
+    "highlights": [
+      "Coral island speedboat",
+      "Alcazar show",
+      "Safari World & Marine Park",
+      "Indian dinners daily"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Bangkok",
+        "description": "Drive to Pattaya; Alcazar show in the evening.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Coral island",
+        "description": "Speedboat to Koh Larn with lunch and water sports.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Bangkok",
+        "description": "Transfer to Bangkok; Chao Phraya dinner cruise.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Safari World",
+        "description": "Safari World and Marine Park with lunch.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Depart",
+        "description": "Temple tour (time permitting) and airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1021-1",
+        "dateOffset": 10,
+        "seats": 36,
+        "seatsLeft": 7,
+        "price": 26999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1021-2",
+        "dateOffset": 24,
+        "seats": 36,
+        "seatsLeft": 6,
+        "price": 28499,
+        "priceDelta": 1500,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1021-3",
+        "dateOffset": 38,
+        "seats": 36,
+        "seatsLeft": 31,
+        "price": 26999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1021-4",
+        "dateOffset": 52,
+        "seats": 36,
+        "seatsLeft": 20,
+        "price": 26999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1022",
+    "slug": "singapore-and-malaysia-combo-6n",
+    "title": "Singapore & Malaysia Combo",
+    "destinationId": "DST-115",
+    "destination": "Malaysia",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Singapore",
+      "Genting",
+      "Kuala Lumpur"
+    ],
+    "priceFrom": 69999,
+    "originalPrice": 77999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 64400,
+    "partnerPrice": 66500,
+    "rating": 4.7,
+    "reviewCount": 188,
+    "image": "assets/images/destinations/malaysia-kuala-lumpur-petronas",
+    "gallery": [
+      "assets/images/destinations/malaysia-kuala-lumpur-petronas",
+      "assets/images/destinations/singapore-marina-bay"
+    ],
+    "highlights": [
+      "Universal Studios",
+      "Genting cable car",
+      "Petronas Towers",
+      "Night Safari"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Singapore",
+        "description": "City orientation and Gardens by the Bay light show.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Universal Studios",
+        "description": "Full day at Sentosa’s Universal Studios.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Night Safari",
+        "description": "Morning at leisure; Night Safari tram ride.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Coach to Kuala Lumpur",
+        "description": "Cross the causeway; evening Petronas Towers.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Genting Highlands",
+        "description": "Cable car, Batu Caves en route.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "KL city tour",
+        "description": "King’s Palace, Merdeka Square, shopping at Bukit Bintang.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Airport transfer.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1022-1",
+        "dateOffset": 11,
+        "seats": 40,
+        "seatsLeft": 2,
+        "price": 69999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1022-2",
+        "dateOffset": 25,
+        "seats": 40,
+        "seatsLeft": 35,
+        "price": 73499,
+        "priceDelta": 3500,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1022-3",
+        "dateOffset": 39,
+        "seats": 40,
+        "seatsLeft": 24,
+        "price": 69999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1022-4",
+        "dateOffset": 53,
+        "seats": 40,
+        "seatsLeft": 13,
+        "price": 69999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1023",
+    "slug": "kashmir-snow-special-5n",
+    "title": "Kashmir Snow Special",
+    "destinationId": "DST-106",
+    "destination": "Kashmir",
+    "type": "domestic",
+    "tags": [
+      "ADVENTURE",
+      "FAMILY"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Srinagar",
+      "Gulmarg",
+      "Sonamarg"
+    ],
+    "priceFrom": 21999,
+    "originalPrice": 25999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 20200,
+    "partnerPrice": 20900,
+    "rating": 4.7,
+    "reviewCount": 196,
+    "image": "assets/images/destinations/kashmir-dal-lake-houseboats",
+    "gallery": [
+      "assets/images/destinations/kashmir-dal-lake-houseboats",
+      "assets/images/packages/sikkim-himalaya-monastery"
+    ],
+    "highlights": [
+      "Gondola phase 2 at Gulmarg",
+      "Night in a houseboat",
+      "Sonamarg Thajiwas glacier",
+      "Shikara ride on Dal Lake"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Srinagar",
+        "description": "Check in to a deluxe houseboat; evening shikara ride.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Gulmarg",
+        "description": "Gondola ride and skiing lessons (seasonal).",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Sonamarg",
+        "description": "Day trip to Thajiwas glacier — sledge rides in snow.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Pahalgam",
+        "description": "Betaab valley and Aru valley.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Srinagar gardens",
+        "description": "Mughal gardens and local shopping.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart",
+        "description": "Airport transfer.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1023-1",
+        "dateOffset": 12,
+        "seats": 20,
+        "seatsLeft": 9,
+        "price": 21999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1023-2",
+        "dateOffset": 26,
+        "seats": 20,
+        "seatsLeft": 8,
+        "price": 22999,
+        "priceDelta": 1000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1024",
+    "slug": "kerala-ayurveda-and-backwaters-6n",
+    "title": "Kerala Ayurveda & Backwaters",
+    "destinationId": "DST-107",
+    "destination": "Kerala",
+    "type": "domestic",
+    "tags": [
+      "LUXURY",
+      "HONEYMOON"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Kochi",
+      "Munnar",
+      "Kumarakom",
+      "Kovalam"
+    ],
+    "priceFrom": 32999,
+    "originalPrice": 37999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 30400,
+    "partnerPrice": 31300,
+    "rating": 4.8,
+    "reviewCount": 129,
+    "image": "assets/images/packages/kerala-backwater-canoe",
+    "gallery": [
+      "assets/images/packages/kerala-backwater-canoe",
+      "assets/images/destinations/kerala-alleppey-houseboat"
+    ],
+    "highlights": [
+      "Private houseboat night",
+      "Ayurvedic massage",
+      "Munnar tea museum",
+      "Kovalam lighthouse beach"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Kochi",
+        "description": "Fort Kochi walk and Kathakali show.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Munnar",
+        "description": "Drive past waterfalls to the tea hills.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Munnar sightseeing",
+        "description": "Eravikulam park, tea museum and Mattupetty dam.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Kumarakom houseboat",
+        "description": "Overnight on a private houseboat with Kerala meals.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Kovalam",
+        "description": "Transfer to the beach; Ayurvedic massage.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Leisure",
+        "description": "Lighthouse beach and seafood dinner.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Trivandrum airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1024-1",
+        "dateOffset": 13,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 32999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1024-2",
+        "dateOffset": 27,
+        "seats": 20,
+        "seatsLeft": 1,
+        "price": 34499,
+        "priceDelta": 1500,
+        "status": "filling_fast"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1025",
+    "slug": "golden-triangle-classic-5n",
+    "title": "Golden Triangle Classic",
+    "destinationId": "DST-109",
+    "destination": "Rajasthan",
+    "type": "domestic",
+    "tags": [
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ],
+    "priceFrom": 24999,
+    "originalPrice": 28999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 23000,
+    "partnerPrice": 23700,
+    "rating": 4.7,
+    "reviewCount": 347,
+    "image": "assets/images/packages/agra-taj-reflection",
+    "gallery": [
+      "assets/images/packages/agra-taj-reflection",
+      "assets/images/packages/delhi-india-gate",
+      "assets/images/packages/jaipur-hawa-mahal-dusk"
+    ],
+    "highlights": [
+      "Taj Mahal at sunrise",
+      "Amer fort jeep ride",
+      "Old Delhi rickshaw",
+      "Fatehpur Sikri"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Delhi",
+        "description": "India Gate, Qutub Minar and Lotus Temple.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Old Delhi & Agra",
+        "description": "Rickshaw through Chandni Chowk, drive to Agra.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Taj Mahal",
+        "description": "Sunrise at the Taj, Agra Fort; drive to Jaipur via Fatehpur Sikri.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Jaipur",
+        "description": "Amer fort, City Palace, Jantar Mantar and Hawa Mahal.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Jaipur bazaars",
+        "description": "Leisure shopping at Johari bazaar.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart",
+        "description": "Drive back to Delhi airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1025-1",
+        "dateOffset": 14,
+        "seats": 40,
+        "seatsLeft": 15,
+        "price": 24999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1025-2",
+        "dateOffset": 28,
+        "seats": 40,
+        "seatsLeft": 14,
+        "price": 25999,
+        "priceDelta": 1000,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1025-3",
+        "dateOffset": 42,
+        "seats": 40,
+        "seatsLeft": 3,
+        "price": 24999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1025-4",
+        "dateOffset": 56,
+        "seats": 40,
+        "seatsLeft": 32,
+        "price": 24999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1026",
+    "slug": "royal-rajasthan-heritage-7n",
+    "title": "Royal Rajasthan Heritage",
+    "destinationId": "DST-109",
+    "destination": "Rajasthan",
+    "type": "domestic",
+    "tags": [
+      "LUXURY",
+      "HONEYMOON"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "Jaipur",
+      "Jodhpur",
+      "Udaipur"
+    ],
+    "priceFrom": 47999,
+    "originalPrice": 54999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 44200,
+    "partnerPrice": 45600,
+    "rating": 4.9,
+    "reviewCount": 92,
+    "image": "assets/images/packages/jaipur-hawa-mahal-dusk",
+    "gallery": [
+      "assets/images/packages/jaipur-hawa-mahal-dusk",
+      "assets/images/packages/rajasthan-amer-fort"
+    ],
+    "highlights": [
+      "Palace hotel stays",
+      "Lake Pichola boat ride",
+      "Mehrangarh fort",
+      "Folk dinner in the dunes"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Jaipur",
+        "description": "Check in to a heritage haveli.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Jaipur",
+        "description": "Amer fort, City Palace and Albert Hall at night.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Jodhpur",
+        "description": "Drive to the Blue City; evening at the clock tower.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Mehrangarh",
+        "description": "Fort tour and zip-lining.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Ranakpur & Udaipur",
+        "description": "Jain temples en route to Udaipur.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Udaipur",
+        "description": "City Palace, Jagdish temple and sunset boat on Lake Pichola.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Leisure",
+        "description": "Spa day at the palace hotel.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Depart",
+        "description": "Udaipur airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1026-1",
+        "dateOffset": 6,
+        "seats": 20,
+        "seatsLeft": 8,
+        "price": 47999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1026-2",
+        "dateOffset": 20,
+        "seats": 20,
+        "seatsLeft": 7,
+        "price": 50499,
+        "priceDelta": 2500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1027",
+    "slug": "shimla-manali-honeymoon-6n",
+    "title": "Shimla Manali Honeymoon",
+    "destinationId": "DST-110",
+    "destination": "Himachal",
+    "type": "domestic",
+    "tags": [
+      "HONEYMOON",
+      "SUMMER"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Shimla",
+      "Manali"
+    ],
+    "priceFrom": 19999,
+    "originalPrice": 23999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 18400,
+    "partnerPrice": 19000,
+    "rating": 4.6,
+    "reviewCount": 276,
+    "image": "assets/images/packages/shimla-hill-town",
+    "gallery": [
+      "assets/images/packages/shimla-hill-town",
+      "assets/images/destinations/himachal-manali-valley"
+    ],
+    "highlights": [
+      "Candle-light dinner",
+      "Solang valley",
+      "Kufri pony ride",
+      "Flower bed decoration"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Shimla",
+        "description": "Drive from Chandigarh; Mall Road stroll.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Kufri",
+        "description": "Pony rides and Himalayan nature park.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Shimla to Manali",
+        "description": "Scenic drive along the Beas river.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Solang valley",
+        "description": "Paragliding and ropeway.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Manali",
+        "description": "Hadimba temple, Vashisht hot springs; candle-light dinner.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Kullu",
+        "description": "River rafting and shawl factory.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Drive to Chandigarh.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1027-1",
+        "dateOffset": 7,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 19999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1027-2",
+        "dateOffset": 21,
+        "seats": 20,
+        "seatsLeft": 20,
+        "price": 20999,
+        "priceDelta": 1000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "draft",
+    "featured": false,
+    "createdAt": null,
+    "updatedAt": null
+  },
+  {
+    "id": "PKG-1028",
+    "slug": "spiti-valley-road-trip-8n",
+    "title": "Spiti Valley Road Trip",
+    "destinationId": "DST-110",
+    "destination": "Himachal",
+    "type": "domestic",
+    "tags": [
+      "ADVENTURE",
+      "SUMMER",
+      "FD"
+    ],
+    "nights": 8,
+    "days": 9,
+    "cities": [
+      "Shimla",
+      "Kaza",
+      "Chandratal"
+    ],
+    "priceFrom": 34999,
+    "originalPrice": 39999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 32200,
+    "partnerPrice": 33200,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "image": "assets/images/packages/sikkim-himalaya-monastery",
+    "gallery": [
+      "assets/images/packages/sikkim-himalaya-monastery",
+      "assets/images/packages/himachal-mountain-river"
+    ],
+    "highlights": [
+      "Key monastery",
+      "Chandratal lake camping",
+      "World’s highest post office",
+      "Small group, oxygen on board"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Shimla",
+        "description": "Group meet and briefing.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Sangla",
+        "description": "Drive into Kinnaur valley.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Chitkul",
+        "description": "India’s last village on the Tibet road.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Nako",
+        "description": "Nako lake and monastery.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Kaza",
+        "description": "Tabo caves en route.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Key & Hikkim",
+        "description": "Key monastery and the highest post office.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Chandratal",
+        "description": "Camp night by the moon lake.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Manali",
+        "description": "Over Kunzum pass to Manali.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 9,
+        "title": "Depart",
+        "description": "Group disperses.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1028-1",
+        "dateOffset": 8,
+        "seats": 40,
+        "seatsLeft": 2,
+        "price": 34999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1028-2",
+        "dateOffset": 22,
+        "seats": 40,
+        "seatsLeft": 33,
+        "price": 36499,
+        "priceDelta": 1500,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1028-3",
+        "dateOffset": 36,
+        "seats": 40,
+        "seatsLeft": 22,
+        "price": 34999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1028-4",
+        "dateOffset": 50,
+        "seats": 40,
+        "seatsLeft": 11,
+        "price": 34999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1029",
+    "slug": "goa-beach-escape-3n",
+    "title": "Goa Beach Escape",
+    "destinationId": "DST-108",
+    "destination": "Goa",
+    "type": "domestic",
+    "tags": [
+      "BEACH",
+      "WEEKEND",
+      "SUMMER"
+    ],
+    "nights": 3,
+    "days": 4,
+    "cities": [
+      "Candolim",
+      "Panjim"
+    ],
+    "priceFrom": 12499,
+    "originalPrice": 14999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 11500,
+    "partnerPrice": 11900,
+    "rating": 4.5,
+    "reviewCount": 512,
+    "image": "assets/images/packages/goa-beach-umbrella",
+    "gallery": [
+      "assets/images/packages/goa-beach-umbrella",
+      "assets/images/destinations/goa-palm-beach"
+    ],
+    "highlights": [
+      "4★ resort near the beach",
+      "North Goa tour",
+      "Mandovi river cruise",
+      "Breakfast & dinner"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Goa",
+        "description": "Resort check-in; sunset at Candolim.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "North Goa",
+        "description": "Fort Aguada, Baga, Anjuna and Chapora.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "South Goa",
+        "description": "Old Goa churches, Colva beach and river cruise.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Depart",
+        "description": "Airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1029-1",
+        "dateOffset": 9,
+        "seats": 20,
+        "seatsLeft": 7,
+        "price": 12499,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1029-2",
+        "dateOffset": 23,
+        "seats": 20,
+        "seatsLeft": 6,
+        "price": 12999,
+        "priceDelta": 500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1030",
+    "slug": "goa-luxury-villa-stay-4n",
+    "title": "Goa Luxury Villa Stay",
+    "destinationId": "DST-108",
+    "destination": "Goa",
+    "type": "domestic",
+    "tags": [
+      "LUXURY",
+      "HONEYMOON",
+      "BEACH"
+    ],
+    "nights": 4,
+    "days": 5,
+    "cities": [
+      "Assagao",
+      "Palolem"
+    ],
+    "priceFrom": 28999,
+    "originalPrice": 33999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 26700,
+    "partnerPrice": 27500,
+    "rating": 4.7,
+    "reviewCount": 98,
+    "image": "assets/images/destinations/goa-palm-beach",
+    "gallery": [
+      "assets/images/destinations/goa-palm-beach",
+      "assets/images/packages/goa-beach-umbrella"
+    ],
+    "highlights": [
+      "Private pool villa",
+      "Sunset yacht cruise",
+      "Palolem beach hut night",
+      "Portuguese food walk"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Goa",
+        "description": "Private villa in Assagao.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Food walk",
+        "description": "Fontainhas heritage and Goan cuisine trail.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Yacht cruise",
+        "description": "Sunset cruise with drinks.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Palolem",
+        "description": "Move to a sea-facing beach hut.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Depart",
+        "description": "Airport drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1030-1",
+        "dateOffset": 10,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 28999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1030-2",
+        "dateOffset": 24,
+        "seats": 20,
+        "seatsLeft": 19,
+        "price": 30499,
+        "priceDelta": 1500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1031",
+    "slug": "andaman-family-explorer-5n",
+    "title": "Andaman Family Explorer",
+    "destinationId": "DST-111",
+    "destination": "Andaman",
+    "type": "domestic",
+    "tags": [
+      "FAMILY",
+      "BEACH",
+      "FD"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Port Blair",
+      "Havelock",
+      "Neil"
+    ],
+    "priceFrom": 29999,
+    "originalPrice": 34999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 27600,
+    "partnerPrice": 28500,
+    "rating": 4.7,
+    "reviewCount": 183,
+    "image": "assets/images/destinations/andaman-white-sand-beach",
+    "gallery": [
+      "assets/images/destinations/andaman-white-sand-beach",
+      "assets/images/packages/maldives-aerial-speedboat"
+    ],
+    "highlights": [
+      "Radhanagar beach",
+      "Cellular Jail light show",
+      "Glass-bottom boat",
+      "Makruzz cruise"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Port Blair",
+        "description": "Cellular Jail and light & sound show.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Havelock",
+        "description": "Cruise to Havelock; Radhanagar sunset.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Elephant beach",
+        "description": "Snorkelling and glass-bottom boat.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Neil island",
+        "description": "Natural bridge and Laxmanpur beach.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Port Blair",
+        "description": "Return cruise; Corbyn’s Cove.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart",
+        "description": "Airport transfer.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1031-1",
+        "dateOffset": 11,
+        "seats": 40,
+        "seatsLeft": 13,
+        "price": 29999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1031-2",
+        "dateOffset": 25,
+        "seats": 40,
+        "seatsLeft": 12,
+        "price": 31499,
+        "priceDelta": 1500,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1031-3",
+        "dateOffset": 39,
+        "seats": 40,
+        "seatsLeft": 1,
+        "price": 29999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1031-4",
+        "dateOffset": 53,
+        "seats": 40,
+        "seatsLeft": 30,
+        "price": 29999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1032",
+    "slug": "sikkim-and-darjeeling-delight-6n",
+    "title": "Sikkim & Darjeeling Delight",
+    "destinationId": "DST-116",
+    "destination": "Sikkim & Darjeeling",
+    "type": "domestic",
+    "tags": [
+      "FAMILY",
+      "SUMMER",
+      "FD"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Gangtok",
+      "Darjeeling"
+    ],
+    "priceFrom": 23999,
+    "originalPrice": 27999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 22100,
+    "partnerPrice": 22800,
+    "rating": 4.7,
+    "reviewCount": 141,
+    "image": "assets/images/packages/darjeeling-cloud-hills",
+    "gallery": [
+      "assets/images/packages/darjeeling-cloud-hills",
+      "assets/images/packages/sikkim-himalaya-monastery"
+    ],
+    "highlights": [
+      "Tsomgo lake & Baba Mandir",
+      "Tiger Hill sunrise",
+      "Toy train joy ride",
+      "Rumtek monastery"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Bagdogra",
+        "description": "Drive to Gangtok; MG Marg evening.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Tsomgo lake",
+        "description": "Snow-fed lake and Baba Mandir.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Gangtok",
+        "description": "Rumtek monastery, ropeway and flower show.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Darjeeling",
+        "description": "Drive via tea gardens.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Tiger Hill",
+        "description": "Kanchenjunga sunrise, Batasia loop, toy train ride.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Leisure",
+        "description": "Happy Valley tea estate visit.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Bagdogra airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1032-1",
+        "dateOffset": 12,
+        "seats": 30,
+        "seatsLeft": 2,
+        "price": 23999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1032-2",
+        "dateOffset": 26,
+        "seats": 30,
+        "seatsLeft": 25,
+        "price": 24999,
+        "priceDelta": 1000,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1032-3",
+        "dateOffset": 40,
+        "seats": 30,
+        "seatsLeft": 14,
+        "price": 23999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1032-4",
+        "dateOffset": 54,
+        "seats": 30,
+        "seatsLeft": 3,
+        "price": 23999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1033",
+    "slug": "north-sikkim-adventure-5n",
+    "title": "North Sikkim Adventure",
+    "destinationId": "DST-116",
+    "destination": "Sikkim & Darjeeling",
+    "type": "domestic",
+    "tags": [
+      "ADVENTURE"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Gangtok",
+      "Lachung",
+      "Lachen"
+    ],
+    "priceFrom": 26999,
+    "originalPrice": 30999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 24800,
+    "partnerPrice": 25600,
+    "rating": 4.6,
+    "reviewCount": 58,
+    "image": "assets/images/packages/sikkim-himalaya-monastery",
+    "gallery": [
+      "assets/images/packages/sikkim-himalaya-monastery",
+      "assets/images/packages/darjeeling-cloud-hills"
+    ],
+    "highlights": [
+      "Gurudongmar lake (17,800 ft)",
+      "Yumthang valley of flowers",
+      "Zero Point snow",
+      "Permits included"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Gangtok",
+        "description": "Permit formalities.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Lachung",
+        "description": "Drive past Seven Sisters waterfall.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Yumthang & Zero Point",
+        "description": "Rhododendron valley and snow at Zero Point.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Lachen",
+        "description": "Transfer across the valley.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Gurudongmar",
+        "description": "Early drive to the sacred lake; return to Gangtok.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart",
+        "description": "Bagdogra drop.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast and dinner",
+      "All transfers and sightseeing by private vehicle",
+      "Driver allowance, tolls, parking and fuel",
+      "Welcome drink on arrival",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% on the package value",
+      "Airfare / train fare to the start city",
+      "Entry tickets, camera fees and adventure activities",
+      "Personal expenses and tips"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1033-1",
+        "dateOffset": 13,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 26999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1033-2",
+        "dateOffset": 27,
+        "seats": 20,
+        "seatsLeft": 18,
+        "price": 28499,
+        "priceDelta": 1500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "Sedan (1–3 pax)",
+      "Innova Crysta (4–6 pax, +₹2,200 pp)",
+      "Tempo Traveller (7–12 pax)"
+    ],
+    "status": "draft",
+    "featured": false,
+    "createdAt": null,
+    "updatedAt": null
+  },
+  {
+    "id": "PKG-1034",
+    "slug": "swiss-and-paris-romance-7n",
+    "title": "Swiss & Paris Romance",
+    "destinationId": "DST-112",
+    "destination": "Europe",
+    "type": "international",
+    "tags": [
+      "HONEYMOON",
+      "LUXURY"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "Paris",
+      "Interlaken",
+      "Lucerne"
+    ],
+    "priceFrom": 159999,
+    "originalPrice": 174999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 147200,
+    "partnerPrice": 152000,
+    "rating": 4.9,
+    "reviewCount": 77,
+    "image": "assets/images/destinations/europe-swiss-alps-lake",
+    "gallery": [
+      "assets/images/destinations/europe-swiss-alps-lake",
+      "assets/images/destinations/europe-paris-eiffel-seine"
+    ],
+    "highlights": [
+      "Eiffel Tower summit",
+      "Jungfraujoch",
+      "Seine dinner cruise",
+      "Swiss pass included"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Paris",
+        "description": "Seine dinner cruise.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Paris",
+        "description": "Eiffel summit, Louvre and Montmartre.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Disneyland or Versailles",
+        "description": "Your pick.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "TGV to Switzerland",
+        "description": "Scenic train to Interlaken.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Jungfraujoch",
+        "description": "Top of Europe.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Lucerne",
+        "description": "Mt Titlis and Chapel Bridge.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Leisure",
+        "description": "Lake Brienz boat ride.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Depart",
+        "description": "Zurich airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1034-1",
+        "dateOffset": 14,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 159999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1034-2",
+        "dateOffset": 28,
+        "seats": 20,
+        "seatsLeft": 11,
+        "price": 167999,
+        "priceDelta": 8000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "draft",
+    "featured": false,
+    "createdAt": null,
+    "updatedAt": null
+  },
+  {
+    "id": "PKG-1035",
+    "slug": "italy-grand-tour-8n",
+    "title": "Italy Grand Tour",
+    "destinationId": "DST-112",
+    "destination": "Europe",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 8,
+    "days": 9,
+    "cities": [
+      "Rome",
+      "Florence",
+      "Venice"
+    ],
+    "priceFrom": 169999,
+    "originalPrice": 184999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 156400,
+    "partnerPrice": 161500,
+    "rating": 4.8,
+    "reviewCount": 91,
+    "image": "assets/images/packages/venice-grand-canal",
+    "gallery": [
+      "assets/images/packages/venice-grand-canal",
+      "assets/images/packages/rome-colosseum-dusk",
+      "assets/images/packages/rome-vatican-aerial"
+    ],
+    "highlights": [
+      "Colosseum & Vatican",
+      "Leaning Tower of Pisa",
+      "Gondola ride in Venice",
+      "Indian dinners"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Rome",
+        "description": "Orientation walk to Trevi fountain.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Ancient Rome",
+        "description": "Colosseum and Roman Forum.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Vatican",
+        "description": "St Peter’s Basilica and Sistine Chapel.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Florence",
+        "description": "Train to Florence; Piazzale Michelangelo.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Pisa",
+        "description": "Day trip to the leaning tower.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Venice",
+        "description": "Train to Venice; St Mark’s Square.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Gondola & islands",
+        "description": "Murano and Burano.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Leisure",
+        "description": "Shopping on the Rialto.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 9,
+        "title": "Depart",
+        "description": "Venice airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1035-1",
+        "dateOffset": 6,
+        "seats": 30,
+        "seatsLeft": 5,
+        "price": 169999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1035-2",
+        "dateOffset": 20,
+        "seats": 30,
+        "seatsLeft": 4,
+        "price": 178499,
+        "priceDelta": 8500,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1035-3",
+        "dateOffset": 34,
+        "seats": 30,
+        "seatsLeft": 23,
+        "price": 169999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1035-4",
+        "dateOffset": 48,
+        "seats": 30,
+        "seatsLeft": 12,
+        "price": 169999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1036",
+    "slug": "greece-island-romance-6n",
+    "title": "Greece Island Romance",
+    "destinationId": "DST-112",
+    "destination": "Europe",
+    "type": "international",
+    "tags": [
+      "HONEYMOON",
+      "BEACH",
+      "SUMMER"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Athens",
+      "Santorini",
+      "Mykonos"
+    ],
+    "priceFrom": 149999,
+    "originalPrice": 162999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 138000,
+    "partnerPrice": 142500,
+    "rating": 4.8,
+    "reviewCount": 46,
+    "image": "assets/images/packages/santorini-oia-village",
+    "gallery": [
+      "assets/images/packages/santorini-oia-village",
+      "assets/images/packages/santorini-oia-village"
+    ],
+    "highlights": [
+      "Oia sunset",
+      "Caldera catamaran cruise",
+      "Acropolis tour",
+      "Ferry transfers"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Athens",
+        "description": "Plaka evening.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Acropolis",
+        "description": "Guided tour; ferry to Mykonos.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Mykonos",
+        "description": "Little Venice and windmills.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Santorini",
+        "description": "Ferry; Fira cliff walk.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Caldera cruise",
+        "description": "Catamaran with BBQ and hot springs.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Oia",
+        "description": "Sunset from the castle.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Santorini airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1036-1",
+        "dateOffset": 7,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 149999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1036-2",
+        "dateOffset": 21,
+        "seats": 20,
+        "seatsLeft": 17,
+        "price": 157499,
+        "priceDelta": 7500,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1037",
+    "slug": "london-and-scottish-highlands-7n",
+    "title": "London & Scottish Highlands",
+    "destinationId": "DST-112",
+    "destination": "Europe",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "ADVENTURE"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "London",
+      "Edinburgh",
+      "Inverness"
+    ],
+    "priceFrom": 179999,
+    "originalPrice": 192999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 165600,
+    "partnerPrice": 171000,
+    "rating": 4.7,
+    "reviewCount": 38,
+    "image": "assets/images/packages/london-big-ben-bridge",
+    "gallery": [
+      "assets/images/packages/london-big-ben-bridge",
+      "assets/images/packages/scotland-highlands-road",
+      "assets/images/packages/london-thames-aerial"
+    ],
+    "highlights": [
+      "London Eye",
+      "Isle of Skye drive",
+      "Edinburgh castle",
+      "Loch Ness cruise"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive London",
+        "description": "Thames walk to Westminster.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "London",
+        "description": "London Eye, Tower Bridge and Buckingham Palace.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Warner Bros Studio",
+        "description": "Harry Potter tour.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Edinburgh",
+        "description": "Train north; Royal Mile.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Highlands",
+        "description": "Glencoe and Loch Ness cruise.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Isle of Skye",
+        "description": "Old Man of Storr and Quiraing.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Inverness",
+        "description": "Leisure.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Depart",
+        "description": "Edinburgh airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1037-1",
+        "dateOffset": 8,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 179999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1037-2",
+        "dateOffset": 22,
+        "seats": 20,
+        "seatsLeft": 10,
+        "price": 188999,
+        "priceDelta": 9000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1038",
+    "slug": "central-europe-highlights-9n",
+    "title": "Central Europe Highlights",
+    "destinationId": "DST-112",
+    "destination": "Europe",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 9,
+    "days": 10,
+    "cities": [
+      "Berlin",
+      "Prague",
+      "Vienna",
+      "Budapest"
+    ],
+    "priceFrom": 189999,
+    "originalPrice": 204999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 174800,
+    "partnerPrice": 180500,
+    "rating": 4.7,
+    "reviewCount": 52,
+    "image": "assets/images/packages/berlin-spree-skyline",
+    "gallery": [
+      "assets/images/packages/berlin-spree-skyline",
+      "assets/images/destinations/europe-paris-eiffel-seine"
+    ],
+    "highlights": [
+      "Berlin Wall memorial",
+      "Prague castle",
+      "Schönbrunn palace",
+      "Danube night cruise"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Berlin",
+        "description": "Brandenburg Gate.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Berlin",
+        "description": "Wall memorial and Museum Island.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Prague",
+        "description": "Coach to Prague; Old Town square.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Prague castle",
+        "description": "Charles Bridge walk.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Vienna",
+        "description": "Coach to Vienna; Ringstrasse.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Schönbrunn",
+        "description": "Palace and gardens.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Budapest",
+        "description": "Coach; Danube night cruise.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Budapest",
+        "description": "Fisherman’s Bastion and thermal baths.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 9,
+        "title": "Leisure",
+        "description": "Shopping.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 10,
+        "title": "Depart",
+        "description": "Budapest airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1038-1",
+        "dateOffset": 9,
+        "seats": 30,
+        "seatsLeft": 14,
+        "price": 189999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1038-2",
+        "dateOffset": 23,
+        "seats": 30,
+        "seatsLeft": 13,
+        "price": 199499,
+        "priceDelta": 9500,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1038-3",
+        "dateOffset": 37,
+        "seats": 30,
+        "seatsLeft": 2,
+        "price": 189999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1038-4",
+        "dateOffset": 51,
+        "seats": 30,
+        "seatsLeft": 21,
+        "price": 189999,
+        "priceDelta": 0,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1039",
+    "slug": "istanbul-and-cappadocia-6n",
+    "title": "Istanbul & Cappadocia",
+    "destinationId": "DST-113",
+    "destination": "Turkey",
+    "type": "international",
+    "tags": [
+      "FAMILY",
+      "FD"
+    ],
+    "nights": 6,
+    "days": 7,
+    "cities": [
+      "Istanbul",
+      "Cappadocia"
+    ],
+    "priceFrom": 74999,
+    "originalPrice": 82999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 69000,
+    "partnerPrice": 71200,
+    "rating": 4.8,
+    "reviewCount": 109,
+    "image": "assets/images/packages/istanbul-blue-mosque",
+    "gallery": [
+      "assets/images/packages/istanbul-blue-mosque",
+      "assets/images/destinations/turkey-istanbul-galata"
+    ],
+    "highlights": [
+      "Hot-air balloon (optional)",
+      "Bosphorus cruise",
+      "Blue Mosque & Hagia Sophia",
+      "Cave hotel night"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Istanbul",
+        "description": "Taksim square evening.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Old city",
+        "description": "Blue Mosque, Hagia Sophia, Grand Bazaar.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Bosphorus",
+        "description": "Cruise and Spice Bazaar.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Cappadocia",
+        "description": "Flight to Kayseri; cave hotel.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Balloons",
+        "description": "Optional sunrise balloon, Göreme open-air museum.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Underground city",
+        "description": "Derinkuyu and pottery village.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Depart",
+        "description": "Fly to Istanbul for home.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1039-1",
+        "dateOffset": 10,
+        "seats": 36,
+        "seatsLeft": 25,
+        "price": 74999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1039-2",
+        "dateOffset": 24,
+        "seats": 36,
+        "seatsLeft": 24,
+        "price": 78499,
+        "priceDelta": 3500,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1039-3",
+        "dateOffset": 38,
+        "seats": 36,
+        "seatsLeft": 13,
+        "price": 74999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1039-4",
+        "dateOffset": 52,
+        "seats": 36,
+        "seatsLeft": 2,
+        "price": 74999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": false,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1040",
+    "slug": "vietnam-north-to-south-7n",
+    "title": "Vietnam North to South",
+    "destinationId": "DST-114",
+    "destination": "Vietnam",
+    "type": "international",
+    "tags": [
+      "ADVENTURE",
+      "FAMILY"
+    ],
+    "nights": 7,
+    "days": 8,
+    "cities": [
+      "Hanoi",
+      "Ha Long",
+      "Ho Chi Minh City"
+    ],
+    "priceFrom": 62999,
+    "originalPrice": 69999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 58000,
+    "partnerPrice": 59800,
+    "rating": 4.7,
+    "reviewCount": 71,
+    "image": "assets/images/packages/saigon-skyline-dusk",
+    "gallery": [
+      "assets/images/packages/saigon-skyline-dusk",
+      "assets/images/destinations/vietnam-ha-long-bay"
+    ],
+    "highlights": [
+      "Overnight Ha Long cruise",
+      "Cu Chi tunnels",
+      "Mekong delta boat",
+      "Hanoi street-food walk"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Hanoi",
+        "description": "Old Quarter street-food walk.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "Ha Long",
+        "description": "Overnight cruise among limestone karsts.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Ha Long to Hanoi",
+        "description": "Kayaking, return to Hanoi.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "Fly to Saigon",
+        "description": "City tour and Ben Thanh market.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Cu Chi tunnels",
+        "description": "Half-day history tour.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Mekong delta",
+        "description": "Boat ride and fruit orchards.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 7,
+        "title": "Leisure",
+        "description": "Rooftop dinner.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 8,
+        "title": "Depart",
+        "description": "Airport transfer.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1040-1",
+        "dateOffset": 11,
+        "seats": 20,
+        "seatsLeft": 10,
+        "price": 62999,
+        "priceDelta": 0,
+        "status": "available"
+      },
+      {
+        "id": "DEP-1040-2",
+        "dateOffset": 25,
+        "seats": 20,
+        "seatsLeft": 9,
+        "price": 65999,
+        "priceDelta": 3000,
+        "status": "available"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "published",
+    "featured": true,
+    "createdAt": null
+  },
+  {
+    "id": "PKG-1041",
+    "slug": "kuala-lumpur-langkawi-escape-5n",
+    "title": "Kuala Lumpur Langkawi Escape",
+    "destinationId": "DST-115",
+    "destination": "Malaysia",
+    "type": "international",
+    "tags": [
+      "HONEYMOON",
+      "BEACH"
+    ],
+    "nights": 5,
+    "days": 6,
+    "cities": [
+      "Kuala Lumpur",
+      "Langkawi"
+    ],
+    "priceFrom": 45999,
+    "originalPrice": 51999,
+    "currency": "INR",
+    "priceBasis": "per person, twin sharing",
+    "b2bPrice": 42300,
+    "partnerPrice": 43700,
+    "rating": 4.6,
+    "reviewCount": 83,
+    "image": "assets/images/destinations/malaysia-kuala-lumpur-petronas",
+    "gallery": [
+      "assets/images/destinations/malaysia-kuala-lumpur-petronas",
+      "assets/images/packages/krabi-lagoon-longtail"
+    ],
+    "highlights": [
+      "Langkawi SkyBridge",
+      "Island-hopping",
+      "Petronas skybridge",
+      "Mangrove kayak"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive KL",
+        "description": "Petronas Towers evening.",
+        "meals": "Dinner"
+      },
+      {
+        "day": 2,
+        "title": "KL city",
+        "description": "Batu Caves and Merdeka Square.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 3,
+        "title": "Langkawi",
+        "description": "Fly to Langkawi; Cenang beach.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 4,
+        "title": "SkyBridge",
+        "description": "Cable car and SkyBridge.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 5,
+        "title": "Island hopping",
+        "description": "Pregnant Maiden lake and eagle feeding.",
+        "meals": "Breakfast, Dinner"
+      },
+      {
+        "day": 6,
+        "title": "Depart",
+        "description": "Langkawi airport.",
+        "meals": "Breakfast"
+      }
+    ],
+    "inclusions": [
+      "Return economy airfare from Mumbai / Delhi",
+      "Visa fees and travel insurance (up to 60 yrs)",
+      "Accommodation on twin-sharing basis",
+      "Daily breakfast at the hotel",
+      "All transfers and sightseeing as per itinerary",
+      "Driver allowance, tolls, parking and fuel",
+      "Indian dinner on tour days (where mentioned)",
+      "All applicable hotel taxes"
+    ],
+    "exclusions": [
+      "GST 5% and TCS (for international) as applicable",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips and porterage",
+      "Anything not listed under inclusions"
+    ],
+    "policies": {
+      "cancellation": [
+        {
+          "window": "45+ days before departure",
+          "charge": "10% of package cost"
+        },
+        {
+          "window": "30–44 days",
+          "charge": "25%"
+        },
+        {
+          "window": "15–29 days",
+          "charge": "50%"
+        },
+        {
+          "window": "0–14 days",
+          "charge": "100% (no refund)"
+        }
+      ],
+      "payment": "25% advance to confirm, balance 21 days before departure. Fixed departures need 50% at booking.",
+      "notes": [
+        "Hotel check-in 2 PM, check-out 11 AM.",
+        "Passport must be valid for 6 months from the return date (international).",
+        "Prices may change with airfare and currency fluctuations until fully paid."
+      ]
+    },
+    "seasons": [
+      {
+        "name": "Low season",
+        "months": [
+          1,
+          2,
+          3,
+          11
+        ],
+        "multiplier": 0.92
+      },
+      {
+        "name": "Peak season",
+        "months": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "departures": [
+      {
+        "id": "DEP-1041-1",
+        "dateOffset": 12,
+        "seats": 20,
+        "seatsLeft": 3,
+        "price": 45999,
+        "priceDelta": 0,
+        "status": "filling_fast"
+      },
+      {
+        "id": "DEP-1041-2",
+        "dateOffset": 26,
+        "seats": 20,
+        "seatsLeft": 2,
+        "price": 48499,
+        "priceDelta": 2500,
+        "status": "filling_fast"
+      }
+    ],
+    "vehicleOptions": [
+      "SIC coach (shared)",
+      "Private sedan (+₹4,500 pp)"
+    ],
+    "status": "archived",
+    "featured": false,
+    "createdAt": null,
+    "updatedAt": null
+  }
+]

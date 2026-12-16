@@ -1,0 +1,20 @@
+<article class="card card--hover package-card" data-id="{{id}}">
+  <div class="card__media">
+    <img src="{{root}}{{image}}-800.webp" srcset="{{root}}{{image}}-400.webp 400w, {{root}}{{image}}-800.webp 800w" sizes="(max-width: 640px) 92vw, 380px" width="800" height="600" loading="lazy" decoding="async" alt="{{alt}}">
+    <div class="card__badges">{{badges}}</div>
+    <button class="card__fav" type="button" data-wishlist="{{id}}" aria-pressed="{{fav}}" aria-label="Save {{title}} to wishlist"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button>
+  </div>
+  <div class="card__body">
+    <div class="card__meta">
+      <span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map-pin"></use></svg>{{destination}}</span>
+      <span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock"></use></svg>{{duration}}</span>
+      <span class="rating"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-star"></use></svg>{{rating}} <span class="text-muted">({{reviews}})</span></span>
+    </div>
+    <h3 class="card__title"><a href="{{href}}">{{title}}</a></h3>
+    <p class="text-sm text-muted truncate">{{cities}}</p>
+    <div class="card__foot">
+      <div class="card__price"><small>Starting from</small><strong>{{price}}</strong><s>{{mrp}}</s><small>{{basis}}</small></div>
+      <span class="btn btn--sm btn--accent" aria-hidden="true">View</span>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Secure Checkout | 24 Carat Vacations</title>
+  <meta name="description" content="Add traveller details, upload documents and pay securely by card, UPI, net banking or wallet.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B4668">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/pages/discovery.css">
+  <link rel="stylesheet" href="../assets/css/pages/booking.css">
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="header"></div>
+  <main id="main">
+    <section class="funnel-hero">
+      <div class="container">
+        <div data-crumbs></div>
+        <h1>Secure checkout</h1>
+        <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-lock"></use></svg> 256-bit encrypted · prices re-checked with suppliers before you pay.</p>
+        <ol class="stepper" data-stepper-nav aria-label="Checkout steps"><li class="stepper__item" data-step-i="0"><span>Travellers</span></li><li class="stepper__item" data-step-i="1"><span>Documents</span></li><li class="stepper__item" data-step-i="2"><span>Price check</span></li><li class="stepper__item" data-step-i="3"><span>Payment</span></li></ol>
+      </div>
+    </section>
+    <div class="container bk-layout">
+      <div data-co-main><div class="bk-panel"><div class="skeleton skeleton--title"></div><div class="skeleton skeleton--text mt-4"></div></div></div>
+      <aside class="bk-aside" aria-label="Order summary"><div data-summary></div></aside>
+    </div>
+  <div class="bk-bar" data-bk-bar><div><small>Trip total <button type="button" class="link" data-open-sum>View breakup</button></small><strong data-bar-total>₹0</strong></div><button class="btn btn--accent" type="button" data-bar-next>Continue</button></div>
+  <aside class="drawer drawer--bottom" id="sum-drawer" role="dialog" aria-modal="true" aria-labelledby="sum-drawer-t" aria-hidden="true"><div class="drawer__head"><h2 class="h5" id="sum-drawer-t">Price summary</h2><button class="icon-btn" type="button" data-drawer-close aria-label="Close"><svg class="icon " aria-hidden="true"><use href="#i-x"></use></svg></button></div><div class="drawer__body" data-summary-m></div></aside>
+  </main>
+  <div data-include="footer"></div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/site-header.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/modules/trip.js" defer></script>
+  <script src="../assets/js/pages/checkout.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

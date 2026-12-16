@@ -1,0 +1,139 @@
+[
+  {
+    "id": "W-C-5512",
+    "owner": "C-5512",
+    "ownerType": "customer",
+    "balance": 4500,
+    "credit": 0,
+    "creditUsed": 0
+  },
+  {
+    "id": "W-P-0388",
+    "owner": "P-0388",
+    "ownerType": "partner",
+    "balance": 86500,
+    "credit": 500000,
+    "creditUsed": 182000
+  },
+  {
+    "id": "W-P-0392",
+    "owner": "P-0392",
+    "ownerType": "partner",
+    "balance": 63000,
+    "credit": 300000,
+    "creditUsed": 96000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0401",
+    "owner": "P-0401",
+    "ownerType": "partner",
+    "balance": 47000,
+    "credit": 150000,
+    "creditUsed": 67000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0409",
+    "owner": "P-0409",
+    "ownerType": "partner",
+    "balance": 38000,
+    "credit": 600000,
+    "creditUsed": 217000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0415",
+    "owner": "P-0415",
+    "ownerType": "partner",
+    "balance": 68500,
+    "credit": 100000,
+    "creditUsed": 48000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0422",
+    "owner": "P-0422",
+    "ownerType": "partner",
+    "balance": 30500,
+    "credit": 200000,
+    "creditUsed": 208000,
+    "blocked": true
+  },
+  {
+    "id": "W-P-0428",
+    "owner": "P-0428",
+    "ownerType": "partner",
+    "balance": 20000,
+    "credit": 250000,
+    "creditUsed": 124000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0433",
+    "owner": "P-0433",
+    "ownerType": "partner",
+    "balance": 27000,
+    "credit": 50000,
+    "creditUsed": 21000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0439",
+    "owner": "P-0439",
+    "ownerType": "partner",
+    "balance": 30000,
+    "credit": 400000,
+    "creditUsed": 93000,
+    "blocked": false
+  },
+  {
+    "id": "W-P-0444",
+    "owner": "P-0444",
+    "ownerType": "partner",
+    "balance": 64000,
+    "credit": 800000,
+    "creditUsed": 445000,
+    "blocked": false
+  },
+  {
+    "id": "W-C-5520",
+    "owner": "C-5520",
+    "ownerType": "customer",
+    "balance": 500,
+    "credit": 0,
+    "creditUsed": 0
+  },
+  {
+    "id": "W-C-5498",
+    "owner": "C-5498",
+    "ownerType": "customer",
+    "balance": 3000,
+    "credit": 0,
+    "creditUsed": 0
+  },
+  {
+    "id": "W-C-5440",
+    "owner": "C-5440",
+    "ownerType": "customer",
+    "balance": 500,
+    "credit": 0,
+    "creditUsed": 0
+  },
+  {
+    "id": "W-C-5541",
+    "owner": "C-5541",
+    "ownerType": "customer",
+    "balance": 1200,
+    "credit": 0,
+    "creditUsed": 0
+  },
+  {
+    "id": "W-P-0412",
+    "owner": "P-0412",
+    "ownerType": "partner",
+    "balance": 24500,
+    "credit": 150000,
+    "creditUsed": 38000
+  }
+]

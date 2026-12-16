@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wallet & credit · CRM · 24 Carat Vacations</title>
+  <meta name="description" content="24 Carat Vacations CRM — Wallet & credit.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-crm.css">
+  <link rel="stylesheet" href="../assets/css/pages/crm.css">
+</head>
+<body class="theme-crm" data-app="crm" data-auth="required" data-perm="wallet" data-nav="wallet">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <div data-include="sidebar-crm"></div>
+    <div class="main">
+      <div data-include="topbar"></div>
+      <main id="main" class="page">
+        <div class="page-head">
+          <div><nav aria-label="Breadcrumb"><ol class="breadcrumb" role="list" data-crumbs><li><a href="dashboard.html">Dashboard</a></li><li><span aria-current="page">Wallet & credit</span></li></ol></nav><h1 data-h1>Wallet & credit</h1><p class="page-head__sub" data-sub>Partner wallets, credit limits, top-ups and the append-only ledger.</p></div>
+          <div class="page-head__actions" data-actions><button class="btn btn--outline" type="button" data-adjust><svg class="icon icon--sm" aria-hidden="true"><use href="#i-scale"></use></svg> Manual adjustment</button><button class="btn btn--accent" type="button" data-offline><svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"></use></svg> Record offline top-up</button></div>
+        </div>
+        <div class="kpi-grid" data-kpis></div>
+        <div class="tabs" data-tabs data-wtabs>
+          <div class="tabs__list" role="tablist" aria-label="Wallet sections"><button class="tabs__tab" role="tab" id="wt-o" aria-controls="wp-o" aria-selected="true" data-tab="overview">Wallets</button><button class="tabs__tab" role="tab" id="wt-t" aria-controls="wp-t" aria-selected="false" data-tab="topups">Top-ups <span class="tabs__count" data-pending-count></span></button><button class="tabs__tab" role="tab" id="wt-c" aria-controls="wp-c" aria-selected="false" data-tab="credit">Credit limits</button><button class="tabs__tab" role="tab" id="wt-l" aria-controls="wp-l" aria-selected="false" data-tab="ledger">Ledger</button></div>
+          <div class="tabs__panel" role="tabpanel" id="wp-o" aria-labelledby="wt-o" data-p="overview"></div>
+          <div class="tabs__panel" role="tabpanel" id="wp-t" aria-labelledby="wt-t" data-p="topups" hidden></div>
+          <div class="tabs__panel" role="tabpanel" id="wp-c" aria-labelledby="wt-c" data-p="credit" hidden></div>
+          <div class="tabs__panel" role="tabpanel" id="wp-l" aria-labelledby="wt-l" data-p="ledger" hidden></div>
+        </div>
+      </main>
+      <div data-include="app-footer"></div>
+    </div>
+  </div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/crm.js" defer></script>
+  <script src="../assets/js/modules/wallet.js" defer></script>
+  <script src="../assets/js/modules/table.js" defer></script>
+  <script src="../assets/js/pages/crm-wallet.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

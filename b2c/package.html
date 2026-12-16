@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Package | 24 Carat Vacations</title>
+  <meta name="description" content="Day-wise itinerary, inclusions, price calendar and fixed departures.">
+  <link rel="canonical" href="https://24caratvacations.com/package">
+  <meta name="theme-color" content="#1B4668">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="24 Carat Vacations">
+  <meta property="og:title" content="Package | 24 Carat Vacations">
+  <meta property="og:description" content="Day-wise itinerary, inclusions, price calendar and fixed departures.">
+  <meta property="og:url" content="https://24caratvacations.com/package">
+  <meta property="og:image" content="https://24caratvacations.com/assets/images/banners/hero-bali-tanah-lot-1920.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/pages/discovery.css">
+
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="packages">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="header"></div>
+  <main id="main">
+    <div data-pkg-page>
+    <section class="detail-top">
+      <div class="container">
+        <div data-crumbs></div>
+        <div class="row-between mt-4 mb-5">
+          <div><div class="cluster" data-badges></div><h1 class="h2 mt-2" data-title>&nbsp;</h1><div class="page-hero__meta text-muted" data-meta style="color:var(--ink-3)"></div></div>
+          <div class="cluster"><button class="btn btn--outline btn--sm" type="button" data-share><svg class="icon icon--sm" aria-hidden="true"><use href="#i-share-2"></use></svg>Share</button><button class="btn btn--outline btn--sm" type="button" data-wish><svg class="icon icon--sm" aria-hidden="true"><use href="#i-heart"></use></svg><span>Save</span></button></div>
+        </div>
+        <div class="gal" data-gallery></div>
+      </div>
+    </section>
+    <nav class="detail-nav" aria-label="Package sections"><div class="container"><ul>
+      <li><a href="#overview" data-no-transition>Overview</a></li><li><a href="#itinerary" data-no-transition>Itinerary</a></li><li><a href="#dates" data-no-transition>Dates &amp; prices</a></li><li><a href="#inclusions" data-no-transition>Inclusions</a></li><li><a href="#policies" data-no-transition>Policies</a></li><li><a href="#reviews" data-no-transition>Reviews</a></li></ul></div></nav>
+    <section class="section">
+      <div class="container detail">
+        <div>
+          <div class="detail__section" id="overview"><h2>Overview</h2><div class="facts" data-facts></div><h3 class="h5 mt-5">Trip highlights</h3><ul class="ticks ticks--2 mt-3" data-highlights></ul></div>
+          <div class="detail__section" id="itinerary"><div class="row-between mb-4"><h2 style="margin:0">Day-wise itinerary</h2><button class="link text-sm" type="button" data-expand-all>Expand all</button></div><div class="accordion itin" data-accordion data-itin></div></div>
+          <div class="detail__section" id="dates"><h2>Dates &amp; prices</h2>
+            <div class="tabs" data-tabs><div class="tabs__list" role="tablist" aria-label="Date options"><button class="tabs__tab" role="tab" id="t-cal" aria-controls="p-cal" aria-selected="true" type="button">Price calendar</button><button class="tabs__tab" role="tab" id="t-dep" aria-controls="p-dep" aria-selected="false" type="button">Fixed departures</button></div>
+              <div class="tabs__panel" role="tabpanel" id="p-cal" aria-labelledby="t-cal"><div class="cal" data-cal></div></div>
+              <div class="tabs__panel" role="tabpanel" id="p-dep" aria-labelledby="t-dep" hidden><div class="dep-list" data-deps></div></div>
+            </div></div>
+          <div class="detail__section" id="vehicle"><h2>Vehicle option</h2><div class="veh-opts" data-vehicles role="radiogroup" aria-label="Vehicle option"></div></div>
+          <div class="detail__section" id="inclusions"><h2>Inclusions &amp; exclusions</h2><div class="grid grid--2"><div><h3 class="h5 mb-3">What’s included</h3><ul class="ticks" data-inc></ul></div><div><h3 class="h5 mb-3">Not included</h3><ul class="ticks ticks--x" data-exc></ul></div></div></div>
+          <div class="detail__section" id="policies"><h2>Policies</h2><div class="accordion" data-accordion data-policies></div></div>
+          <div class="detail__section" id="reviews"><h2>Traveller reviews</h2><div data-reviews></div></div>
+        </div>
+        <aside class="detail__aside" id="book">
+          <div class="book-card" data-book></div>
+          <div class="help-card"><img src="../assets/images/avatars/avatar-m-04-160.webp" width="48" height="48" alt=""><div>Questions? Call <strong>Rakesh</strong><br><a href="tel:+919825024024">+91 98250 24024</a></div></div>
+        </aside>
+      </div>
+    </section>
+    <section class="section section--alt"><div class="container"><div class="row-between mb-5"><h2>Similar packages</h2></div><div class="results" data-similar></div></div></section>
+    <div class="mobile-cta" data-mobile-cta><div><small>From</small><strong data-m-price></strong></div><a class="btn btn--accent" href="#book" data-no-transition>Check dates</a></div>
+    </div>
+  </main>
+  <div data-include="footer"></div>
+
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/site-header.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/modules/trip.js" defer></script>
+  <script src="../assets/js/pages/package.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

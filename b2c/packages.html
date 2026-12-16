@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Holiday Packages from India — Honeymoon, Family & Fixed Departures | 24 Carat Vacations</title>
+  <meta name="description" content="Compare 40+ holiday packages with flights, hotels and sightseeing. Filter by destination, theme, duration, budget and month.">
+  <link rel="canonical" href="https://24caratvacations.com/packages">
+  <meta name="theme-color" content="#1B4668">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="24 Carat Vacations">
+  <meta property="og:title" content="Holiday Packages from India — Honeymoon, Family & Fixed Departures | 24 Carat Vacations">
+  <meta property="og:description" content="Compare 40+ holiday packages with flights, hotels and sightseeing. Filter by destination, theme, duration, budget and month.">
+  <meta property="og:url" content="https://24caratvacations.com/packages">
+  <meta property="og:image" content="https://24caratvacations.com/assets/images/banners/hero-bali-tanah-lot-1920.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/pages/discovery.css">
+
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="packages" data-header="transparent">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="header"></div>
+  <main id="main">
+    <section class="page-hero page-hero--short">
+      <img class="page-hero__bg" src="../assets/images/banners/beach-sunset-waves-1600.webp" srcset="../assets/images/banners/beach-sunset-waves-800.webp 800w, ../assets/images/banners/beach-sunset-waves-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high" data-parallax="0.12">
+      <div class="container">
+        <div data-crumbs></div>
+        <h1 data-split data-list-title>Holiday packages</h1>
+        <p class="lead" data-reveal data-list-lead>Handpicked itineraries with hotels, transfers and sightseeing — prices update for the month you choose.</p>
+        
+      </div>
+    </section>
+    <section class="section">
+      <div class="container list-layout">
+        <aside class="filters" id="pkg-filters" aria-label="Filters" data-filters>
+          <div class="filters__head"><h2 class="h5">Filters</h2><div class="cluster"><button class="link text-sm" type="button" data-clear>Clear all</button><button class="icon-btn filters__close" type="button" aria-label="Close filters" data-filters-close><svg class="icon " aria-hidden="true"><use href="#i-x"></use></svg></button></div></div>
+          <div class="filters__group"><label class="filters__title" for="flt-q">Search</label><div class="input-group"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input class="input" id="flt-q" type="search" name="q" placeholder="Package, city…"></div></div>
+          <div class="filters__group"><label class="filters__title" for="flt-dest">Destination</label><select class="select" id="flt-dest" name="destination"><option value="">All destinations</option></select></div>
+          <fieldset class="filters__group"><legend class="filters__title">Theme</legend><div class="filters__opts filters__opts--chips" data-tag-opts></div></fieldset>
+          <fieldset class="filters__group"><legend class="filters__title">Duration</legend><div class="filters__opts">
+            <label class="check"><input type="checkbox" name="duration" value="1-4"> Up to 4 nights</label>
+            <label class="check"><input type="checkbox" name="duration" value="5-6"> 5 – 6 nights</label>
+            <label class="check"><input type="checkbox" name="duration" value="7-99"> 7 nights or more</label></div></fieldset>
+          <div class="filters__group"><label class="filters__title" for="flt-budget">Max budget (per person)</label><input id="flt-budget" type="range" name="budget" min="10000" max="210000" step="5000" value="210000"><div class="range-out"><span>₹10K</span><output data-budget-out for="flt-budget">Any</output></div></div>
+          <div class="filters__group"><label class="filters__title" for="flt-month">Travel month</label><select class="select" id="flt-month" name="month" data-month-opts><option value="">Any month</option></select></div>
+          <fieldset class="filters__group"><legend class="filters__title">Type</legend><div class="filters__opts">
+            <label class="check"><input type="radio" name="type" value="" checked> All</label>
+            <label class="check"><input type="radio" name="type" value="domestic"> India</label>
+            <label class="check"><input type="radio" name="type" value="international"> International</label></div></fieldset>
+          <button class="btn btn--accent btn--block filters__apply" type="button" data-filters-close>Show <span data-count-btn>0</span> packages</button>
+        </aside>
+        <div>
+          <div class="toolbar">
+            <p class="toolbar__count" aria-live="polite"><span data-hits>0</span> packages<small data-count-note>Prices per person, twin sharing</small></p>
+            <div class="toolbar__actions">
+              <button class="btn btn--outline btn--sm filter-btn" type="button" data-filters-open aria-controls="pkg-filters"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sliders-horizontal"></use></svg>Filters</button>
+              <label class="sr-only" for="sort">Sort by</label>
+              <select class="select" id="sort" data-sort><option value="popular">Most popular</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="duration">Duration</option><option value="rating">Top rated</option></select>
+              <div class="view-toggle" role="group" aria-label="Layout"><button type="button" aria-pressed="true" aria-label="Grid view" data-view="grid"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-layout-grid"></use></svg></button><button type="button" aria-pressed="false" aria-label="List view" data-view="list"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-list"></use></svg></button></div>
+            </div>
+          </div>
+          <div class="active-filters" data-active></div>
+          <h2 class="sr-only">Search results</h2>
+          <div class="results" data-results></div>
+          <div class="results-foot" data-pages></div>
+          <div data-seo></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+
+  <div class="modal promo" id="promo-lightbox" aria-labelledby="promo-title" data-promo hidden></div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/site-header.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/pages/packages.js" defer></script>
+  <script src="../assets/js/modules/promo.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

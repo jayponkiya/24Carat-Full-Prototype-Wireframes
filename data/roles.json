@@ -1,0 +1,169 @@
+{
+  "modules": [
+    {
+      "key": "dashboard",
+      "label": "Dashboard"
+    },
+    {
+      "key": "tasks",
+      "label": "Tasks"
+    },
+    {
+      "key": "leads",
+      "label": "Leads"
+    },
+    {
+      "key": "customers",
+      "label": "Customers"
+    },
+    {
+      "key": "partners",
+      "label": "Agents & Partners"
+    },
+    {
+      "key": "packages",
+      "label": "Packages"
+    },
+    {
+      "key": "destinations",
+      "label": "Destinations"
+    },
+    {
+      "key": "tags",
+      "label": "Vacation tags"
+    },
+    {
+      "key": "custom_packages",
+      "label": "Custom packages"
+    },
+    {
+      "key": "vehicles",
+      "label": "Vehicles"
+    },
+    {
+      "key": "pricing",
+      "label": "Pricing"
+    },
+    {
+      "key": "bookings",
+      "label": "Bookings"
+    },
+    {
+      "key": "documents",
+      "label": "Documents"
+    },
+    {
+      "key": "wallet",
+      "label": "Wallet & credit"
+    },
+    {
+      "key": "content",
+      "label": "Website content"
+    },
+    {
+      "key": "reports",
+      "label": "Reports"
+    },
+    {
+      "key": "employees",
+      "label": "Employees"
+    },
+    {
+      "key": "roles",
+      "label": "Roles & permissions"
+    },
+    {
+      "key": "settings",
+      "label": "Settings"
+    },
+    {
+      "key": "audit",
+      "label": "Audit log"
+    }
+  ],
+  "roles": [
+    {
+      "key": "admin",
+      "label": "Admin",
+      "description": "Full access to every module and setting.",
+      "permissions": [
+        "dashboard",
+        "tasks",
+        "leads",
+        "customers",
+        "partners",
+        "packages",
+        "destinations",
+        "tags",
+        "custom_packages",
+        "vehicles",
+        "pricing",
+        "bookings",
+        "documents",
+        "wallet",
+        "content",
+        "reports",
+        "employees",
+        "roles",
+        "settings",
+        "audit"
+      ]
+    },
+    {
+      "key": "manager",
+      "label": "Manager",
+      "description": "Runs sales and operations; cannot change roles or system settings.",
+      "permissions": [
+        "dashboard",
+        "tasks",
+        "leads",
+        "customers",
+        "partners",
+        "packages",
+        "destinations",
+        "tags",
+        "custom_packages",
+        "vehicles",
+        "pricing",
+        "bookings",
+        "documents",
+        "wallet",
+        "content",
+        "reports",
+        "employees",
+        "audit"
+      ]
+    },
+    {
+      "key": "sales",
+      "label": "Sales",
+      "description": "Works leads, customers, quotations and bookings.",
+      "permissions": [
+        "dashboard",
+        "tasks",
+        "leads",
+        "customers",
+        "packages",
+        "custom_packages",
+        "bookings",
+        "reports"
+      ]
+    },
+    {
+      "key": "operations",
+      "label": "Operations",
+      "description": "Fulfils bookings, verifies documents and manages wallets.",
+      "permissions": [
+        "dashboard",
+        "tasks",
+        "customers",
+        "partners",
+        "bookings",
+        "documents",
+        "wallet",
+        "vehicles",
+        "custom_packages"
+      ]
+    }
+  ]
+}

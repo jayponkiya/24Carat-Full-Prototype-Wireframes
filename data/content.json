@@ -1,0 +1,161 @@
+{
+  "promoLightbox": {
+    "enabled": true,
+    "title": "Early-bird Europe 2027",
+    "text": "Book your summer Europe tour before 31 Jan and save up to ₹15,000 per couple.",
+    "cta": {
+      "label": "View Europe tours",
+      "href": "b2c/packages.html?destination=europe"
+    },
+    "image": "assets/images/packages/switzerland-lauterbrunnen-valley",
+    "frequency": "once-per-session",
+    "pages": [
+      "home"
+    ],
+    "delayMs": 2500,
+    "badge": "Limited period",
+    "code": "EUROEARLY",
+    "endsOffset": 46
+  },
+  "home": {
+    "heroTitle": "Experience the new voyage",
+    "heroSubtitle": "Handcrafted holidays across India and the world — flights, stays and memories, planned by people who have been there.",
+    "slides": [
+      {
+        "image": "assets/images/banners/hero-bali-tanah-lot",
+        "place": "Tanah Lot, Bali",
+        "destination": "bali",
+        "caption": "Sunset temples & pool villas",
+        "priceFrom": 42999
+      },
+      {
+        "image": "assets/images/banners/hero-maldives-resort-aerial",
+        "place": "South Malé Atoll, Maldives",
+        "destination": "maldives",
+        "caption": "Overwater villas for two",
+        "priceFrom": 64999
+      },
+      {
+        "image": "assets/images/banners/hero-kashmir-meadow",
+        "place": "Kashmir Valley",
+        "destination": "kashmir",
+        "caption": "Meadows, lakes & snow peaks",
+        "priceFrom": 18999
+      },
+      {
+        "image": "assets/images/banners/hero-agra-taj-arch",
+        "place": "Agra, Golden Triangle",
+        "destination": "rajasthan",
+        "caption": "Palaces, forts & the Taj",
+        "priceFrom": 21999
+      }
+    ],
+    "offers": [
+      {
+        "id": "OF-1",
+        "title": "Thailand Island Sale",
+        "text": "Phuket + Krabi with Phi Phi speedboat — flat ₹6,000 off per couple.",
+        "code": "ISLAND6K",
+        "discount": "₹6,000 off",
+        "image": "assets/images/banners/offer-thailand-phi-phi",
+        "href": "b2c/packages.html?destination=thailand",
+        "endsOffset": 9
+      },
+      {
+        "id": "OF-2",
+        "title": "Europe Early Bird 2027",
+        "text": "Book summer Europe tours before 31 Jan and save up to ₹15,000 per couple.",
+        "code": "EUROEARLY",
+        "discount": "Up to ₹15,000 off",
+        "image": "assets/images/banners/offer-europe-venice",
+        "href": "b2c/packages.html?destination=europe",
+        "endsOffset": 46
+      },
+      {
+        "id": "OF-3",
+        "title": "Turkey Honeymoon Special",
+        "text": "Free sunrise balloon ride in Cappadocia on 7-night honeymoon packages.",
+        "code": "BALLOONLOVE",
+        "discount": "Free balloon ride",
+        "image": "assets/images/banners/offer-cappadocia-traveller",
+        "href": "b2c/packages.html?tag=HONEYMOON",
+        "endsOffset": 21
+      }
+    ],
+    "gallery": [
+      {
+        "image": "assets/images/misc/gallery-braies-boat",
+        "handle": "@riya.travels",
+        "likes": 1240
+      },
+      {
+        "image": "assets/images/misc/gallery-family-beach-sunset",
+        "handle": "@thekulkarnis",
+        "likes": 986
+      },
+      {
+        "image": "assets/images/misc/gallery-golden-temple",
+        "handle": "@meera.wanders",
+        "likes": 2310
+      },
+      {
+        "image": "assets/images/misc/gallery-backpacker-lake",
+        "handle": "@arjun_outdoors",
+        "likes": 742
+      },
+      {
+        "image": "assets/images/misc/gallery-friends-viewpoint",
+        "handle": "@ananya.iyer",
+        "likes": 1508
+      },
+      {
+        "image": "assets/images/misc/gallery-paris-bridge",
+        "handle": "@harpreet.s",
+        "likes": 873
+      },
+      {
+        "image": "assets/images/misc/gallery-phi-phi-viewpoint",
+        "handle": "@kavya.menon",
+        "likes": 1964
+      },
+      {
+        "image": "assets/images/misc/gallery-hikers-mountain",
+        "handle": "@vikram.desai",
+        "likes": 655
+      },
+      {
+        "image": "assets/images/misc/gallery-old-town-alley",
+        "handle": "@sneha.pillai",
+        "likes": 1122
+      },
+      {
+        "image": "assets/images/misc/gallery-van-road-trip",
+        "handle": "@farhanq",
+        "likes": 804
+      }
+    ],
+    "banners": []
+  },
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About us"
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ"
+    },
+    {
+      "slug": "terms",
+      "title": "Terms & conditions"
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy policy"
+    },
+    {
+      "slug": "cancellation",
+      "title": "Cancellation policy"
+    }
+  ]
+}

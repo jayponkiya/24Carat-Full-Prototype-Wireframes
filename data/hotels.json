@@ -1,0 +1,1512 @@
+[
+  {
+    "id": "HTL-201",
+    "slug": "the-kayon-jungle-resort-ubud",
+    "name": "Kayon Valley Pool Villas",
+    "destinationId": "DST-101",
+    "city": "Ubud",
+    "stars": 5,
+    "rating": 4.8,
+    "reviewCount": 936,
+    "priceFrom": 14800,
+    "image": "assets/images/hotels/wooden-villa-infinity-pool",
+    "amenities": [
+      "Private pool",
+      "Spa",
+      "Free Wi-Fi",
+      "Airport transfer"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "One-bedroom Pool Villa",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 14800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Jungle View Suite",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 11200,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 27400,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Kayon Valley Pool Villas is a 5-star stay in Ubud, loved by our travellers for private pool and spa. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-202",
+    "slug": "azure-bay-resort-goa",
+    "name": "Azure Bay Resort & Spa",
+    "destinationId": "DST-108",
+    "city": "Candolim, Goa",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 1412,
+    "priceFrom": 6400,
+    "image": "assets/images/hotels/resort-pool-blue-hour",
+    "amenities": [
+      "Pool",
+      "Beach access",
+      "Restaurant",
+      "Kids club"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Pool View",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 6400,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 11800,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Azure Bay Resort & Spa is a 4-star stay in Candolim, Goa, loved by our travellers for pool and beach access. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "15 min from the airport"
+  },
+  {
+    "id": "HTL-203",
+    "slug": "skyline-suites-dubai",
+    "name": "Skyline Suites Al Barsha",
+    "destinationId": "DST-102",
+    "city": "Dubai",
+    "stars": 4,
+    "rating": 4.4,
+    "reviewCount": 2210,
+    "priceFrom": 7900,
+    "image": "assets/images/hotels/city-suite-bedroom",
+    "amenities": [
+      "Metro nearby",
+      "Pool",
+      "Gym",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior King",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 7900,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 14600,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Skyline Suites Al Barsha is a 4-star stay in Dubai, loved by our travellers for metro nearby and pool. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "600 m from the main market"
+  },
+  {
+    "id": "HTL-204",
+    "slug": "the-palm-courtyard-goa",
+    "name": "The Palm Courtyard",
+    "destinationId": "DST-108",
+    "city": "Calangute, Goa",
+    "stars": 4,
+    "rating": 4.4,
+    "reviewCount": 1876,
+    "priceFrom": 5200,
+    "image": "assets/images/hotels/palm-courtyard-pool",
+    "amenities": [
+      "Pool",
+      "Bar",
+      "Free Wi-Fi",
+      "Near beach"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 5200,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 9600,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "The Palm Courtyard is a 4-star stay in Calangute, Goa, loved by our travellers for pool and bar. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-205",
+    "slug": "coral-cove-infinity-resort-phuket",
+    "name": "Coral Cove Infinity Resort",
+    "destinationId": "DST-104",
+    "city": "Kata, Phuket",
+    "stars": 5,
+    "rating": 4.7,
+    "reviewCount": 2045,
+    "priceFrom": 9800,
+    "image": "assets/images/hotels/infinity-pool-seaview",
+    "amenities": [
+      "Infinity pool",
+      "Sea view",
+      "Spa",
+      "Kids club"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 9800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 18100,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Coral Cove Infinity Resort is a 5-star stay in Kata, Phuket, loved by our travellers for infinity pool and sea view. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-206",
+    "slug": "nusa-dua-tropical-retreat",
+    "name": "Nusa Dua Tropical Retreat",
+    "destinationId": "DST-101",
+    "city": "Nusa Dua, Bali",
+    "stars": 5,
+    "rating": 4.8,
+    "reviewCount": 1530,
+    "priceFrom": 12400,
+    "image": "assets/images/hotels/tropical-resort-pool",
+    "amenities": [
+      "Lagoon pool",
+      "Private beach",
+      "Spa",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 12400,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 22900,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Nusa Dua Tropical Retreat is a 5-star stay in Nusa Dua, Bali, loved by our travellers for lagoon pool and private beach. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "15 min from the airport"
+  },
+  {
+    "id": "HTL-207",
+    "slug": "rambagh-heritage-haveli-jaipur",
+    "name": "Rambagh Heritage Haveli",
+    "destinationId": "DST-109",
+    "city": "Jaipur",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 982,
+    "priceFrom": 7600,
+    "image": "assets/images/hotels/heritage-suite-sunlit",
+    "amenities": [
+      "Heritage property",
+      "Rooftop dining",
+      "Pool",
+      "Cultural evenings"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 7600,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 14100,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Rambagh Heritage Haveli is a 4-star stay in Jaipur, loved by our travellers for heritage property and rooftop dining. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "600 m from the main market"
+  },
+  {
+    "id": "HTL-208",
+    "slug": "snow-peak-retreat-manali",
+    "name": "Snow Peak Retreat",
+    "destinationId": "DST-110",
+    "city": "Old Manali",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 1264,
+    "priceFrom": 4900,
+    "image": "assets/images/hotels/mountain-view-room",
+    "amenities": [
+      "Mountain view",
+      "Bonfire",
+      "Restaurant",
+      "Free parking"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 4900,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 9100,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Snow Peak Retreat is a 4-star stay in Old Manali, loved by our travellers for mountain view and bonfire. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-209",
+    "slug": "marina-grand-singapore",
+    "name": "Marina Grand Hotel",
+    "destinationId": "DST-105",
+    "city": "Marina Bay, Singapore",
+    "stars": 5,
+    "rating": 4.6,
+    "reviewCount": 3310,
+    "priceFrom": 16800,
+    "image": "assets/images/hotels/business-hotel-king",
+    "amenities": [
+      "Rooftop pool",
+      "Gym",
+      "MRT nearby",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 16800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 31100,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Marina Grand Hotel is a 5-star stay in Marina Bay, Singapore, loved by our travellers for rooftop pool and gym. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-210",
+    "slug": "houseboat-lagoon-resort-alleppey",
+    "name": "Lagoon Lake Resort",
+    "destinationId": "DST-107",
+    "city": "Alleppey, Kerala",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 744,
+    "priceFrom": 6100,
+    "image": "assets/images/hotels/lakeside-resort-pool",
+    "amenities": [
+      "Lake view",
+      "Ayurveda spa",
+      "Pool",
+      "Houseboat jetty"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 6100,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 11300,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Lagoon Lake Resort is a 4-star stay in Alleppey, Kerala, loved by our travellers for lake view and ayurveda spa. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-211",
+    "slug": "villa-azure-maldives",
+    "name": "Villa Azure Maldives",
+    "destinationId": "DST-103",
+    "city": "South Malé Atoll",
+    "stars": 5,
+    "rating": 4.9,
+    "reviewCount": 1121,
+    "priceFrom": 42500,
+    "image": "assets/images/hotels/villa-pool-evening",
+    "amenities": [
+      "Water villas",
+      "All-inclusive option",
+      "Seaplane",
+      "Spa"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 42500,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 78600,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Villa Azure Maldives is a 5-star stay in South Malé Atoll, loved by our travellers for water villas and all-inclusive option. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-212",
+    "slug": "dal-view-boutique-srinagar",
+    "name": "Dal View Boutique Hotel",
+    "destinationId": "DST-106",
+    "city": "Srinagar, Kashmir",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 612,
+    "priceFrom": 5600,
+    "image": "assets/images/hotels/boutique-room-garden",
+    "amenities": [
+      "Lake view",
+      "Garden",
+      "Kashmiri cuisine",
+      "Heating"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Breakfast",
+        "price": 5600,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 10400,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Dal View Boutique Hotel is a 4-star stay in Srinagar, Kashmir, loved by our travellers for lake view and garden. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "15 min from the airport"
+  },
+  {
+    "id": "HTL-213",
+    "slug": "seminyak-beach-retreat",
+    "name": "Seminyak Beach Retreat",
+    "destinationId": "DST-101",
+    "city": "Seminyak, Bali",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 612,
+    "priceFrom": 8900,
+    "image": "assets/images/hotels/thatched-resort-pool",
+    "amenities": [
+      "Beachfront",
+      "Pool",
+      "Spa",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 8900,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 11400,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 16500,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Seminyak Beach Retreat is a 4-star stay in Seminyak, Bali, loved by our travellers for beachfront and pool. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "600 m from the main market"
+  },
+  {
+    "id": "HTL-214",
+    "slug": "jumeirah-bay-grand",
+    "name": "Jumeirah Bay Grand",
+    "destinationId": "DST-102",
+    "city": "Jumeirah, Dubai",
+    "stars": 5,
+    "rating": 4.7,
+    "reviewCount": 1823,
+    "priceFrom": 18500,
+    "image": "assets/images/hotels/grand-lobby-chandelier",
+    "amenities": [
+      "Private beach",
+      "Kids club",
+      "Spa",
+      "Indian restaurant"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 18500,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Premier Sea/Lake View",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 23700,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Signature Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 34200,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Jumeirah Bay Grand is a 5-star stay in Jumeirah, Dubai, loved by our travellers for private beach and kids club. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-215",
+    "slug": "deira-city-suites",
+    "name": "Deira City Suites",
+    "destinationId": "DST-102",
+    "city": "Deira, Dubai",
+    "stars": 3,
+    "rating": 4.2,
+    "reviewCount": 988,
+    "priceFrom": 5400,
+    "image": "assets/images/hotels/city-room-grey",
+    "amenities": [
+      "Metro nearby",
+      "Free Wi-Fi",
+      "Breakfast",
+      "Airport shuttle"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 5400,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 6900,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 10000,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Deira City Suites is a 3-star stay in Deira, Dubai, loved by our travellers for metro nearby and free wi-fi. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-216",
+    "slug": "coral-lagoon-island-resort",
+    "name": "Coral Lagoon Island Resort",
+    "destinationId": "DST-103",
+    "city": "South Malé Atoll",
+    "stars": 5,
+    "rating": 4.9,
+    "reviewCount": 544,
+    "priceFrom": 38500,
+    "image": "assets/images/hotels/deck-infinity-pool",
+    "amenities": [
+      "Overwater villas",
+      "All-inclusive",
+      "House reef",
+      "Spa"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 38500,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Premier Sea/Lake View",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 49300,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Signature Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 71200,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Coral Lagoon Island Resort is a 5-star stay in South Malé Atoll, loved by our travellers for overwater villas and all-inclusive. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "15 min from the airport"
+  },
+  {
+    "id": "HTL-217",
+    "slug": "patong-bay-hillside",
+    "name": "Patong Bay Hillside",
+    "destinationId": "DST-104",
+    "city": "Patong, Phuket",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 1340,
+    "priceFrom": 6800,
+    "image": "assets/images/hotels/cliff-resort-sunset",
+    "amenities": [
+      "Sea view",
+      "Infinity pool",
+      "Spa",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 6800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 8700,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 12600,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Patong Bay Hillside is a 4-star stay in Patong, Phuket, loved by our travellers for sea view and infinity pool. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "600 m from the main market"
+  },
+  {
+    "id": "HTL-218",
+    "slug": "sukhumvit-sky-hotel",
+    "name": "Sukhumvit Sky Hotel",
+    "destinationId": "DST-104",
+    "city": "Sukhumvit, Bangkok",
+    "stars": 4,
+    "rating": 4.4,
+    "reviewCount": 2210,
+    "priceFrom": 5900,
+    "image": "assets/images/hotels/rooftop-infinity-sea",
+    "amenities": [
+      "Rooftop pool",
+      "BTS nearby",
+      "Gym",
+      "Breakfast"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 5900,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 7600,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 10900,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Sukhumvit Sky Hotel is a 4-star stay in Sukhumvit, Bangkok, loved by our travellers for rooftop pool and bts nearby. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-219",
+    "slug": "marina-bayfront-hotel",
+    "name": "Marina Bayfront Hotel",
+    "destinationId": "DST-105",
+    "city": "Marina Bay, Singapore",
+    "stars": 5,
+    "rating": 4.7,
+    "reviewCount": 3104,
+    "priceFrom": 21400,
+    "image": "assets/images/hotels/highrise-resort-garden",
+    "amenities": [
+      "Skyline view",
+      "Pool",
+      "Club lounge",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 21400,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Premier Sea/Lake View",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 27400,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Signature Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 39600,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Marina Bayfront Hotel is a 5-star stay in Marina Bay, Singapore, loved by our travellers for skyline view and pool. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-220",
+    "slug": "dal-lake-heritage-houseboat",
+    "name": "Dal Lake Heritage Houseboat",
+    "destinationId": "DST-106",
+    "city": "Dal Lake, Srinagar",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 402,
+    "priceFrom": 7200,
+    "image": "assets/images/hotels/heritage-library-suite",
+    "amenities": [
+      "Shikara transfers",
+      "Kashmiri meals",
+      "Lake view",
+      "Heater"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 7200,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 9200,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 13300,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Dal Lake Heritage Houseboat is a 4-star stay in Dal Lake, Srinagar, loved by our travellers for shikara transfers and kashmiri meals. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-221",
+    "slug": "munnar-tea-hills-resort",
+    "name": "Munnar Tea Hills Resort",
+    "destinationId": "DST-107",
+    "city": "Munnar, Kerala",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 874,
+    "priceFrom": 6400,
+    "image": "assets/images/hotels/resort-pool-hills",
+    "amenities": [
+      "Valley view",
+      "Pool",
+      "Ayurveda spa",
+      "Plantation walk"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 6400,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 8200,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 11800,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Munnar Tea Hills Resort is a 4-star stay in Munnar, Kerala, loved by our travellers for valley view and pool. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-222",
+    "slug": "candolim-palm-grove",
+    "name": "Candolim Palm Grove",
+    "destinationId": "DST-108",
+    "city": "Candolim, Goa",
+    "stars": 4,
+    "rating": 4.4,
+    "reviewCount": 1532,
+    "priceFrom": 5200,
+    "image": "assets/images/hotels/courtyard-palm-pool",
+    "amenities": [
+      "Pool",
+      "Beach shuttle",
+      "Bar",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 5200,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 6700,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 9600,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Candolim Palm Grove is a 4-star stay in Candolim, Goa, loved by our travellers for pool and beach shuttle. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "15 min from the airport"
+  },
+  {
+    "id": "HTL-223",
+    "slug": "udaipur-lake-palace-view",
+    "name": "Udaipur Lake Palace View",
+    "destinationId": "DST-109",
+    "city": "Lake Pichola, Udaipur",
+    "stars": 5,
+    "rating": 4.8,
+    "reviewCount": 920,
+    "priceFrom": 16800,
+    "image": "assets/images/hotels/white-living-suite",
+    "amenities": [
+      "Lake view",
+      "Rooftop dining",
+      "Spa",
+      "Heritage walk"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Deluxe Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 16800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Premier Sea/Lake View",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 21500,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Signature Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 31100,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Udaipur Lake Palace View is a 5-star stay in Lake Pichola, Udaipur, loved by our travellers for lake view and rooftop dining. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "600 m from the main market"
+  },
+  {
+    "id": "HTL-224",
+    "slug": "jaipur-pink-city-haveli",
+    "name": "Jaipur Pink City Haveli",
+    "destinationId": "DST-109",
+    "city": "Old City, Jaipur",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 711,
+    "priceFrom": 6100,
+    "image": "assets/images/hotels/boutique-room-mustard",
+    "amenities": [
+      "Heritage haveli",
+      "Rooftop café",
+      "Folk evenings",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 6100,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 7800,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 11300,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Jaipur Pink City Haveli is a 4-star stay in Old City, Jaipur, loved by our travellers for heritage haveli and rooftop café. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-225",
+    "slug": "manali-cedar-cottages",
+    "name": "Manali Cedar Cottages",
+    "destinationId": "DST-110",
+    "city": "Old Manali, Himachal",
+    "stars": 3,
+    "rating": 4.4,
+    "reviewCount": 664,
+    "priceFrom": 3900,
+    "image": "assets/images/hotels/hill-resort-pool",
+    "amenities": [
+      "Mountain view",
+      "Bonfire",
+      "Room heater",
+      "Café"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 3900,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 5000,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 7200,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Manali Cedar Cottages is a 3-star stay in Old Manali, Himachal, loved by our travellers for mountain view and bonfire. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-226",
+    "slug": "havelock-shore-resort",
+    "name": "Havelock Shore Resort",
+    "destinationId": "DST-111",
+    "city": "Havelock, Andaman",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 489,
+    "priceFrom": 8700,
+    "image": "assets/images/hotels/garden-residence-pool",
+    "amenities": [
+      "Beach access",
+      "Scuba desk",
+      "Pool",
+      "Seafood restaurant"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 8700,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 11100,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 16100,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Havelock Shore Resort is a 4-star stay in Havelock, Andaman, loved by our travellers for beach access and scuba desk. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "15 min from the airport"
+  },
+  {
+    "id": "HTL-227",
+    "slug": "gangtok-mountain-crest",
+    "name": "Gangtok Mountain Crest",
+    "destinationId": "DST-116",
+    "city": "MG Marg, Gangtok",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 352,
+    "priceFrom": 5600,
+    "image": "assets/images/hotels/bright-twin-room",
+    "amenities": [
+      "Kanchenjunga view",
+      "Heater",
+      "Restaurant",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 5600,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 7200,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 10400,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Gangtok Mountain Crest is a 4-star stay in MG Marg, Gangtok, loved by our travellers for kanchenjunga view and heater. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "600 m from the main market"
+  },
+  {
+    "id": "HTL-228",
+    "slug": "lucerne-lakeside-hotel",
+    "name": "Lucerne Lakeside Hotel",
+    "destinationId": "DST-112",
+    "city": "Lucerne, Switzerland",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 1205,
+    "priceFrom": 19800,
+    "image": "assets/images/hotels/glass-wall-bedroom",
+    "amenities": [
+      "Lake view",
+      "Breakfast",
+      "Swiss Pass desk",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 19800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 25300,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 36600,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Lucerne Lakeside Hotel is a 4-star stay in Lucerne, Switzerland, loved by our travellers for lake view and breakfast. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  },
+  {
+    "id": "HTL-229",
+    "slug": "sultanahmet-boutique-inn",
+    "name": "Sultanahmet Boutique Inn",
+    "destinationId": "DST-113",
+    "city": "Sultanahmet, Istanbul",
+    "stars": 4,
+    "rating": 4.6,
+    "reviewCount": 1477,
+    "priceFrom": 7400,
+    "image": "assets/images/hotels/city-room-sofa",
+    "amenities": [
+      "Old city",
+      "Rooftop terrace",
+      "Turkish breakfast",
+      "Airport transfer"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 7400,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 9500,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 13700,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Sultanahmet Boutique Inn is a 4-star stay in Sultanahmet, Istanbul, loved by our travellers for old city and rooftop terrace. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "1.2 km from city centre"
+  },
+  {
+    "id": "HTL-230",
+    "slug": "old-quarter-signature",
+    "name": "Old Quarter Signature",
+    "destinationId": "DST-114",
+    "city": "Hoan Kiem, Hanoi",
+    "stars": 4,
+    "rating": 4.5,
+    "reviewCount": 1036,
+    "priceFrom": 4800,
+    "image": "assets/images/hotels/minimal-teak-room",
+    "amenities": [
+      "Lake walk",
+      "Spa",
+      "Cooking class",
+      "Free Wi-Fi"
+    ],
+    "rooms": [
+      {
+        "id": "RM-1",
+        "name": "Superior Room",
+        "occupancy": 2,
+        "board": "Room only",
+        "price": 4800,
+        "size": "28 m²",
+        "bed": "King or twin",
+        "refundable": false
+      },
+      {
+        "id": "RM-2",
+        "name": "Deluxe Room",
+        "occupancy": 3,
+        "board": "Breakfast",
+        "price": 6100,
+        "size": "36 m²",
+        "bed": "King",
+        "refundable": true
+      },
+      {
+        "id": "RM-3",
+        "name": "Family Suite",
+        "occupancy": 4,
+        "board": "Breakfast & dinner",
+        "price": 8900,
+        "size": "52 m²",
+        "bed": "King + sofa bed",
+        "refundable": true
+      }
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "description": "Old Quarter Signature is a 4-star stay in Hoan Kiem, Hanoi, loved by our travellers for lake walk and spa. Rooms are spacious, the staff speak Hindi and English, and vegetarian / Jain meals are available on request.",
+    "distance": "0.4 km from the beach"
+  }
+]

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>24 Carat Vacations — Prototype Launcher</title>
+  <meta name="description" content="Clickable prototype of the 24 Carat Vacations B2C website, B2B partner portal and CRM.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="logo.png">
+  <link rel="preload" href="assets/images/banners/maldives-aerial-lagoon-1920.webp" as="image" imagesrcset="assets/images/banners/maldives-aerial-lagoon-960.webp 960w, assets/images/banners/maldives-aerial-lagoon-1920.webp 1920w" imagesizes="100vw">
+  <link rel="preload" href="assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="assets/css/pages/launcher.css">
+</head>
+<body class="theme-b2c" data-app="launcher">
+  <a class="skip-link" href="#apps">Skip to apps</a>
+
+  <header class="launch-hero">
+    <img class="launch-hero__bg" src="assets/images/banners/maldives-aerial-lagoon-1920.webp" srcset="assets/images/banners/maldives-aerial-lagoon-960.webp 960w, assets/images/banners/maldives-aerial-lagoon-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" data-kenburns fetchpriority="high">
+    <div class="container launch-hero__inner">
+      <img class="launch-hero__logo" src="logo.png" width="564" height="322" alt="24 Carat Vacations — Experience the new voyage">
+      <p class="eyebrow launch-hero__eyebrow">Interactive prototype · v0.1</p>
+      <h1 class="display" data-split>Three apps. One voyage.</h1>
+      <p class="lead launch-hero__lead">A fully clickable preview of the customer website, the B2B partner portal and the CRM &amp; admin — running entirely in your browser with demo data.</p>
+      <div class="cluster">
+        <a class="btn btn--accent btn--lg" href="#apps" data-magnetic>Open an app <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <a class="btn btn--glass btn--lg" href="docs/ui-kit.html">View UI kit</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="apps" aria-labelledby="apps-h">
+      <div class="container">
+        <div class="row-between mb-6">
+          <div><span class="eyebrow">Choose an app</span><h2 id="apps-h" class="mt-2">Where would you like to start?</h2></div>
+          <p class="text-muted">Each app is built phase by phase. Locked apps open as soon as their phase is delivered.</p>
+        </div>
+        <div class="app-cards" data-app-cards></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="logins-h">
+      <div class="container">
+        <span class="eyebrow">Demo logins</span>
+        <h2 id="logins-h" class="mt-2 mb-4">One click to copy, any login page to paste.</h2>
+        <p class="text-muted mb-6">All passwords are <code class="kbd">Demo@123</code>. These are fake accounts — there is no real authentication in this prototype.</p>
+        <div class="login-grid" data-login-chips></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="build-h">
+      <div class="container">
+        <span class="eyebrow">Build progress</span>
+        <h2 id="build-h" class="mt-2 mb-6">13 phases from foundation to handover</h2>
+        <ol class="phase-list" role="list" data-phases></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="launch-foot">
+    <div class="container row-between">
+      <span>© 2026 24 Carat Vacations Pvt Ltd · <button type="button" class="link" data-reset-demo>Reset demo data</button></span>
+      <span class="credit">Design &amp; Development by <a href="https://www.letvarsolution.com/" target="_blank" rel="noopener">Letvar Solution</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/lucide/icons.js"></script>
+  <script src="assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis/lenis.min.js" defer></script>
+  <script src="assets/js/core/paths.js" defer></script>
+  <script src="assets/js/core/store.js" defer></script>
+  <script src="assets/js/core/format.js" defer></script>
+  <script src="assets/js/core/api.js" defer></script>
+  <script src="assets/js/core/include.js" defer></script>
+  <script src="assets/js/core/router-guard.js" defer></script>
+  <script src="assets/js/core/ui.js" defer></script>
+  <script src="assets/js/core/motion.js" defer></script>
+  <script src="assets/js/pages/launcher.js" defer></script>
+  <script src="assets/js/core/app.js" defer></script>
+</body>
+</html>

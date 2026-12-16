@@ -1,0 +1,22 @@
+/* Badges, chips, avatars */
+.badge{--b-bg:var(--neutral-50);--b-fg:var(--neutral-ink);display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:var(--r-pill);background:var(--b-bg);color:var(--b-fg);font-size:var(--fs-xs);font-weight:600;line-height:1.4;white-space:nowrap}
+.badge--dot::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.badge--success{--b-bg:var(--success-50);--b-fg:var(--success-ink)}
+.badge--warning{--b-bg:var(--warning-50);--b-fg:var(--warning-ink)}
+.badge--danger{--b-bg:var(--danger-50);--b-fg:var(--danger-ink)}
+.badge--info{--b-bg:var(--info-50);--b-fg:var(--info-ink)}
+.badge--primary{--b-bg:var(--brand-navy-50);--b-fg:var(--brand-navy-deep)}
+.badge--gold{--b-bg:var(--brand-gold);--b-fg:var(--brand-navy-ink)}
+.badge--solid{--b-bg:var(--brand-navy-deep);--b-fg:var(--white)}
+.badge-dot{width:9px;height:9px;border-radius:50%;background:var(--danger);box-shadow:0 0 0 2px var(--surface)}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 var(--sp-4);border:1.5px solid var(--line);border-radius:var(--r-pill);background:var(--surface);color:var(--ink-2);font-size:var(--fs-sm);font-weight:500;cursor:pointer;transition:all var(--dur-2) var(--ease-out)}
+.chip:hover{border-color:var(--color-primary);color:var(--color-primary)}
+.chip.is-active,.chip[aria-pressed="true"]{background:var(--brand-navy-deep);border-color:var(--brand-navy-deep);color:var(--white)}
+.chip--gold.is-active{background:var(--brand-gold);border-color:var(--brand-gold);color:var(--brand-navy-ink)}
+.chip__remove{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--surface-3)}
+.avatar{--size:40px;width:var(--size);height:var(--size);flex:none;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--brand-navy-100);color:var(--brand-navy-deep);font-weight:700;font-size:calc(var(--size) * .38);box-shadow:0 0 0 2px var(--surface)}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar--sm{--size:32px}.avatar--lg{--size:56px}.avatar--xl{--size:88px}
+.avatar-group{display:flex}
+.avatar-group .avatar{margin-left:-10px}
+.avatar-group .avatar:first-child{margin-left:0}

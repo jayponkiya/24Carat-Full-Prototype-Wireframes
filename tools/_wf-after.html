@@ -1,0 +1,101 @@
+
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const S={};D.screens.forEach((s,i)=>{s.n=i+1;S[s.key]=s});
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let app='all',flow=null,cur=null;
+const $=id=>document.getElementById(id);
+const X='<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 2 L98 98 M98 2 L2 98" stroke="#888" stroke-width="1.2" vector-effect="non-scaling-stroke" fill="none"/></svg>';
+function chart(e){const w=e.w,h=e.h;let g='';
+ if(e.k==='bar'){const v=[.9,.7,.45,.38,.3,.2,.5];const n=e.s.split(',').length>1?e.s.split(',').length:6;const bw=(w-40)/n;
+  for(let i=0;i<n;i++){const bh=(h-50)*v[i%v.length];g+=`<rect x="${30+i*bw+bw*.15}" y="${h-28-bh}" width="${bw*.7}" height="${bh}" fill="#ddd" stroke="#333" stroke-width="2"/>`;
+   const lab=(e.s.split(',')[i]||'').trim();g+=`<text x="${30+i*bw+bw/2}" y="${h-10}" font-size="11" text-anchor="middle" fill="#555">${esc(lab.length>14?lab.slice(0,13)+'…':lab)}</text>`}}
+ else if(e.k==='line'){const pts=[.3,.45,.4,.62,.58,.8].map((v,i)=>`${30+i*(w-50)/5},${h-28-(h-50)*v}`).join(' ');g=`<polyline points="${pts}" fill="none" stroke="#333" stroke-width="2.5"/>`;
+  ['Jul','Aug','Sep','Oct','Nov','Dec'].forEach((m,i)=>g+=`<text x="${30+i*(w-50)/5}" y="${h-10}" font-size="11" text-anchor="middle" fill="#555">${m}</text>`)}
+ else{g=`<circle cx="${w/2}" cy="${h/2}" r="${Math.min(w,h)/2-6}" fill="#eee" stroke="#333" stroke-width="2"/>`}
+ return `<svg width="${w}" height="${h}" role="img" aria-label="${esc(e.s||'chart')}"><line x1="28" y1="6" x2="28" y2="${h-26}" stroke="#333" stroke-width="2"/><line x1="28" y1="${h-26}" x2="${w-4}" y2="${h-26}" stroke="#333" stroke-width="2"/>${g}</svg>`}
+function cell(t){t=String(t);
+ if(t==='[img]')return '<span class="tn"></span>';
+ if(t==='[ ]')return '<span class="ck" style="display:inline-flex"><i></i></span>';
+ if(t==='[x]')return '<span class="ck" style="display:inline-flex"><i>✓</i></span>';
+ return esc(t).replace(/\[([^\]]+)\]/g,'<span class="pp">$1</span>')}
+function el(e){const st=`left:${e.x}px;top:${e.y}px;width:${e.w}px;height:${e.h}px;`;const hot=e.href&&S[e.href]?` hot" data-go="${e.href}`:'';
+ const fs=e.fs?`font-size:${e.fs}px;`:'';const fw=e.b?'font-weight:700;':'';const al=e.al==='c'?'text-align:center;':'';const c=e.c==='m'?' m':e.c==='inv'?' inv':'';
+ switch(e.t){
+ case 'box':return `<div class="e bx${e.fill?' f-'+e.fill:''}${e.dash?' dash':''}${hot}" style="${st}${e.r?'border-radius:'+e.r+'px;':''}"></div>`;
+ case 'h1':return `<div class="e${hot}" style="${st}${fs}font-weight:700;white-space:nowrap">${esc(e.s)}</div>`;
+ case 'lbl':return `<div class="e${c}${hot}" style="${st}${fs}${fw}${al}">${esc(e.s)}</div>`;
+ case 'p':return `<div class="e${c}" style="${st}${fs}white-space:pre-wrap">${esc(e.s)}</div>`;
+ case 'btn':return `<div class="e bt${e.pr?' pr':''}${e.sm?' sm':''}${hot}" style="${st}">${esc(e.s)}</div>`;
+ case 'lnk':return `<div class="e lk${hot}" style="${st}${fs}">${esc(e.s)}</div>`;
+ case 'inp':case 'date':case 'srch':return `<div class="e in${hot}" style="${st}">${e.t==='srch'?'⌕ ':''}${esc(e.s)}${e.t==='date'?'<span style="position:absolute;right:8px">▦</span>':''}</div>`;
+ case 'sel':return `<div class="e in sl${hot}" style="${st}">${esc(String(e.s).replace(/\s+v$/,''))}<span style="position:absolute;right:9px;color:#333">▾</span></div>`;
+ case 'ta':return `<div class="e in ta" style="${st}">${esc(e.s)}</div>`;
+ case 'chk':return `<div class="e ck${hot}" style="${st}"><i>${e.on?'✓':''}</i>${esc(e.s)}</div>`;
+ case 'rad':return `<div class="e ck" style="${st}"><i class="r">${e.on?'●':''}</i>${esc(e.s)}</div>`;
+ case 'sw':return `<div class="e ck sw${e.on?' on':''}" style="${st}"><i></i>${esc(e.s)}</div>`;
+ case 'img':return `<div class="e im" style="${st}">${X}${e.s?'<span>'+esc(e.s)+'</span>':''}</div>`;
+ case 'hr':return `<div class="e hrl" style="${st}"></div>`;
+ case 'pill':return `<div class="e pl${hot}" style="${st}">${esc(e.s)}</div>`;
+ case 'note':return `<div class="e nt" style="${st}">${esc(e.s)}</div>`;
+ case 'chart':return `<div class="e" style="${st}">${chart(e)}</div>`;
+ case 'tabs':return `<div class="e tb" style="${st}">${e.items.map((t,i)=>{const h=e.hrefs&&e.hrefs[i];return `<span class="${i===e.sel?'s':''}${h&&i!==e.sel?' hot" data-go="'+h:''}">${esc(t)}</span>`}).join('')}</div>`;
+ case 'crumb':return `<div class="e cr" style="${st}">${e.items.map((t,i)=>{const h=e.hrefs&&e.hrefs[i];return h?`<a class="hot" data-go="${h}">${esc(t)}</a>`:esc(t)}).join(' &gt; ')}</div>`;
+ }return ''}
+const _el=el;
+function render(e){if(e.t!=='grid')return _el(e);const cw=e.cw||e.rows[0].map(()=>1/e.rows[0].length);const st=`left:${e.x}px;top:${e.y}px;width:${e.w}px;height:${e.h}px;`;
+ return `<div class="e gd" style="${st}"><table><colgroup>${cw.map(f=>`<col style="width:${(f*100).toFixed(2)}%">`).join('')}</colgroup>${e.rows.map((r,i)=>{const h=e.rh&&e.rh[i];return `<tr style="height:${e.rowh}px"${i&&h&&S[h]?` class="rl" data-go="${h}"`:''}>${r.map(c=>`<td>${cell(c)}</td>`).join('')}</tr>`}).join('')}</table></div>`}
+function paperH(s,scale){return `<div class="paper" style="width:${s.w}px;height:${s.h}px;transform:scale(${scale})">${s.els.map(render).join('')}</div>`}
+function vis(s){return app==='all'||s.app===app}
+function list(){const q=$('q').value.trim().toLowerCase();let h='',lastA='',lastS='';
+ D.screens.filter(vis).filter(s=>!q||(s.title+' '+s.route+' '+s.section).toLowerCase().includes(q)).forEach(s=>{
+  if(s.app!==lastA){h+=`<h2>${esc(s.app)}</h2>`;lastA=s.app;lastS=''}
+  if(s.section!==lastS){h+=`<h3>${esc(s.section)}</h3>`;lastS=s.section}
+  h+=`<a href="#${s.key}" class="${s.key===cur?'on':''}"><small>${s.n}</small>${esc(s.title)}</a>`});
+ $('list').innerHTML=h||'<p class="empty">No screen matches.</p>'}
+function fit(){const st=document.querySelector('.main .stage');if(!st||!cur)return;const s=S[cur];const w=st.clientWidth;const sc=Math.min(1,w/s.w);
+ const p=st.querySelector('.paper');p.style.transform=`scale(${sc})`;st.style.height=(s.h*sc)+'px'}
+function show(key){cur=key;const s=S[key];const fl=flow?D.flows[flow]:null;let top='';
+ if(fl){const i=fl.steps.indexOf(key);top=`<div class="flowbar"><b>${esc(fl.code)} ${esc(fl.name)}</b><div class="st">${fl.steps.map((k,j)=>`<a href="#${k}" data-step="${j}" class="${j===i?'on':''}">${j+1}. ${esc(S[k].title)}</a>`).join('')}</div><button id="pv" ${i<=0?'disabled':''}>← Prev</button><button id="nx" ${i<0||i>=fl.steps.length-1?'disabled':''}>Next →</button><button id="xf">Exit flow</button></div>`}
+ else top=`<div class="pager"><span class="t">Screen ${s.n} of ${D.screens.length} · click any highlighted element to move on, like the real product</span><button id="pv2">← Previous screen</button><button id="nx2">Next screen →</button></div>`;
+ $('main').innerHTML=top+`<div class="stage">${paperH(s,1)}</div>`;
+ const outs=[...new Set(s.els.filter(e=>!e.sh).flatMap(e=>[e.href,...(e.hrefs||[]),...(e.rh||[])]).filter(k=>k&&S[k]&&k!==key))];
+ const ins=D.screens.filter(o=>o.key!==key&&o.els.some(e=>!e.sh&&[e.href,...(e.hrefs||[]),...(e.rh||[])].includes(key)));
+ const fls=Object.values(D.flows).filter(f=>f.steps.includes(key));
+ $('side').innerHTML=`<h2>${esc(s.title)}</h2><code>${esc(s.route)}</code><div style="margin-top:6px;color:var(--mut);font-size:13px">${esc(s.app)} · ${esc(s.section)}</div>
+ <h4>UX and behaviour notes</h4><ul>${s.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
+ <h4>Clicks on this screen lead to <span style="font-weight:400">(besides the menu)</span></h4><div class="chips">${outs.map(k=>`<a href="#${k}">${esc(S[k].title)}</a>`).join('')||'<span class="empty">None</span>'}</div>
+ <h4>Reached from</h4><div class="chips">${ins.slice(0,14).map(o=>`<a href="#${o.key}">${esc(o.title)}</a>`).join('')}${ins.length>14?`<span class="empty">+${ins.length-14} more</span>`:''}</div>
+ <h4>Part of flows</h4><div class="chips">${fls.map(f=>`<a href="#${f.steps[0]}" data-flow="${f.code}">${esc(f.code)} ${esc(f.name)}</a>`).join('')||'<span class="empty">None</span>'}</div>`;
+ fit();list();
+ const nav=d=>{const v=D.screens;const i=v.indexOf(s);const n=v[(i+d+v.length)%v.length];location.hash=n.key};
+ if($('pv2')){$('pv2').onclick=()=>nav(-1);$('nx2').onclick=()=>nav(1)}
+ if(fl){const i=fl.steps.indexOf(key);$('pv').onclick=()=>{if(i>0)location.hash=fl.steps[i-1]};$('nx').onclick=()=>{if(i<fl.steps.length-1)location.hash=fl.steps[i+1]};$('xf').onclick=()=>{flow=null;$('flowSel').value='';show(key)}}
+ window.scrollTo({top:0})}
+function map(){cur=null;let h=`<p class="intro">${D.screens.length} wireframes for the B2B portal and the CRM &amp; admin panel, drawn from the Pages and Flows document. Open any screen and click the highlighted buttons, links, tabs and table rows to move through the product, or pick a numbered flow to step through it.</p><h2 style="margin:6px 0 8px;font-size:18px">Flows</h2><div class="flows">${Object.values(D.flows).filter(f=>app==='all'||f.steps.some(k=>S[k].app===app)).map(f=>`<a href="#${f.steps[0]}" data-flow="${f.code}"><b>${esc(f.code)} · ${esc(f.name)}</b><br><small>${esc(f.actor)} · ${f.steps.length} steps</small></a>`).join('')}</div><div class="map">`;
+ let lastA='',lastS='';D.screens.filter(vis).forEach(s=>{if(s.app!==lastA){h+=`<h2>${esc(s.app)}</h2>`;lastA=s.app;lastS=''}if(s.section!==lastS){h+=`<h3>${esc(s.section)}</h3>`;lastS=s.section}
+  h+=`<a class="card" href="#${s.key}"><div class="th" data-k="${s.key}"></div><b>${s.n}. ${esc(s.title)}</b><small>${esc(s.route)}</small></a>`});
+ $('main').innerHTML=h+'</div>';$('side').innerHTML=`<h2>How to use</h2><ul><li>Site map shows every screen; click one to open it.</li><li>On a screen, click buttons, links, tabs, breadcrumbs and table rows. Turn on <b>Show clickable areas</b> to see every hotspot; clicking blank paper flashes them too.</li><li><b>Step through a flow</b> walks a numbered journey (F6 to F19) with Next and Previous; arrow keys work too.</li><li>Yellow sticky notes and the notes panel carry UX rules and states for developers.</li><li>The Balsamiq project file (.bmpr) with the same screens and links is shared alongside this page.</li></ul>`;
+ list();thumbs();window.scrollTo({top:0})}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const d=x.target;if(!d.firstChild){const s=S[d.dataset.k];const sc=d.clientWidth/s.w;d.innerHTML=paperH(s,sc)}io.unobserve(d)}}),{rootMargin:'300px'});
+function thumbs(){document.querySelectorAll('.th').forEach(d=>io.observe(d))}
+function route(){const k=location.hash.slice(1);if(S[k]){if(flow&&!D.flows[flow].steps.includes(k))flow=null,$('flowSel').value='';show(k)}else map()}
+Object.values(D.flows).forEach(f=>{const o=document.createElement('option');o.value=f.code;o.textContent=f.code+' · '+f.name;$('flowSel').appendChild(o)});
+$('flowSel').onchange=e=>{flow=e.target.value||null;if(flow){const f=D.flows[flow];if(location.hash==='#'+f.steps[0])show(f.steps[0]);else location.hash=f.steps[0]}else route()};
+document.addEventListener('click',e=>{const fa=e.target.closest('[data-flow]');if(fa){flow=fa.dataset.flow;$('flowSel').value=flow}
+ const g=e.target.closest('[data-go]');if(g&&g.closest('.main .paper')){e.preventDefault();location.hash=g.dataset.go;return}
+ const p=e.target.closest('.main .paper');if(p&&!g){p.classList.add('flash');setTimeout(()=>p.classList.remove('flash'),700)}});
+document.querySelectorAll('.seg [data-app]').forEach(b=>b.onclick=()=>{app=b.dataset.app;document.querySelectorAll('.seg [data-app]').forEach(x=>x.setAttribute('aria-pressed',x===b));cur?list():map()});
+$('q').oninput=list;
+$('hotT').onchange=e=>document.body.classList.toggle('show-hot',e.target.checked);
+$('noteT').onchange=e=>document.body.classList.toggle('hide-notes',!e.target.checked);
+$('mapB').onclick=()=>{flow=null;$('flowSel').value='';if(location.hash)location.hash='map';else map()};
+document.addEventListener('keydown',e=>{if(!flow||!cur||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;const f=D.flows[flow];const i=f.steps.indexOf(cur);
+ if(e.key==='ArrowRight'&&i<f.steps.length-1)location.hash=f.steps[i+1];if(e.key==='ArrowLeft'&&i>0)location.hash=f.steps[i-1]});
+const ro=new ResizeObserver(fit);ro.observe($('main'));
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

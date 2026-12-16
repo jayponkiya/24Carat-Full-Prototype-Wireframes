@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hotels & Resorts — Best Prices with Free Cancellation | 24 Carat Vacations</title>
+  <meta name="description" content="Book handpicked hotels and resorts in Bali, Dubai, Goa, Kashmir, Kerala, Europe and more — breakfast deals, free cancellation and 24×7 support.">
+  <link rel="canonical" href="https://24caratvacations.com/hotels">
+  <meta name="theme-color" content="#1B4668">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="24 Carat Vacations">
+  <meta property="og:title" content="Hotels & Resorts — Best Prices with Free Cancellation | 24 Carat Vacations">
+  <meta property="og:description" content="Book handpicked hotels and resorts in Bali, Dubai, Goa, Kashmir, Kerala, Europe and more — breakfast deals, free cancellation and 24×7 support.">
+  <meta property="og:url" content="https://24caratvacations.com/hotels">
+  <meta property="og:image" content="https://24caratvacations.com/assets/images/banners/hero-bali-tanah-lot-1920.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/pages/discovery.css">
+
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="hotels" data-header="transparent">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="header"></div>
+  <main id="main">
+    <section class="page-hero ">
+      <img class="page-hero__bg" src="../assets/images/banners/hero-maldives-resort-aerial-1920.webp" srcset="../assets/images/banners/hero-maldives-resort-aerial-960.webp 960w, ../assets/images/banners/hero-maldives-resort-aerial-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high" data-parallax="0.12">
+      <div class="container">
+        <div data-crumbs></div>
+        <h1 data-split>Stays you’ll want to come back to</h1>
+        <p class="lead" data-reveal>30 handpicked hotels, resorts and houseboats — inspected by our team, with Indian breakfast options.</p>
+        
+      </div>
+    </section>
+    <div class="container search-strip">
+      <form class="search-strip__box" data-hotel-search>
+        <div class="field"><label class="field__label" for="h-city">City or hotel</label><input class="input" id="h-city" name="city" list="h-cities" placeholder="Where are you going?" autocomplete="off"><datalist id="h-cities" data-city-list></datalist></div>
+        <div class="field"><label class="field__label" for="h-dates">Check-in – check-out</label><input class="input" id="h-dates" name="dates" data-date="future" data-mode="range" placeholder="Select dates"></div>
+        <div class="field"><label class="field__label" for="h-rooms">Rooms &amp; guests</label><select class="select" id="h-rooms" name="rooms"><option value="1-2">1 room · 2 guests</option><option value="1-3">1 room · 3 guests</option><option value="2-4">2 rooms · 4 guests</option><option value="3-6">3 rooms · 6 guests</option></select></div>
+        <button class="btn btn--accent" type="submit"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"></use></svg>Search hotels</button>
+      </form>
+    </div>
+    <section class="section">
+      <div class="container list-layout">
+        <aside class="filters" id="h-filters" aria-label="Filters" data-filters>
+          <div class="filters__head"><h2 class="h5">Filters</h2><div class="cluster"><button class="link text-sm" type="button" data-clear>Clear all</button><button class="icon-btn filters__close" type="button" aria-label="Close filters" data-filters-close><svg class="icon " aria-hidden="true"><use href="#i-x"></use></svg></button></div></div>
+          <fieldset class="filters__group"><legend class="filters__title">Star rating</legend><div class="filters__opts filters__opts--chips">
+            <label class="chip-radio"><input type="checkbox" name="stars" value="5"><span>5★</span></label><label class="chip-radio"><input type="checkbox" name="stars" value="4"><span>4★</span></label><label class="chip-radio"><input type="checkbox" name="stars" value="3"><span>3★</span></label></div></fieldset>
+          <div class="filters__group"><label class="filters__title" for="h-budget">Max price per night</label><input id="h-budget" type="range" name="budget" min="3000" max="40000" step="1000" value="40000"><div class="range-out"><span>₹3K</span><output data-budget-out for="h-budget">Any</output></div></div>
+          <fieldset class="filters__group"><legend class="filters__title">Guest rating</legend><div class="filters__opts">
+            <label class="check"><input type="radio" name="rating" value="0" checked> Any</label><label class="check"><input type="radio" name="rating" value="4.5"> 4.5+ Excellent</label><label class="check"><input type="radio" name="rating" value="4.7"> 4.7+ Exceptional</label></div></fieldset>
+          <fieldset class="filters__group"><legend class="filters__title">Amenities</legend><div class="filters__opts" data-amenity-opts></div></fieldset>
+          <button class="btn btn--accent btn--block filters__apply" type="button" data-filters-close>Show <span data-count-btn>0</span> hotels</button>
+        </aside>
+        <div>
+          <div class="toolbar">
+            <p class="toolbar__count" aria-live="polite"><span data-hits>0</span> hotels<small data-count-note>Prices per room per night, taxes extra</small></p>
+            <div class="toolbar__actions">
+              <button class="btn btn--outline btn--sm filter-btn" type="button" data-filters-open aria-controls="h-filters"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sliders-horizontal"></use></svg>Filters</button>
+              <label class="sr-only" for="h-sort">Sort by</label><select class="select" id="h-sort" data-sort><option value="popular">Most popular</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Guest rating</option></select>
+              <div class="view-toggle" role="group" aria-label="View"><button type="button" aria-pressed="true" aria-label="List view" data-view="list"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-list"></use></svg></button><button type="button" aria-pressed="false" aria-label="Map view" data-view="map"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map"></use></svg></button></div>
+            </div>
+          </div>
+          <div class="active-filters" data-active></div>
+          <h2 class="sr-only">Search results</h2>
+          <div class="results" data-results></div>
+          <div class="map-view" data-map hidden><img src="../assets/images/misc/how-it-works-map-800.webp" width="800" height="600" alt="Map of hotel locations" loading="lazy"><div data-pins></div><span class="map-view__note"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg> Illustrative map — live Google Map in production</span></div>
+          <div class="results-foot" data-pages></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+
+  <div class="modal promo" id="promo-lightbox" aria-labelledby="promo-title" data-promo hidden></div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/site-header.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/pages/hotels.js" defer></script>
+  <script src="../assets/js/modules/promo.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cheap Flights from India — Domestic & International | 24 Carat Vacations</title>
+  <meta name="description" content="Compare flights on IndiGo, Air India, Vistara, Emirates and more. Live fare re-check before you pay, free date change on select fares.">
+  <link rel="canonical" href="https://24caratvacations.com/flights">
+  <meta name="theme-color" content="#1B4668">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="24 Carat Vacations">
+  <meta property="og:title" content="Cheap Flights from India — Domestic & International | 24 Carat Vacations">
+  <meta property="og:description" content="Compare flights on IndiGo, Air India, Vistara, Emirates and more. Live fare re-check before you pay, free date change on select fares.">
+  <meta property="og:url" content="https://24caratvacations.com/flights">
+  <meta property="og:image" content="https://24caratvacations.com/assets/images/banners/hero-bali-tanah-lot-1920.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../assets/css/pages/discovery.css">
+
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="flights" data-header="transparent">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="header"></div>
+  <main id="main">
+    <section class="page-hero ">
+      <img class="page-hero__bg" src="../assets/images/banners/maldives-aerial-lagoon-1920.webp" srcset="../assets/images/banners/maldives-aerial-lagoon-960.webp 960w, ../assets/images/banners/maldives-aerial-lagoon-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high" data-parallax="0.12">
+      <div class="container">
+        <div data-crumbs></div>
+        <h1 data-split>Flights, without the fine print</h1>
+        <p class="lead" data-reveal>Compare fares across 10 airlines. We re-check the live fare before you pay — no surprises at checkout.</p>
+        
+      </div>
+    </section>
+    <div class="container search-strip">
+      <form class="search-strip__box" data-flight-search>
+        <div class="trip-type" role="radiogroup" aria-label="Trip type"><label class="check"><input type="radio" name="trip" value="oneway" checked> One way</label><label class="check"><input type="radio" name="trip" value="return"> Round trip</label><label class="check"><input type="radio" name="trip" value="multi"> Multi-city</label></div>
+        <div class="field"><label class="field__label" for="fs-from">From</label><select class="select" id="fs-from" name="from" data-airports></select></div>
+        <div class="field"><label class="field__label" for="fs-to">To</label><select class="select" id="fs-to" name="to" data-airports></select></div>
+        <div class="field"><label class="field__label" for="fs-date" data-date-label>Departure</label><input class="input" id="fs-date" name="date" data-date="future" placeholder="Select date" data-flight-date></div>
+        <div class="field"><label class="field__label" for="fs-pax">Travellers</label><select class="select" id="fs-pax" name="pax"><option value="1">1 adult</option><option value="2" selected>2 adults</option><option value="3">3 adults</option><option value="4">2 adults, 2 children</option></select></div>
+        <div class="field"><label class="field__label" for="fs-cabin">Class</label><select class="select" id="fs-cabin" name="cabin"><option>Economy</option><option>Premium economy</option><option>Business</option></select></div>
+        <button class="btn btn--accent" type="submit"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"></use></svg>Search</button>
+        <div class="span-all" data-multi hidden style="grid-column:1/-1"><p class="text-sm text-muted"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg> Multi-city: add up to 4 legs. Our team confirms connecting itineraries within 2 hours — <a class="link" href="enquiry.html?type=flights">send a multi-city request</a>.</p></div>
+      </form>
+    </div>
+    <section class="section">
+      <div class="container list-layout">
+        <aside class="filters" id="f-filters" aria-label="Filters" data-filters>
+          <div class="filters__head"><h2 class="h5">Filters</h2><div class="cluster"><button class="link text-sm" type="button" data-clear>Clear all</button><button class="icon-btn filters__close" type="button" aria-label="Close filters" data-filters-close><svg class="icon " aria-hidden="true"><use href="#i-x"></use></svg></button></div></div>
+          <fieldset class="filters__group"><legend class="filters__title">Stops</legend><div class="filters__opts"><label class="check"><input type="checkbox" name="stops" value="0"> Non-stop</label><label class="check"><input type="checkbox" name="stops" value="1"> 1 stop</label></div></fieldset>
+          <fieldset class="filters__group"><legend class="filters__title">Departure time</legend><div class="filters__opts filters__opts--chips">
+            <label class="chip-radio"><input type="checkbox" name="slot" value="early"><span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sunrise"></use></svg>Before 6 AM</span></label><label class="chip-radio"><input type="checkbox" name="slot" value="morning"><span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sun"></use></svg>6 AM–12 PM</span></label><label class="chip-radio"><input type="checkbox" name="slot" value="afternoon"><span>12–6 PM</span></label><label class="chip-radio"><input type="checkbox" name="slot" value="night"><span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-moon"></use></svg>After 6 PM</span></label></div></fieldset>
+          <fieldset class="filters__group"><legend class="filters__title">Airlines</legend><div class="filters__opts" data-airline-opts></div></fieldset>
+          <fieldset class="filters__group"><legend class="filters__title">Fare type</legend><div class="filters__opts"><label class="check"><input type="checkbox" name="refundable" value="1"> Refundable only</label></div></fieldset>
+          <button class="btn btn--accent btn--block filters__apply" type="button" data-filters-close>Show <span data-count-btn>0</span> flights</button>
+        </aside>
+        <div>
+          <div class="date-strip" data-date-strip aria-label="Fares on nearby dates"></div>
+          <div class="toolbar">
+            <p class="toolbar__count" aria-live="polite"><span data-hits>0</span> flights <span data-route-label></span><small data-count-note>Fares per adult, incl. taxes</small></p>
+            <div class="toolbar__actions">
+              <button class="btn btn--outline btn--sm filter-btn" type="button" data-filters-open aria-controls="f-filters"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sliders-horizontal"></use></svg>Filters</button>
+              <div class="tabs tabs--pill" data-tabs data-sort-tabs><div class="tabs__list" role="tablist" aria-label="Sort flights"><button class="tabs__tab" role="tab" aria-selected="true" type="button" data-tab="cheapest" id="st-1" aria-controls="flight-list">Cheapest</button><button class="tabs__tab" role="tab" aria-selected="false" type="button" data-tab="fastest" id="st-2" aria-controls="flight-list">Fastest</button><button class="tabs__tab" role="tab" aria-selected="false" type="button" data-tab="earliest" id="st-3" aria-controls="flight-list">Earliest</button></div></div>
+            </div>
+          </div>
+          <div class="active-filters" data-active></div>
+          <div class="flight-list" id="flight-list" role="tabpanel" data-results></div>
+        </div>
+      </div>
+    </section>
+    <aside class="drawer" id="fare-drawer" aria-labelledby="fare-drawer-t"><div class="drawer__head"><h2 class="h4" id="fare-drawer-t">Fare details</h2><button class="icon-btn" type="button" data-drawer-close aria-label="Close"><svg class="icon " aria-hidden="true"><use href="#i-x"></use></svg></button></div><div class="drawer__body" data-fare-body></div><div class="drawer__foot" data-fare-foot></div></aside>
+  </main>
+  <div data-include="footer"></div>
+
+  <div class="modal promo" id="promo-lightbox" aria-labelledby="promo-title" data-promo hidden></div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/site-header.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/pages/flights.js" defer></script>
+  <script src="../assets/js/modules/promo.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UI Kit — 24 Carat Vacations Design System</title>
+  <meta name="description" content="Component library for the 24 Carat Vacations B2C website, B2B portal and CRM.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../logo.png">
+  <link rel="preload" href="../assets/fonts/outfit-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2c.css" id="theme-css">
+  <link rel="stylesheet" href="../assets/css/pages/ui-kit.css">
+</head>
+<body class="theme-b2c" data-app="docs">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="kit-head">
+    <div class="container row-between">
+      <a class="brand" href="../index.html" aria-label="Back to launcher"><img src="../logo.png" width="564" height="322" alt="24 Carat Vacations"></a>
+      <div class="kit-head__title"><span class="eyebrow">Design system</span><strong>UI Kit · v0.1</strong></div>
+      <div class="tabs tabs--pill" data-theme-switch>
+        <div class="tabs__list" role="radiogroup" aria-label="Preview theme">
+          <button class="tabs__tab" type="button" role="radio" aria-checked="true" aria-selected="true" data-theme="b2c">B2C</button>
+          <button class="tabs__tab" type="button" role="radio" aria-checked="false" aria-selected="false" data-theme="b2b">B2B</button>
+          <button class="tabs__tab" type="button" role="radio" aria-checked="false" aria-selected="false" data-theme="crm">CRM</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="kit container">
+    <nav class="kit-nav" aria-label="Components">
+      <ol role="list">
+        <li><a href="#colours">Colours</a></li><li><a href="#type">Typography</a></li><li><a href="#buttons">Buttons</a></li>
+        <li><a href="#forms">Forms &amp; date picker</a></li><li><a href="#badges">Badges, chips, avatars</a></li><li><a href="#cards">Cards</a></li>
+        <li><a href="#kpi">KPI cards</a></li><li><a href="#table">Data table</a></li><li><a href="#nav">Tabs, pagination, stepper</a></li>
+        <li><a href="#accordion">Accordion</a></li><li><a href="#feedback">Alerts, progress, timeline</a></li><li><a href="#states">Empty &amp; skeleton</a></li>
+        <li><a href="#overlays">Modal, drawer, toast</a></li><li><a href="#motion">Motion</a></li>
+      </ol>
+    </nav>
+
+    <main id="main" class="kit-main">
+      <section class="kit-hero">
+        <span class="eyebrow">24 Carat Vacations</span>
+        <h1 data-split>One brand, three moods.</h1>
+        <p class="lead">Every button, card, input and badge used by the B2C website, B2B portal and CRM. Switch theme above to preview each app’s mood. Colours are eyedropped from the logo and live only in <code>assets/css/base/tokens.css</code>.</p>
+      </section>
+
+      <!-- Colours -->
+      <section class="kit-section" id="colours" aria-labelledby="h-colours">
+        <h2 id="h-colours" class="h3">Colours</h2>
+        <div class="swatches" data-swatches="brand-navy brand-navy-deep brand-navy-ink brand-gold brand-gold-deep brand-sky ink ink-3 surface-2 line success warning danger info"></div>
+      </section>
+
+      <!-- Typography -->
+      <section class="kit-section" id="type" aria-labelledby="h-type">
+        <h2 id="h-type" class="h3">Typography</h2>
+        <div class="card card--pad stack">
+          <p class="display">Experience the new voyage</p>
+          <p class="h1">H1 · Outfit 800 — Bali Bliss Honeymoon</p>
+          <p class="h2">H2 · Outfit 700 — Featured destinations</p>
+          <p class="h3">H3 · Outfit 700 — Day-wise itinerary</p>
+          <p class="h4">H4 · Outfit 600 — Inclusions &amp; exclusions</p>
+          <p class="lead">Lead · Inter 400 — Handcrafted holidays across India and the world.</p>
+          <p>Body · Inter 400 — Cruise Alleppey’s backwaters on a private houseboat, wake up to misty tea estates in Munnar. Prices in <span class="price">₹1,25,000</span> Indian grouping; dates like <strong data-fmt-date="24"></strong>.</p>
+          <p><span class="eyebrow">Eyebrow label</span> · <a class="link" href="#type">Inline link</a> · <span class="highlight">highlighted phrase</span></p>
+        </div>
+      </section>
+
+      <!-- Buttons -->
+      <section class="kit-section" id="buttons" aria-labelledby="h-buttons">
+        <h2 id="h-buttons" class="h3">Buttons</h2>
+        <div class="card card--pad stack">
+          <div class="cluster">
+            <button class="btn btn--accent" type="button" data-magnetic>Book now</button>
+            <button class="btn" type="button">Primary</button>
+            <button class="btn btn--outline" type="button">Outline</button>
+            <button class="btn btn--ghost" type="button">Ghost</button>
+            <button class="btn btn--success" type="button">Approve</button>
+            <button class="btn btn--danger" type="button">Reject</button>
+            <button class="btn" type="button" disabled>Disabled</button>
+          </div>
+          <div class="cluster">
+            <button class="btn btn--sm" type="button">Small</button>
+            <button class="btn btn--lg btn--accent" type="button"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>Search holidays</button>
+            <button class="btn btn--outline btn--icon" type="button" aria-label="Share"><svg class="icon" aria-hidden="true"><use href="#i-share-2"></use></svg></button>
+            <button class="btn" type="button" data-demo-loading>Click for loading state</button>
+          </div>
+          <div class="kit-dark cluster">
+            <button class="btn btn--glass" type="button">Glass on photo</button>
+            <button class="btn btn--light" type="button">Light</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Forms -->
+      <section class="kit-section" id="forms" aria-labelledby="h-forms">
+        <h2 id="h-forms" class="h3">Forms &amp; date picker</h2>
+        <form class="card card--pad stack" data-validate data-kit-form>
+          <div class="form-grid">
+            <div class="field"><label class="field__label" for="f-name">Full name <span class="req">*</span></label><input class="input" id="f-name" name="name" required autocomplete="name" placeholder="e.g. Riya Sharma"></div>
+            <div class="field"><label class="field__label" for="f-email">Email <span class="req">*</span></label><input class="input" id="f-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+            <div class="field"><label class="field__label" for="f-phone">Mobile <span class="req">*</span></label><input class="input" id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+91 98200 45512"><span class="field__hint">We’ll WhatsApp your quote here.</span></div>
+            <div class="field"><label class="field__label" for="f-dest">Destination</label><select class="select" id="f-dest" name="destination" data-dest-options><option value="">Any destination</option></select></div>
+            <div class="field"><label class="field__label" for="f-date">Travel dates</label><div class="input-group"><svg class="icon" aria-hidden="true"><use href="#i-calendar-days"></use></svg><input class="input" id="f-date" name="dates" data-date="future" data-mode="range" placeholder="Select dates"></div></div>
+            <div class="field"><span class="field__label" id="pax-l">Travellers</span><div class="stepper-input" data-stepper data-min="1" data-max="12" role="group" aria-labelledby="pax-l"><button type="button" data-step="-1" aria-label="Decrease travellers"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-minus"></use></svg></button><output aria-live="polite">2</output><input type="hidden" name="pax" value="2"><button type="button" data-step="1" aria-label="Increase travellers"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"></use></svg></button></div></div>
+            <div class="field"><label class="field__label" for="f-pw">Password</label><div class="input-group"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg><input class="input" id="f-pw" name="password" type="password" minlength="8" autocomplete="new-password" placeholder="Min 8 characters"><button class="icon-btn input-group__suffix" type="button" data-password-toggle aria-label="Show password"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg></button></div></div>
+            <div class="field"><label class="field__label" for="f-pan">PAN (B2B)</label><input class="input" id="f-pan" name="pan" data-rule="pan" placeholder="ABCDE1234F"></div>
+            <div class="field span-all"><label class="field__label" for="f-msg">Message</label><textarea class="textarea" id="f-msg" name="message" placeholder="Tell us about your dream trip…"></textarea></div>
+            <div class="field span-all"><span class="field__label">Upload passport (preview demo)</span><label class="dropzone" for="f-file"><svg class="icon icon--xl" aria-hidden="true"><use href="#i-upload"></use></svg><strong>Drop a file or click to upload</strong><span class="text-xs text-muted">JPG, PNG or PDF up to 5 MB</span><input class="sr-only" id="f-file" type="file" accept="image/*,.pdf" data-kit-file></label><div data-kit-preview></div></div>
+          </div>
+          <div class="cluster">
+            <label class="check"><input type="checkbox" name="terms" required><span>I agree to the <a class="link" href="#forms">terms</a></span></label>
+            <label class="check"><input type="radio" name="trip" value="domestic" checked> Domestic</label>
+            <label class="check"><input type="radio" name="trip" value="international"> International</label>
+            <label class="switch"><input type="checkbox" checked aria-label="WhatsApp updates"> WhatsApp updates</label>
+          </div>
+          <div class="cluster"><button class="btn btn--accent" type="submit">Validate &amp; submit</button><span class="text-xs text-muted">Leave fields empty to see inline errors.</span></div>
+        </form>
+      </section>
+
+      <!-- Badges -->
+      <section class="kit-section" id="badges" aria-labelledby="h-badges">
+        <h2 id="h-badges" class="h3">Badges, chips, avatars</h2>
+        <div class="card card--pad stack">
+          <div class="cluster" data-status-badges></div>
+          <div class="cluster" role="group" aria-label="Vacation tags" data-tag-chips></div>
+          <div class="cluster">
+            <div class="avatar-group"><span class="avatar"><img src="../assets/images/avatars/avatar-f-01-160.webp" width="40" height="40" alt="Ananya Iyer"></span><span class="avatar"><img src="../assets/images/avatars/avatar-m-01-160.webp" width="40" height="40" alt="Amit Kulkarni"></span><span class="avatar"><img src="../assets/images/avatars/avatar-f-03-160.webp" width="40" height="40" alt="Kavya Menon"></span><span class="avatar">+5</span></div>
+            <span class="avatar avatar--lg"><img src="../assets/images/avatars/avatar-m-02-160.webp" width="56" height="56" alt="Rakesh Nair"></span>
+            <span class="avatar avatar--lg">RS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cards -->
+      <section class="kit-section" id="cards" aria-labelledby="h-cards">
+        <h2 id="h-cards" class="h3">Cards <span class="text-sm text-muted">(rendered from JSON via <code>api.get()</code> with simulated latency)</span></h2>
+        <h3 class="h5 mb-4">Package card</h3>
+        <div class="grid grid--3" data-kit-packages aria-live="polite"></div>
+        <h3 class="h5 mt-6 mb-4">Destination tile (3:4)</h3>
+        <div class="grid grid--4" data-kit-destinations></div>
+        <h3 class="h5 mt-6 mb-4">Hotel card</h3>
+        <div class="grid grid--3" data-kit-hotels></div>
+        <h3 class="h5 mt-6 mb-4">Google review card + summary</h3>
+        <div class="review-summary card card--pad" data-kit-review-summary></div>
+        <div class="grid grid--3 mt-4" data-kit-reviews></div>
+      </section>
+
+      <!-- KPI -->
+      <section class="kit-section" id="kpi" aria-labelledby="h-kpi">
+        <h2 id="h-kpi" class="h3">KPI cards</h2>
+        <div class="grid grid--4" data-kit-kpis></div>
+      </section>
+
+      <!-- Table -->
+      <section class="kit-section" id="table" aria-labelledby="h-table">
+        <h2 id="h-table" class="h3">Data table</h2>
+        <div class="table-card" data-kit-table>
+          <div class="table-toolbar">
+            <div class="input-group"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><label class="sr-only" for="t-search">Search packages</label><input class="input" id="t-search" type="search" placeholder="Search packages…" data-table-search></div>
+            <label class="sr-only" for="t-type">Type</label>
+            <select class="select" id="t-type" data-filter-type style="width:auto"><option value="all">All types</option><option value="domestic">Domestic</option><option value="international">International</option></select>
+            <div class="table-toolbar__end"><button class="btn btn--outline btn--sm" type="button" data-table-export><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Export</button></div>
+          </div>
+          <div class="bulk-bar"><span><strong data-bulk-count>0</strong> selected</span><button class="btn btn--sm btn--light" type="button" data-toast="Selected packages unpublished (demo).">Unpublish</button></div>
+          <div class="table-wrap"><table class="table"><caption class="sr-only">Packages</caption><thead><tr data-table-head></tr></thead><tbody data-table-body></tbody></table></div>
+          <div class="table-foot"><span data-table-count></span><div data-table-pager></div></div>
+        </div>
+      </section>
+
+      <!-- Navigation -->
+      <section class="kit-section" id="nav" aria-labelledby="h-nav">
+        <h2 id="h-nav" class="h3">Tabs, pagination, breadcrumb, stepper</h2>
+        <div class="card card--pad stack">
+          <nav aria-label="Breadcrumb"><ol class="breadcrumb" role="list"><li><a href="#nav">Home</a></li><li><a href="#nav">Packages</a></li><li><span aria-current="page">Bali Bliss Honeymoon</span></li></ol></nav>
+          <div class="tabs" data-tabs>
+            <div class="tabs__list" role="tablist" aria-label="My trips">
+              <button class="tabs__tab" role="tab" id="tab-up" aria-controls="p-up" aria-selected="true" type="button">Upcoming <span class="badge badge--primary">2</span></button>
+              <button class="tabs__tab" role="tab" id="tab-past" aria-controls="p-past" aria-selected="false" type="button">Past</button>
+              <button class="tabs__tab" role="tab" id="tab-can" aria-controls="p-can" aria-selected="false" type="button">Cancelled</button>
+              <button class="tabs__tab" role="tab" id="tab-cus" aria-controls="p-cus" aria-selected="false" type="button">Custom plans</button>
+            </div>
+            <div class="tabs__panel" role="tabpanel" id="p-up" aria-labelledby="tab-up" tabindex="0"><p>Bali Bliss Honeymoon · <strong data-fmt-date="18"></strong> · <span class="badge badge--success badge--dot">Confirmed</span></p></div>
+            <div class="tabs__panel" role="tabpanel" id="p-past" aria-labelledby="tab-past" tabindex="0" hidden><p>Kerala Backwaters &amp; Hills · completed.</p></div>
+            <div class="tabs__panel" role="tabpanel" id="p-can" aria-labelledby="tab-can" tabindex="0" hidden><p>No cancelled trips. Great!</p></div>
+            <div class="tabs__panel" role="tabpanel" id="p-cus" aria-labelledby="tab-cus" tabindex="0" hidden><p>CP-118 · Bali + Singapore custom plan · <span class="badge badge--info badge--dot">Quoted</span></p></div>
+          </div>
+          <div data-kit-pager></div>
+          <ol class="stepper mt-4" role="list" aria-label="Builder progress" data-kit-stepper>
+            <li class="stepper__item is-done">Destinations</li><li class="stepper__item is-done">Dates &amp; pax</li><li class="stepper__item is-active" aria-current="step">Flights</li><li class="stepper__item">Hotels</li><li class="stepper__item">Vehicle</li><li class="stepper__item">Summary</li>
+          </ol>
+          <div class="cluster"><button class="btn btn--outline btn--sm" type="button" data-step-move="-1">Back</button><button class="btn btn--sm" type="button" data-step-move="1">Next step</button></div>
+        </div>
+      </section>
+
+      <!-- Accordion -->
+      <section class="kit-section" id="accordion" aria-labelledby="h-acc">
+        <h2 id="h-acc" class="h3">Accordion (day-wise itinerary)</h2>
+        <div class="card card--pad"><div class="accordion" data-accordion="single" data-kit-itinerary></div></div>
+      </section>
+
+      <!-- Feedback -->
+      <section class="kit-section" id="feedback" aria-labelledby="h-fb">
+        <h2 id="h-fb" class="h3">Alerts, progress, timeline</h2>
+        <div class="grid grid--2">
+          <div class="stack">
+            <div class="alert alert--success" role="status"><svg class="icon" aria-hidden="true"><use href="#i-circle-check"></use></svg><div><strong>Payment successful</strong>Booking TCV-10452 is confirmed. Voucher sent to your email.</div></div>
+            <div class="alert alert--warning" role="status"><svg class="icon" aria-hidden="true"><use href="#i-triangle-alert"></use></svg><div><strong>Price changed at re-check</strong>The fare increased by ₹1,250. Please review before paying.</div></div>
+            <div class="alert alert--danger" role="alert"><svg class="icon" aria-hidden="true"><use href="#i-circle-x"></use></svg><div><strong>Credit limit exceeded</strong>Available credit ₹3,18,000 is below the booking amount ₹3,42,500.</div></div>
+            <div class="alert" role="status"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg><div><strong>Documents pending</strong>Upload passports 15 days before departure.</div></div>
+            <div><div class="row-between text-sm"><span>Credit used</span><strong>₹1,82,000 / ₹5,00,000</strong></div><div class="progress mt-2" role="progressbar" aria-valuenow="36" aria-valuemin="0" aria-valuemax="100" aria-label="Credit used"><div class="progress__bar" style="width:36%"></div></div></div>
+            <div><div class="row-between text-sm"><span>Seats filled · Manali FD</span><strong>35 / 36</strong></div><div class="progress progress--gold mt-2" role="progressbar" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100" aria-label="Seats filled"><div class="progress__bar" style="width:97%"></div></div></div>
+          </div>
+          <div class="card card--pad">
+            <h3 class="h5 mb-4">Booking TCV-10453 · status timeline</h3>
+            <ol class="timeline" role="list">
+              <li class="timeline__item is-done"><p class="timeline__title">Draft created by agent</p><p class="timeline__meta" data-fmt-ago="-6">Karan Mehta · Skyline Holidays</p></li>
+              <li class="timeline__item is-done"><p class="timeline__title">Partially paid · Wallet ₹91,998</p><p class="timeline__meta" data-fmt-ago="-6">Ledger LG-90012</p></li>
+              <li class="timeline__item is-current"><p class="timeline__title">Supplier pending</p><p class="timeline__meta">Awaiting hotel confirmation</p></li>
+              <li class="timeline__item"><p class="timeline__title">Confirmed</p><p class="timeline__meta">Voucher will be issued</p></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- States -->
+      <section class="kit-section" id="states" aria-labelledby="h-states">
+        <h2 id="h-states" class="h3">Empty, loading &amp; error states</h2>
+        <div class="grid grid--3">
+          <div class="card" data-kit-empty></div>
+          <div class="card card--pad"><div class="stack" data-kit-skeleton></div></div>
+          <div class="card"><div class="empty" role="alert"><div class="empty__icon"><svg class="icon icon--xl" aria-hidden="true"><use href="#i-triangle-alert"></use></svg></div><h3 class="empty__title">Couldn’t load fares</h3><p>The supplier didn’t respond in time. Your search is saved.</p><button class="btn btn--outline btn--sm" type="button" data-kit-retry>Try again</button></div></div>
+        </div>
+      </section>
+
+      <!-- Overlays -->
+      <section class="kit-section" id="overlays" aria-labelledby="h-ov">
+        <h2 id="h-ov" class="h3">Modal, drawer, toast, tooltip, dropdown</h2>
+        <div class="card card--pad cluster">
+          <button class="btn" type="button" data-modal-open="kit-modal">Open modal</button>
+          <button class="btn btn--outline" type="button" data-drawer-open="kit-drawer">Open drawer</button>
+          <button class="btn btn--ghost" type="button" data-kit-confirm>Confirm dialog</button>
+          <button class="btn btn--success" type="button" data-toast="Lead L-2233 created and assigned to Rakesh.">Success toast</button>
+          <button class="btn btn--danger" type="button" data-toast="Payment failed. No money was deducted." data-toast-type="error">Error toast</button>
+          <button class="icon-btn" type="button" data-tooltip="Seats are held for 15 minutes" aria-label="Seat hold info"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></button>
+          <div class="dropdown" data-dropdown>
+            <button class="btn btn--outline btn--sm" type="button" data-dropdown-toggle>Row actions <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"></use></svg></button>
+            <div class="dropdown__menu" role="menu">
+              <button class="dropdown__item" role="menuitem" type="button" data-toast="Opening booking TCV-10452 (demo)."><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>View</button>
+              <button class="dropdown__item" role="menuitem" type="button" data-toast="Voucher downloaded (demo)."><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Download voucher</button>
+              <button class="dropdown__item dropdown__item--danger" role="menuitem" type="button" data-toast="Cancellation request raised (demo)." data-toast-type="warning"><svg class="icon" aria-hidden="true"><use href="#i-circle-x"></use></svg>Request cancellation</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Motion -->
+      <section class="kit-section" id="motion" aria-labelledby="h-motion">
+        <h2 id="h-motion" class="h3">Motion</h2>
+        <div class="grid grid--3">
+          <div class="card card--pad" data-reveal><h3 class="h5">Reveal on scroll</h3><p class="text-sm text-muted">Batched ScrollTrigger fade/slide-up.</p></div>
+          <div class="card card--pad" data-reveal="scale"><h3 class="h5">Count-up</h3><p class="kpi__value"><span data-count="1240" data-suffix="+"></span></p><p class="text-sm text-muted">Google reviews</p></div>
+          <div class="card card--pad" data-reveal="right"><h3 class="h5">Reduced motion</h3><p class="text-sm text-muted">With <code>prefers-reduced-motion</code> everything renders instantly.</p></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="kit-modal" aria-labelledby="kit-modal-t">
+    <div class="modal__dialog">
+      <div class="modal__head"><h2 class="modal__title" id="kit-modal-t">Fare re-check</h2><button class="icon-btn" type="button" data-modal-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button></div>
+      <div class="modal__body stack"><p>We re-checked your fare with the airline. <strong>IndiGo 6E 1607</strong> is now <strong>₹16,100</strong> (was ₹14,850).</p><div class="alert alert--warning"><svg class="icon" aria-hidden="true"><use href="#i-triangle-alert"></use></svg><div>Fares change quickly — this price is held for 10 minutes.</div></div></div>
+      <div class="modal__foot"><button class="btn btn--ghost" type="button" data-modal-close>Choose another flight</button><button class="btn btn--accent" type="button" data-modal-close data-toast="New fare accepted.">Accept ₹16,100</button></div>
+    </div>
+  </div>
+
+  <aside class="drawer" id="kit-drawer" aria-labelledby="kit-drawer-t">
+    <div class="drawer__head"><h2 class="h4" id="kit-drawer-t">New task</h2><button class="icon-btn" type="button" data-drawer-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button></div>
+    <form class="drawer__body stack" id="kit-task-form" data-validate>
+      <div class="field"><label class="field__label" for="d-title">Task title <span class="req">*</span></label><input class="input" id="d-title" name="title" required placeholder="Call back Farah Khan about Kashmir"></div>
+      <div class="field"><label class="field__label" for="d-due">Due date</label><input class="input" id="d-due" name="due" data-date="future" placeholder="Pick a date"></div>
+      <div class="field"><label class="field__label" for="d-pri">Priority</label><select class="select" id="d-pri" name="priority"><option>Normal</option><option>High</option><option>Urgent</option></select></div>
+    </form>
+    <div class="drawer__foot"><button class="btn btn--ghost" type="button" data-drawer-close>Cancel</button><button class="btn" type="submit" form="kit-task-form">Create task</button></div>
+  </aside>
+
+  <footer class="kit-foot container">
+    <span>© 2026 24 Carat Vacations · <button type="button" class="link" data-reset-demo>Reset demo data</button></span>
+    <span>Design &amp; Development by <a class="link" href="https://www.letvarsolution.com/" target="_blank" rel="noopener">Letvar Solution</a></span>
+  </footer>
+
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/table.js" defer></script>
+  <script src="../assets/js/pages/ui-kit.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

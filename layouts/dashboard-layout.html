@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Dashboard shell for CRM (theme crm, sidebar-crm) and B2B (theme b2b, sidebar-b2b). Copy to crm/<page>.html or b2b/<page>.html. -->
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page title · CRM · 24 Carat Vacations</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../assets/css/bundle-crm.css">
+</head>
+<body class="theme-crm" data-app="crm" data-auth="required" data-perm="leads" data-nav="leads">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <div data-include="sidebar-crm"></div>
+    <div class="main">
+      <div data-include="topbar"></div>
+      <main id="main" class="page">
+        <div class="page-head">
+          <div><nav aria-label="Breadcrumb"><ol class="breadcrumb" role="list"><li><a href="dashboard.html">Dashboard</a></li><li><span aria-current="page">Leads</span></li></ol></nav><h1>Leads</h1></div>
+          <div class="page-head__actions"><button class="btn" type="button">Primary action</button></div>
+        </div>
+        <!-- page content -->
+      </main>
+      <div data-include="app-footer"></div>
+    </div>
+  </div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <!-- modules + assets/js/pages/<page>.js here -->
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

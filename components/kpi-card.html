@@ -1,0 +1,5 @@
+<div class="kpi">
+  <div class="kpi__head"><span>{{label}}</span><span class="kpi__icon {{iconClass}}"><svg class="icon" aria-hidden="true"><use href="#i-{{icon}}"></use></svg></span></div>
+  <div class="kpi__value" data-count="{{value}}" data-prefix="{{prefix}}" data-suffix="{{suffix}}">{{display}}</div>
+  <div class="kpi__trend kpi__trend--{{trendDir}}"{{trendHidden}}><svg class="icon icon--sm" aria-hidden="true"><use href="#i-trending-{{trendDir}}"></use></svg>{{trend}} <span>{{trendLabel}}</span></div>
+</div>

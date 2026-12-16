@@ -1,0 +1,39 @@
+/* Buttons — .btn + modifier. Magnetic/ripple handled by motion.js ([data-magnetic], .btn ripple). */
+.btn{--btn-bg:var(--color-primary);--btn-fg:var(--white);--btn-bd:transparent;--btn-h:46px;
+  position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-2);
+  min-height:var(--btn-h);padding:0 var(--sp-5);border-radius:var(--r-pill);border:1.5px solid var(--btn-bd);
+  background:var(--btn-bg);color:var(--btn-fg);font-family:var(--font-body);font-weight:600;font-size:var(--fs-sm);line-height:1;letter-spacing:.01em;
+  white-space:nowrap;text-decoration:none;cursor:pointer;user-select:none;
+  transition:background-color var(--dur-2) var(--ease-out),color var(--dur-2),border-color var(--dur-2),box-shadow var(--dur-2),transform var(--dur-2) var(--ease-out)}
+.btn:hover{--btn-bg:var(--color-primary-hover);box-shadow:var(--sh-md)}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn[disabled],.btn.is-disabled{opacity:.5;pointer-events:none;box-shadow:none}
+.btn--accent{--btn-bg:var(--color-accent);--btn-fg:var(--color-on-accent)}
+.btn--accent:hover{--btn-bg:var(--color-accent-hover);box-shadow:var(--sh-gold)}
+.btn--outline{--btn-bg:transparent;--btn-fg:var(--color-primary);--btn-bd:var(--color-primary)}
+.btn--outline:hover{--btn-bg:var(--color-primary);--btn-fg:var(--white)}
+.btn--ghost{--btn-bg:transparent;--btn-fg:var(--color-primary)}
+.btn--ghost:hover{--btn-bg:var(--brand-navy-50);box-shadow:none}
+.btn--light{--btn-bg:var(--white);--btn-fg:var(--brand-navy-deep)}
+.btn--light:hover{--btn-bg:var(--brand-gold-50)}
+.btn--glass{--btn-bg:var(--glass);--btn-fg:var(--white);--btn-bd:var(--glass-line);backdrop-filter:blur(8px)}
+.btn--glass:hover{--btn-bg:var(--white);--btn-fg:var(--brand-navy-deep)}
+.btn--danger{--btn-bg:var(--danger)}
+.btn--danger:hover{--btn-bg:var(--danger-ink)}
+.btn--success{--btn-bg:var(--success)}
+.btn--success:hover{--btn-bg:var(--success-ink)}
+.btn--sm{--btn-h:36px;padding:0 var(--sp-4);font-size:var(--fs-xs)}
+.btn--lg{--btn-h:56px;padding:0 var(--sp-6);font-size:var(--fs-base)}
+.btn--block{width:100%}
+.btn--square{border-radius:var(--r-sm)}
+.btn--icon{width:var(--btn-h);padding:0}
+.btn .icon{width:1.15em;height:1.15em}
+.btn.is-loading{color:transparent;pointer-events:none}
+.btn.is-loading::after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;border:2px solid var(--btn-fg);border-right-color:transparent;animation:spin .7s linear infinite}
+.btn__ripple{position:absolute;z-index:-1;border-radius:50%;background:currentColor;opacity:.22;transform:scale(0);pointer-events:none;animation:ripple .6s var(--ease-out) forwards}
+.icon-btn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:var(--r-pill);color:var(--ink-2);transition:background-color var(--dur-1),color var(--dur-1)}
+.icon-btn:hover{background:var(--surface-3);color:var(--color-primary)}
+.icon-btn .badge-dot{position:absolute}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ripple{to{transform:scale(4);opacity:0}}
+.btn[hidden],.icon-btn[hidden],.chip[hidden],.badge[hidden]{display:none}

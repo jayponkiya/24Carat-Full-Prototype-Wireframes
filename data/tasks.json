@@ -1,0 +1,561 @@
+[
+  {
+    "id": "T-3381",
+    "title": "Send revised Bali quote to Nikhil Jain",
+    "related": "L-2231",
+    "assignee": "U-007",
+    "due": 1,
+    "priority": "High",
+    "status": "In Progress",
+    "description": "Customer wants pool villa in Ubud and Nusa Penida day trip. Keep within ₹1.25 L.",
+    "createdBy": "U-006",
+    "createdOffset": -2,
+    "order": 0,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-007",
+        "text": "Revised hotels shortlisted, waiting on supplier rates."
+      }
+    ],
+    "checklist": [
+      {
+        "text": "Get villa rates",
+        "done": true
+      },
+      {
+        "text": "Add Nusa Penida",
+        "done": true
+      },
+      {
+        "text": "Send PDF on WhatsApp",
+        "done": false
+      }
+    ],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3382",
+    "title": "Verify passports for TCV-10453",
+    "related": "TCV-10453",
+    "assignee": "U-010",
+    "createdBy": "U-006",
+    "due": 4,
+    "createdOffset": -2,
+    "priority": "Low",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 1,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Loop me in on the final quote."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3383",
+    "title": "Follow up with Farhan Qureshi on quote",
+    "related": "L-2233",
+    "assignee": "U-007",
+    "createdBy": "U-006",
+    "due": -1,
+    "createdOffset": -4,
+    "priority": "High",
+    "status": "In Progress",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 2,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3384",
+    "title": "Collect passport scans for TCV-10474 (Arjun Sharma)",
+    "related": "TCV-10474",
+    "assignee": "U-011",
+    "createdBy": "U-006",
+    "due": 1,
+    "createdOffset": -5,
+    "priority": "High",
+    "status": "In Progress",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 3,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3385",
+    "title": "Confirm Kashmir houseboat for TCV-10466",
+    "related": "TCV-10466",
+    "assignee": "U-011",
+    "createdBy": "U-005",
+    "due": 1,
+    "createdOffset": -4,
+    "priority": "High",
+    "status": "On Hold",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 4,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3386",
+    "title": "Share Bali vouchers with Riya Sharma",
+    "related": "TCV-10452",
+    "assignee": "U-008",
+    "createdBy": "U-006",
+    "due": -6,
+    "createdOffset": -3,
+    "priority": "High",
+    "status": "Completed",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 5,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Please prioritise — customer called twice."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3387",
+    "title": "Process refund ₹2,500 to wallet — TCV-10447",
+    "related": "TCV-10447",
+    "assignee": "U-011",
+    "createdBy": "U-006",
+    "due": -6,
+    "createdOffset": -3,
+    "priority": "High",
+    "status": "Completed",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 6,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3388",
+    "title": "Supplier confirmation pending — Skyline booking TCV-10453",
+    "related": "TCV-10453",
+    "assignee": "U-008",
+    "createdBy": "U-006",
+    "due": 4,
+    "createdOffset": -1,
+    "priority": "High",
+    "status": "To Do",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 7,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3389",
+    "title": "Review custom plan CP-119 (Aditya Menon)",
+    "related": "CP-119",
+    "assignee": "U-006",
+    "createdBy": "U-006",
+    "due": 0,
+    "createdOffset": -7,
+    "priority": "High",
+    "status": "In Progress",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 8,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Loop me in on the final quote."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3390",
+    "title": "Prepare Europe group departure rooming list",
+    "related": null,
+    "assignee": "U-006",
+    "createdBy": "U-005",
+    "due": 2,
+    "createdOffset": -12,
+    "priority": "Low",
+    "status": "To Do",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 9,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Done? Update the status."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3391",
+    "title": "Update Maldives seaplane rates for Jan–Mar",
+    "related": null,
+    "assignee": "U-005",
+    "createdBy": "U-006",
+    "due": 0,
+    "createdOffset": -7,
+    "priority": "Low",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 10,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 0
+  },
+  {
+    "id": "T-3392",
+    "title": "Verify GST invoice batch for November",
+    "related": null,
+    "assignee": "U-005",
+    "createdBy": "U-005",
+    "due": 1,
+    "createdOffset": -2,
+    "priority": "Medium",
+    "status": "In Progress",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 11,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3393",
+    "title": "Approve pending B2B partner registration",
+    "related": null,
+    "assignee": "U-005",
+    "createdBy": "U-005",
+    "due": -1,
+    "createdOffset": -8,
+    "priority": "Low",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 12,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Please prioritise — customer called twice."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3394",
+    "title": "Weekly sales review deck",
+    "related": null,
+    "assignee": "U-005",
+    "createdBy": "U-006",
+    "due": -4,
+    "createdOffset": -2,
+    "priority": "Low",
+    "status": "Completed",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 13,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3395",
+    "title": "Call back Sneha Kulkarni — CP-117 payment",
+    "related": "CP-117",
+    "assignee": "U-012",
+    "createdBy": "U-006",
+    "due": 7,
+    "createdOffset": -7,
+    "priority": "High",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 14,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 0
+  },
+  {
+    "id": "T-3396",
+    "title": "Call Divya Nair — first contact",
+    "related": "L-2246",
+    "assignee": "U-009",
+    "createdBy": "U-006",
+    "due": 3,
+    "createdOffset": -5,
+    "priority": "Urgent",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 15,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Loop me in on the final quote."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3397",
+    "title": "Send Singapore quote to Rahul Bansal",
+    "related": "L-2247",
+    "assignee": "U-012",
+    "createdBy": "U-006",
+    "due": -3,
+    "createdOffset": -6,
+    "priority": "Urgent",
+    "status": "In Progress",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 16,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Please prioritise — customer called twice."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3398",
+    "title": "Follow up with Tanvi Shah on quote",
+    "related": "L-2248",
+    "assignee": "U-007",
+    "createdBy": "U-006",
+    "due": -1,
+    "createdOffset": -6,
+    "priority": "High",
+    "status": "In Progress",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 17,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3399",
+    "title": "Collect passport scans for TCV-10474 (Arjun Sharma)",
+    "related": "TCV-10474",
+    "assignee": "U-008",
+    "createdBy": "U-006",
+    "due": 1,
+    "createdOffset": -1,
+    "priority": "Low",
+    "status": "On Hold",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 18,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3400",
+    "title": "Confirm Kashmir houseboat for TCV-10466",
+    "related": "TCV-10466",
+    "assignee": "U-008",
+    "createdBy": "U-005",
+    "due": -8,
+    "createdOffset": -1,
+    "priority": "High",
+    "status": "Completed",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 19,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3401",
+    "title": "Share Bali vouchers with Riya Sharma",
+    "related": "TCV-10452",
+    "assignee": "U-011",
+    "createdBy": "U-005",
+    "due": -5,
+    "createdOffset": -3,
+    "priority": "Low",
+    "status": "Completed",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 20,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Loop me in on the final quote."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3402",
+    "title": "Process refund ₹2,500 to wallet — TCV-10447",
+    "related": "TCV-10447",
+    "assignee": "U-008",
+    "createdBy": "U-006",
+    "due": -1,
+    "createdOffset": -6,
+    "priority": "Urgent",
+    "status": "To Do",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 21,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3403",
+    "title": "Supplier confirmation pending — Skyline booking TCV-10453",
+    "related": "TCV-10453",
+    "assignee": "U-011",
+    "createdBy": "U-005",
+    "due": 1,
+    "createdOffset": -8,
+    "priority": "Urgent",
+    "status": "To Do",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 22,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3404",
+    "title": "Review custom plan CP-119 (Aditya Menon)",
+    "related": "CP-119",
+    "assignee": "U-010",
+    "createdBy": "U-005",
+    "due": 5,
+    "createdOffset": -3,
+    "priority": "Urgent",
+    "status": "In Progress",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 23,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": 1
+  },
+  {
+    "id": "T-3405",
+    "title": "Prepare Europe group departure rooming list",
+    "related": null,
+    "assignee": "U-011",
+    "createdBy": "U-005",
+    "due": -2,
+    "createdOffset": -5,
+    "priority": "Medium",
+    "status": "In Progress",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 24,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3406",
+    "title": "Update Maldives seaplane rates for Jan–Mar",
+    "related": null,
+    "assignee": "U-007",
+    "createdBy": "U-005",
+    "due": 0,
+    "createdOffset": -5,
+    "priority": "Medium",
+    "status": "On Hold",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 25,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3407",
+    "title": "Verify GST invoice batch for November",
+    "related": null,
+    "assignee": "U-011",
+    "createdBy": "U-006",
+    "due": -1,
+    "createdOffset": -2,
+    "priority": "Medium",
+    "status": "Completed",
+    "description": "Coordinate with supplier and update the booking timeline once done.",
+    "order": 26,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3408",
+    "title": "Approve pending B2B partner registration",
+    "related": null,
+    "assignee": "U-007",
+    "createdBy": "U-006",
+    "due": -5,
+    "createdOffset": -2,
+    "priority": "Urgent",
+    "status": "Completed",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 27,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Done? Update the status."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3409",
+    "title": "Weekly sales review deck",
+    "related": null,
+    "assignee": "U-007",
+    "createdBy": "U-006",
+    "due": -1,
+    "createdOffset": -5,
+    "priority": "Low",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 28,
+    "comments": [],
+    "checklist": [],
+    "reminderOffset": null
+  },
+  {
+    "id": "T-3410",
+    "title": "Call back Sneha Kulkarni — CP-117 payment",
+    "related": "CP-117",
+    "assignee": "U-010",
+    "createdBy": "U-005",
+    "due": 0,
+    "createdOffset": -10,
+    "priority": "Urgent",
+    "status": "To Do",
+    "description": "Log the outcome in the lead timeline.",
+    "order": 29,
+    "comments": [
+      {
+        "atOffset": -1,
+        "by": "U-006",
+        "text": "Loop me in on the final quote."
+      }
+    ],
+    "checklist": [],
+    "reminderOffset": 1
+  }
+]

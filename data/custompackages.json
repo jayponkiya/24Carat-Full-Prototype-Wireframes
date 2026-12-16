@@ -1,0 +1,259 @@
+[
+  {
+    "id": "CP-118",
+    "customerId": "C-5512",
+    "customer": "Riya Sharma",
+    "phone": "+91 98200 45512",
+    "destinations": [
+      "bali"
+    ],
+    "nights": {
+      "bali": 6
+    },
+    "adults": 2,
+    "children": 0,
+    "travelOffset": 52,
+    "budget": 180000,
+    "status": "Quoted",
+    "quoteAmount": 195584,
+    "assignedTo": "U-005",
+    "createdOffset": -4,
+    "source": "Website · Trip builder",
+    "quote": {
+      "validOffset": 5,
+      "sentOffset": -1,
+      "consultant": "Rakesh Nair",
+      "note": "Upgraded you to a pool villa in Ubud and added a Nusa Penida day trip — still within budget. Flights are DEL–DPS on Air India with 25 kg baggage.",
+      "lines": [
+        {
+          "group": "Flights",
+          "label": "Air India AI 391 · DEL → DPS + return",
+          "detail": "2 adults",
+          "amount": 64800
+        },
+        {
+          "group": "Hotels",
+          "label": "Kayon Valley Pool Villas · One-bedroom Pool Villa",
+          "detail": "3 nights · Breakfast",
+          "amount": 44400
+        },
+        {
+          "group": "Hotels",
+          "label": "Seminyak Beach Resort · Ocean Suite",
+          "detail": "3 nights · Breakfast",
+          "amount": 39600
+        },
+        {
+          "group": "Transfers",
+          "label": "Private car with driver",
+          "detail": "7 days",
+          "amount": 19600
+        },
+        {
+          "group": "Add-ons",
+          "label": "Nusa Penida day trip",
+          "detail": "2 × ₹4,500",
+          "amount": 9000
+        }
+      ],
+      "gstRate": 5,
+      "gst": 8870,
+      "tcs": 9314,
+      "total": 195584
+    },
+    "email": "customer@demo.24carat.in"
+  },
+  {
+    "id": "CP-119",
+    "customerId": "C-5520",
+    "customer": "Aditya Menon",
+    "phone": "+91 98471 20019",
+    "destinations": [
+      "dubai",
+      "maldives"
+    ],
+    "nights": {
+      "dubai": 3,
+      "maldives": 4
+    },
+    "adults": 2,
+    "children": 1,
+    "travelOffset": 38,
+    "budget": 320000,
+    "status": "In review",
+    "quoteAmount": null,
+    "assignedTo": "U-005",
+    "createdOffset": -2,
+    "source": "Website · Trip builder"
+  },
+  {
+    "id": "CP-117",
+    "customerId": "C-5498",
+    "customer": "Sneha Kulkarni",
+    "phone": "+91 99200 11787",
+    "destinations": [
+      "kashmir"
+    ],
+    "nights": {
+      "kashmir": 5
+    },
+    "adults": 4,
+    "children": 2,
+    "travelOffset": 24,
+    "budget": 140000,
+    "status": "Accepted",
+    "quoteAmount": 148600,
+    "assignedTo": "U-006",
+    "createdOffset": -9,
+    "source": "Sales · Phone"
+  },
+  {
+    "id": "CP-116",
+    "customerId": "C-5471",
+    "customer": "Harpreet Gill",
+    "phone": "+91 98140 55116",
+    "destinations": [
+      "thailand",
+      "singapore"
+    ],
+    "nights": {
+      "thailand": 4,
+      "singapore": 3
+    },
+    "adults": 2,
+    "children": 0,
+    "travelOffset": 61,
+    "budget": 240000,
+    "status": "Booked",
+    "quoteAmount": 236900,
+    "assignedTo": "U-005",
+    "createdOffset": -15,
+    "source": "Website · Trip builder"
+  },
+  {
+    "id": "CP-115",
+    "customerId": "C-5466",
+    "customer": "Farhan Qureshi",
+    "phone": "+91 98330 71115",
+    "destinations": [
+      "turkey"
+    ],
+    "nights": {
+      "turkey": 7
+    },
+    "adults": 2,
+    "children": 0,
+    "travelOffset": 90,
+    "budget": 300000,
+    "status": "Requested",
+    "quoteAmount": null,
+    "assignedTo": null,
+    "createdOffset": -1,
+    "source": "Website · Trip builder"
+  },
+  {
+    "id": "CP-114",
+    "customerId": "C-5459",
+    "customer": "Lakshmi Iyer",
+    "phone": "+91 94440 26114",
+    "destinations": [
+      "kerala"
+    ],
+    "nights": {
+      "kerala": 5
+    },
+    "adults": 3,
+    "children": 1,
+    "travelOffset": 19,
+    "budget": 95000,
+    "status": "Quoted",
+    "quoteAmount": 88400,
+    "assignedTo": "U-006",
+    "createdOffset": -6,
+    "source": "WhatsApp"
+  },
+  {
+    "id": "CP-113",
+    "customerId": "C-5440",
+    "customer": "Rohan Desai",
+    "phone": "+91 98250 63113",
+    "destinations": [
+      "europe"
+    ],
+    "nights": {
+      "europe": 10
+    },
+    "adults": 2,
+    "children": 2,
+    "travelOffset": 120,
+    "budget": 900000,
+    "status": "Rejected",
+    "quoteAmount": 942000,
+    "assignedTo": "U-005",
+    "createdOffset": -28,
+    "source": "Website · Trip builder"
+  },
+  {
+    "id": "CP-112",
+    "customerId": "C-5431",
+    "customer": "Pooja Bhatt",
+    "phone": "+91 99099 81112",
+    "destinations": [
+      "goa"
+    ],
+    "nights": {
+      "goa": 4
+    },
+    "adults": 6,
+    "children": 0,
+    "travelOffset": -5,
+    "budget": 110000,
+    "status": "Expired",
+    "quoteAmount": 104500,
+    "assignedTo": "U-006",
+    "createdOffset": -40,
+    "source": "Website · Trip builder"
+  },
+  {
+    "id": "CP-111",
+    "customerId": "C-5422",
+    "customer": "Vikram Rathore",
+    "phone": "+91 98290 44111",
+    "destinations": [
+      "rajasthan"
+    ],
+    "nights": {
+      "rajasthan": 6
+    },
+    "adults": 2,
+    "children": 0,
+    "travelOffset": 33,
+    "budget": 160000,
+    "status": "Requested",
+    "quoteAmount": null,
+    "assignedTo": null,
+    "createdOffset": 0,
+    "source": "Website · Trip builder"
+  },
+  {
+    "id": "CP-110",
+    "customerId": "C-5415",
+    "customer": "Ananya Ghosh",
+    "phone": "+91 98300 10110",
+    "destinations": [
+      "vietnam"
+    ],
+    "nights": {
+      "vietnam": 7
+    },
+    "adults": 2,
+    "children": 0,
+    "travelOffset": 74,
+    "budget": 210000,
+    "status": "In review",
+    "quoteAmount": null,
+    "assignedTo": "U-005",
+    "createdOffset": -3,
+    "source": "Website · Trip builder"
+  }
+]

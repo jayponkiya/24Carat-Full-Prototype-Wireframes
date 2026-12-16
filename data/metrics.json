@@ -1,0 +1,123 @@
+{
+  "note": "Historical monthly aggregates (last 12 months, relative to today). API: GET /api/v1/reports/monthly",
+  "months": [
+    {
+      "monthOffset": -11,
+      "b2c": 1813000,
+      "b2b": 1570000,
+      "crm": 579000,
+      "bookings": 55,
+      "leads": 81,
+      "won": 22
+    },
+    {
+      "monthOffset": -10,
+      "b2c": 1829000,
+      "b2b": 1187000,
+      "crm": 586000,
+      "bookings": 50,
+      "leads": 103,
+      "won": 19
+    },
+    {
+      "monthOffset": -9,
+      "b2c": 1465000,
+      "b2b": 995000,
+      "crm": 461000,
+      "bookings": 41,
+      "leads": 78,
+      "won": 17
+    },
+    {
+      "monthOffset": -8,
+      "b2c": 1647000,
+      "b2b": 1130000,
+      "crm": 407000,
+      "bookings": 44,
+      "leads": 96,
+      "won": 18
+    },
+    {
+      "monthOffset": -7,
+      "b2c": 2365000,
+      "b2b": 1589000,
+      "crm": 570000,
+      "bookings": 63,
+      "leads": 97,
+      "won": 25
+    },
+    {
+      "monthOffset": -6,
+      "b2c": 2070000,
+      "b2b": 1408000,
+      "crm": 608000,
+      "bookings": 57,
+      "leads": 114,
+      "won": 24
+    },
+    {
+      "monthOffset": -5,
+      "b2c": 1279000,
+      "b2b": 864000,
+      "crm": 436000,
+      "bookings": 36,
+      "leads": 81,
+      "won": 15
+    },
+    {
+      "monthOffset": -4,
+      "b2c": 1177000,
+      "b2b": 831000,
+      "crm": 348000,
+      "bookings": 33,
+      "leads": 98,
+      "won": 18
+    },
+    {
+      "monthOffset": -3,
+      "b2c": 1568000,
+      "b2b": 1119000,
+      "crm": 386000,
+      "bookings": 43,
+      "leads": 80,
+      "won": 19
+    },
+    {
+      "monthOffset": -2,
+      "b2c": 1902000,
+      "b2b": 1272000,
+      "crm": 516000,
+      "bookings": 51,
+      "leads": 112,
+      "won": 15
+    },
+    {
+      "monthOffset": -1,
+      "b2c": 2235000,
+      "b2b": 1517000,
+      "crm": 728000,
+      "bookings": 62,
+      "leads": 122,
+      "won": 20
+    },
+    {
+      "monthOffset": 0,
+      "b2c": 2274000,
+      "b2b": 1653000,
+      "crm": 694000,
+      "bookings": 64,
+      "leads": 92,
+      "won": 20
+    }
+  ],
+  "leadSources": {
+    "Website enquiry": 38,
+    "Custom package request": 14,
+    "Phone call": 12,
+    "WhatsApp": 11,
+    "Instagram": 9,
+    "Google Ads": 7,
+    "Referral": 6,
+    "Walk-in": 3
+  }
+}

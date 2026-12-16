@@ -1,0 +1,14 @@
+/* Shared core bundle — imported by every app. Theme file loads after this. */
+@import url("base/tokens.css");
+@import url("base/fonts.css");
+@import url("base/reset.css");
+@import url("base/typography.css");
+@import url("base/utilities.css");
+@import url("components/buttons.css");
+@import url("components/forms.css");
+@import url("components/cards.css");
+@import url("components/badges.css");
+@import url("components/tables.css");
+@import url("components/navigation.css");
+@import url("components/overlays.css");
+@import url("components/feedback.css");

@@ -1,0 +1,1221 @@
+2 4 C A R AT V A C AT I O N S
+Platform Pages &
+Working Flows
+Every page, every menu and every user journey of the
+B2C Website, B2B Portal and CRM & Admin Panel
+B2C Website 	B2B Portal 	CRM & Admin
+B2C Website
+Discover, customise, book, pay
+B2B Portal
+Agents and sales partners
+CRM & Admin
+Leads, bookings, control room
+Built from: Scope of Work v1.0 (Letvar Solution, 4 Dec 2026)
+Purpose: reference for the development team. Use it to answer "what pages exist" and "how does this flow
+work".
+Stack: Next.js (React) + Laravel (PHP) + MySQL
+
+-- 1 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 2
+Contents
+1 How to read this document
+2 Platform at a glance and user roles
+3 End-to-end working flow (whole project)
+4 Module to page map (14 SOW modules)
+5 B2C Customer Website: pages and flows
+6 B2B Portal: pages and flows
+7 CRM & Admin Panel: menu, pages and flows
+8 Who creates it, who sees it (cross-app data flow)
+9 Role and access matrix
+10 Status lifecycles
+11 Email notification matrix
+12 Build order and development checklist
+13 Open decisions to confirm
+1. How to read this document
+Pages are listed in tables: route (URL), page name, what is on it, who can open it, and the SOW module it belongs to
+(M1 to M14).
+Flows are numbered step strips (F1 to F19). Read each strip left to right, then top to bottom. The coloured side bar
+shows the app: orange = B2C, blue = B2B, purple = CRM.
+Website 	B2B 	CRM 	Actor 	Payment 	Supplier 	Wallet 	Documents 	Re-check 	Email
+Done / approved
+Public anyone Login logged-in customer Agent / Partner approved B2B user
+Important: the SOW lists features, not exact screen names. The page lists in this document are the pages needed to deliver every SOW
+feature, written out so the team can build and review them. Routes are suggestions and can be renamed. Anything marked "optional"
+or not in the SOW should be treated as a change request if it grows beyond what is described. Out of scope per SOW: OTP / SMS /
+WhatsApp, a second supplier, multi-level sub-agents and commissions, multi-language, multi-currency, advanced BI.
+
+-- 2 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 3
+2. Platform at a glance
+B2C Website
+Customers / passengers
+Discover packages and destinations
+Tag search (FD, Summer...)
+Build own trip
+Book, pay, My Trips
+Wallet, documents
+B2B Portal
+Travel agents, sales partners
+Admin-approved registration
+Separate dashboards
+Partner-specific prices
+Book packages, flights, hotels
+Wallet and credit limit
+CRM & Admin
+Employees, management
+Leads, tasks, customers, partners
+Packages, pricing, vehicles
+Bookings, documents
+Wallet and credit control
+Content, reports, roles
+ONE Laravel REST API (/api/v1) + ONE MySQL database + private document storage + queues
+Supplier API
+TBO or TripJack (one)
+Payment gateway
+One, client account
+Email service
+Transactional
+Hosting
+Client's account
+User roles
+User 	Works in 	Can do
+Customer / passenger B2C website 	Browse, search by tag, build custom package, book and pay, use wallet, manage
+trips, upload documents
+Travel agent 	B2B portal 	Book / enquire for customers at agent price, wallet and credit, booking history,
+upload documents
+Sales partner 	B2B portal (partner
+dashboard)
+Same as agent but own dashboard and sales-partner price group
+Sales / operations
+employee
+CRM 	Leads, tasks, custom packages, bookings, customers, documents (as per role)
+Management / admin CRM 	Dashboard, reports, pricing, wallet and credit limits, users, roles, access control
+
+-- 3 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 4
+3. End-to-end working flow
+How one booking travels through the whole platform. This is the master flow every module must fit into (SOW section 7).
+Master booking lifecycle 	All channels: customer, agent, partner, employee
+The same journey across the three apps
+Stage 	B2C 	B2B 	CRM 	Backend / external
+1 Enquiry Browse, enquiry form, builder
+request
+Agent enquiry for a customer Lead created, assigned, task
+made
+Lead + task records, email
+2 Pricing Sees B2C price for dates 	Sees agent / partner price 	Admin maintains prices +
+seasons
+Price resolver: user level x date
+range
+3 Options Package, flights, hotels, vehicle Package, flights, hotels 	Employee can search too 	Supplier search API, admin
+inventory
+4 Re-
+check
+Price change prompt 	Price change prompt 	Same on employee booking 	Supplier availability + fare re-
+check
+5 Pay 	Gateway / wallet 	Wallet / credit / gateway 	Payment link or wallet 	Gateway order + webhook;
+ledger debit
+6 Book Waits for confirmation 	Waits for confirmation 	Sees supplier status 	Supplier booking request; ref
+saved
+7
+Confirm
+My Trips + email 	Booking history + voucher 	Booking record, status timeline Email queue; status =
+Confirmed
+8 After
+sale
+Documents, change / cancel
+request
+Documents, requests 	Verify docs, process requests,
+refunds
+Refund to wallet / source; audit
+log
+Safety rules built into the flow
+Payment is confirmed by the gateway webhook, never by the browser redirect alone.
+Supplier booking happens only after payment is confirmed. If the supplier fails after payment, the booking moves to "Action
+required" in the CRM and staff refund to wallet or source.
+Wallet and credit are ledgers: append-only, balance can never go negative, credit usage cannot exceed the admin-set limit.
+Documents (Passport / Aadhaar / PAN) sit in private storage and open only through short-lived links for the owner and
+authorised staff.
+One booking record for every channel, with one unique booking reference and a status timeline.
+4. Module to page map (14 SOW modules)
+# 	SOW module 	Pages and screens that deliver it
+M1 	B2C Customer Website Home, destinations, packages, package detail, tag pages, enquiry, contact, register, login, My
+Account, My Trips, trip detail, wallet, checkout, static pages
+M2 	B2B Portal 	Register, pending, login, agent dashboard, partner dashboard, package / flight / hotel search,
+booking, history, enquiries, wallet, credit, profile
+M3 	CRM & Admin Panel 	Dashboard, leads, customers, partners, content, reports, users and roles, settings, audit log
+M4 	Task Management 	Task list, board, detail, team overview, reminders
+Search / build
+Destination, tag,
+package or custom
+1
+Live options
+Price by date + user
+type; supplier flights
+/ hotels
+2
+Re-check
+Availability + price
+again
+3
+Payment
+Gateway, wallet or
+B2B credit
+4
+Supplier booking
+Sent after payment;
+ref stored
+5
+Confirmation
+CRM updated, email,
+My Trips / dashboard
+6
+
+-- 4 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 5
+M5 	Package & Itinerary 	Package list + editor (tabs), destinations, tags, fixed departures, seasonal pricing, price levels
+M6 	Custom Package Builder Website builder, B2B builder, CRM builder, custom package review screen
+M7 	Travel Vehicle Rental 	Vehicle master, vehicle step in builder, vehicle line in itinerary and price
+M8 	Booking Management 	Checkout, My Trips, B2B booking history, CRM booking list + detail + create
+M9 	Wallet & Credit 	Customer wallet, B2B wallet + credit, CRM wallets, top-ups, credit limits, adjustments, ledger
+M10 Supplier API 	No own screens: live results in builder, flights, hotels; supplier status on booking detail; settings
+M11 Payment Gateway 	Payment step, payment result page, wallet top-up payment, payment status on booking and ledger
+M12 Auth & Notifications 	Login / register / reset on all apps, roles, email templates, secure document storage
+M13 Initial Data Entry 	Import tools / seeders for packages, destinations, tags, vehicles, basic agents + customers, static
+content
+M14 Testing, Deployment,
+Handover
+Staging + UAT, production deploy, admin handover, one training session
+
+-- 5 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 6
+5. B2C Customer Website
+5.1 Page inventory (21 page groups)
+Route 	Page 	What is on it 	Access 	SOW
+/ 	Home 	Hero + quick search (destination / tag / dates),
+featured destinations, Fixed-Departure packages, tag
+chips (FD, Summer, Honeymoon, Family), seasonal
+offers, why-us, enquiry CTA. Promo lightbox appears
+here.
+Public 	M1
+/destinations 	Destination listing Grid of destinations with image, tagline, starting price,
+package count. Search + region filter.
+Public 	M1
+/destinations/[slug] 	Destination detail About destination, best time, highlights, all packages
+for it, enquiry box.
+Public 	M1
+/packages 	Package listing 	Cards with price (B2C price for the chosen dates),
+duration, tags. Filters: destination, tag, duration,
+budget, month. Sort. Pagination.
+Public 	M1/M5
+/packages?tag=FD 	Tag landing (FD,
+Summer...)
+Same listing pre-filtered by a vacation tag; SEO-
+friendly tag pages.
+Public 	M1/M5
+/packages/[slug] 	Package detail 	Gallery, day-wise itinerary, inclusions / exclusions,
+policies, date-based price calendar, fixed departures
+with seats left, vehicle option, Book Now / Enquire /
+Customise this.
+Public 	M1/M5/M7
+/build-your-trip 	Custom Package
+Builder
+Wizard: destination(s) > dates + passengers > flights >
+hotels > vehicle + optional services > live price
+summary > submit as booking or quotation request.
+Public /
+Login
+M6
+/build-your-trip/summar
+y
+Custom trip
+summary
+Itemised price of every component, edit any step,
+Book now or Request quotation.
+Login 	M6
+/enquiry 	Customised holiday
+enquiry
+Form: destination, dates, budget, pax, preferences.
+Creates a lead in the CRM.
+Public 	M1/M3
+/contact 	Contact us 	Contact form, address, phone, email, map. Creates a
+lead in the CRM.
+Public 	M1
+/register 	Customer
+registration
+Name, email, phone, password. Sends welcome email. Public 	M12
+/login 	Customer login 	Email + password, forgot password link, redirect back
+to where they were.
+Public 	M12
+/forgot-password /reset-
+password
+Password recovery Email link based reset (email only; no OTP in this
+release).
+Public 	M12
+/checkout 	Checkout 	Step 1 traveller details > Step 2 documents
+(international) > Step 3 price re-check > Step 4 pay by
+gateway / wallet / part wallet + gateway.
+Login 	M8/M11
+/payment/status 	Payment result 	Success (booking ref, next steps) or Failed / Pending
+(retry, contact).
+Login 	M11
+/account 	My Account
+(profile)
+Personal details, change password, saved travellers. 	Login 	M1/M12
+/account/trips 	My Trips 	Tabs: Upcoming, Past, Cancelled, Custom plans /
+Quotations. Status badge per trip.
+Login 	M1/M8
+/account/trips/[ref] 	Trip detail 	Tabs: Overview, Itinerary, Travellers + Documents
+upload, Payments, Voucher / Invoice, Request
+amendment / cancellation.
+Login 	M1/M8
+Next.js, server-side rendered, SEO-friendly, fully responsive (360 px to 1440 px+)
+
+-- 6 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 7
+/account/wallet 	My Wallet 	Balance, ledger (refund, cashback, promo credit, used
+at checkout), how to use.
+Login 	M9
+/about /faq /terms /priv
+acy /cancellation-policy
+Static pages 	Managed from CRM content management. 	Public 	M1/M3
+/404 /500 	System pages 	Friendly error pages with search + home link. 	Public 	M1
+5.2 Navigation map
+Header: Logo | Destinations | Packages (mega menu by tag) | Build Your Trip | Contact | Login / My Account (My
+Trips, Wallet, Logout)
+Footer: About, FAQ, Terms, Privacy, Cancellation policy, Contact, social links, enquiry shortcut
+Global: promo lightbox (from CRM), cookie notice, WhatsApp/phone click-to-call links (as plain links only; WhatsApp
+notifications are out of scope)
+5.3 Customer flows
+F1 Discover and book a fixed package 	Customer
+Goal: Find a package and pay online
+Price shown always follows the customer's price level and travel date.
+If the price changed at re-check, customer must accept the new price before paying.
+Payment status comes from the gateway webhook, not from the browser redirect.
+F2 Build my own trip (Custom Package Builder) 	Customer
+Goal: Assemble a personalised trip
+Book now goes to checkout (F1 from Travellers step).
+Request quotation creates a Custom Package request in the CRM for sales to review (F13).
+Customer sees status of the request under My Trips > Custom plans.
+Home
+Open website; lightbox
+offer may appear
+1
+Search / tag
+Pick destination or tag (FD,
+Summer)
+2
+Package list
+Filter by date, budget,
+duration
+3
+Package detail
+Itinerary, price for chosen
+date, seats
+4
+Login / Register
+Asked only at Book Now
+5
+Travellers
+Names, ages, contact
+6
+Documents
+Passport / Aadhaar / PAN if
+international
+7
+Re-check
+Availability + price
+confirmed
+8
+Pay
+Gateway, wallet or wallet +
+gateway
+9
+Confirmation
+Booking ref, email, appears
+in My Trips
+10
+Destination(s)
+One or more
+1
+Dates + passengers
+Adults, children
+2
+Flights
+Live supplier or admin inventory
+3
+Hotels
+Live supplier or admin inventory
+4
+Vehicle
+Suggested by passenger count
+5
+Optional services
+Add-ons
+6
+Price summary
+Auto total, editable steps
+7
+Choose
+Book now OR Request quotation
+8
+
+-- 7 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 8
+F3 Customised holiday enquiry 	Customer
+Goal: Ask the team to plan a trip
+Same flow for the Contact form (source = Contact).
+F4 Manage my trips 	Customer
+Goal: Track and change bookings
+Amendment and cancellation are requests only; CRM staff process them and refunds go to wallet or source as decided by admin.
+F5 Customer wallet 	Customer
+Goal: See and use wallet credit
+Customers cannot top up their wallet unless the client enables it; SOW lists refunds, cashback and promo credit as sources.
+Enquiry form
+Destination, dates,
+budget, pax
+1
+Submit
+Spam protection,
+confirmation shown
+2
+Lead created
+Appears in CRM >
+Leads
+3
+Assigned
+Sales person gets
+task + email
+4
+Custom quote
+Sales builds package
+in CRM
+5
+Shared
+Customer opens
+quote, books
+6
+Login
+Customer account
+1
+My Trips
+Upcoming / Past / Cancelled /
+Custom plans
+2
+Trip detail
+Itinerary, travellers, payments
+3
+Upload documents
+Secure upload per traveller
+4
+Voucher / Invoice
+Download
+5
+Request change
+Amendment or cancellation request
+6
+Status updates
+Email when CRM updates status
+7
+My Wallet
+Balance + ledger
+1
+Credit arrives
+Refund, cashback or
+promo credit from admin /
+system
+2
+Checkout
+Toggle 'Use wallet'
+3
+Split
+Wallet covers part,
+gateway pays the rest
+4
+Ledger entry
+Debit recorded against
+booking
+5
+
+-- 8 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 9
+6. B2B Portal
+6.1 Page inventory (17 page groups)
+Route 	Page 	What is on it 	Access 	SOW
+/b2b/register 	Agent / Partner
+registration
+Choose type (Travel Agent or Sales Partner),
+company, contact, GST/PAN details, address. Goes to
+admin for approval.
+Public 	M2
+/b2b/pending 	Awaiting approval Shown after registration or login until admin
+approves. Email on approval or rejection.
+Registered M2
+/b2b/login /forgot-passw
+ord
+B2B login +
+recovery
+Separate login area; role decides which dashboard
+opens.
+Public 	M2/M12
+/b2b/agent/dashboard 	Travel Agent
+dashboard
+Wallet balance, credit limit and outstanding, today's
+bookings, pending enquiries, recent bookings, quick
+search.
+Agent 	M2
+/b2b/partner/dashboard Sales Partner
+dashboard
+Same widgets, shown with sales-partner pricing
+group; own bookings and enquiries only.
+Sales
+Partner
+M2
+/b2b/packages 	Package search 	Packages with the partner-specific price for the user's
+pricing group. Tag and date filters.
+Agent /
+Partner
+M2/M5
+/b2b/packages/[slug] 	Package detail 	Itinerary, departures, seats, partner price, Book for
+customer / Submit enquiry.
+Agent /
+Partner
+M2/M5
+/b2b/flights 	Flight search 	Live supplier results (one supplier), fare re-check,
+select and book.
+Agent /
+Partner
+M2/M10
+/b2b/hotels 	Hotel search 	Live supplier results, room selection, re-check, book. Agent /
+Partner
+M2/M10
+/b2b/build-trip 	Custom package
+(optional)
+Same builder logic with partner pricing, submitted as
+booking or quotation.
+Agent /
+Partner
+M6
+/b2b/book/[id] 	Booking checkout Customer + traveller details, document upload
+(Passport / Aadhaar / PAN), re-check, pay by Wallet /
+Credit limit / Gateway.
+Agent /
+Partner
+M8/M9/M11
+/b2b/bookings 	Booking history 	Filter by status, date, customer. Export. 	Agent /
+Partner
+M8
+/b2b/bookings/[ref] 	Booking detail 	Status timeline, travellers, documents, payment +
+wallet/credit usage, voucher, invoice, amendment /
+cancellation request.
+Agent /
+Partner
+M8
+/b2b/enquiries 	Enquiries (list +
+new)
+Submit an enquiry for a customer, track CRM
+response. Appears as a lead in the CRM.
+Agent /
+Partner
+M2/M3
+/b2b/wallet 	Wallet 	Balance, top-up online via gateway, offline top-up
+request (admin records), full transaction history.
+Agent /
+Partner
+M9
+/b2b/credit 	Credit account 	Approved limit, used, available, outstanding, due
+notes, transactions.
+Agent /
+Partner
+M9
+/b2b/profile 	Company profile 	Company details, users, change password, pricing
+group (read-only).
+Agent /
+Partner
+M2
+6.2 Agent vs Partner difference
+Travel Agent 	Sales Partner
+Dashboard 	/b2b/agent/dashboard 	/b2b/partner/dashboard
+Price 	Agent price level 	Sales-partner pricing group (set by admin)
+Wallet / credit Own wallet and credit limit 	Own wallet and credit limit
+Separate secure login area for Travel Agents and Sales Partners; each has own dashboard, price level and account view
+
+-- 9 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 10
+Bookings
+seen
+Own only 	Own only
+Approval 	Both need admin approval after registration. Sub-agents, multi-level commission and automated payouts are out of
+scope.
+6.3 B2B flows
+F6 Agent / Partner onboarding 	Agent or Sales Partner
+Goal: Get an approved account
+Rejected accounts get an email with the reason and can re-apply.
+F7 Book for a customer (package / flight / hotel) 	Agent or Sales Partner
+Goal: Create a booking at partner price
+Booking appears in the CRM with channel = Agent or Partner.
+If credit limit would be exceeded the booking is blocked and the user is told to top up or contact admin.
+F8 Wallet top-up and credit 	Agent or Sales Partner
+Goal: Fund the account
+Credit limit is set by admin only; user sees limit, used and outstanding.
+F9 Enquiry on behalf of a customer 	Agent or Sales Partner
+Goal: Ask the CRM team for help
+Register
+Choose Agent or Sales Partner
+1
+Email
+Received + verify link
+2
+Pending page
+Cannot book yet
+3
+Admin review
+CRM > Agents & Partners
+4
+Admin sets
+Pricing group, credit limit, wallet
+5
+Approved
+Email sent, login enabled
+6
+Dashboard
+Agent or Partner dashboard opens
+7
+Login
+Lands on own dashboard
+1
+Search
+Package, flight or hotel
+2
+Partner price
+Shown by pricing group
+3
+Customer + travellers
+Details + documents
+4
+Re-check
+Availability + price
+5
+Payment mode
+Wallet / Credit limit /
+Gateway
+6
+Rule check
+Balance or credit available?
+7
+Supplier booking
+If flight or hotel
+8
+Confirmed
+Voucher + email; shows in
+Booking history
+9
+Wallet page
+Balance + history
+1
+Top-up
+Online via gateway
+2
+Offline option
+Submit bank /
+cheque details
+3
+Admin records
+CRM > Wallets >
+Top-ups
+4
+Ledger
+Credit entry added
+5
+Email
+Top-up confirmed
+6
+New enquiry
+Customer + trip details
+1
+Lead created
+Source = B2B, linked to
+partner
+2
+Sales assigned
+Task + email
+3
+Response
+Quote or notes
+4
+Partner sees
+Status in Enquiries list
+5
+
+-- 10 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 11
+7. CRM & Admin Panel
+7.1 Sidebar menu and pages (15 menus, 39 screens)
+Login > Dashboard > sidebar menu. The menu shows only what the user's role allows (see section 9).
+Dashboard
+Dashboard
+/crm/dashboard
+Cards: new leads, open tasks, bookings today / month, revenue,
+pending approvals, pending documents, wallet top-ups. Charts:
+leads by stage, revenue trend, team activity.
+Leads & Enquiries
+Lead list + pipeline
+/crm/leads
+List and stage board (New, Contacted, Quoted, Follow-up, Won,
+Lost). Filters: source, owner, date.
+Add lead (manual)
+/crm/leads/new
+Manual entry for phone / walk-in enquiry.
+Lead detail
+/crm/leads/[id]
+Details, source (website / B2B / manual), assign to staff, notes,
+follow-ups, linked tasks, convert to customer, create custom
+package / booking.
+Customers
+Customer list
+/crm/customers
+Search, status, wallet balance.
+Customer detail
+/crm/customers/[id]
+Profile, bookings, wallet, documents, leads, tasks, notes.
+Agents & Sales Partners
+Agent / Partner list
+/crm/partners
+Tabs: Pending approval, Active, Suspended. Type filter.
+Partner detail
+/crm/partners/[id]
+Company, approval action, pricing group, wallet, credit limit,
+bookings, activity, activate / deactivate.
+Task Management
+Task list
+/crm/tasks
+My tasks / all tasks, priority, due date, linked record.
+Task board
+/crm/tasks/board
+Columns: To Do, In Progress, On Hold, Completed. Drag between
+stages.
+Task detail
+/crm/tasks/[id]
+Description, assignee, priority, due date, linked lead / customer /
+booking / package, comments, reminders.
+Team overview (management)
+/crm/tasks/overview
+Per-employee open / overdue / completed counts.
+Packages & Itineraries
+Package list
+/crm/packages
+Fixed and custom packages, tag, status (Draft / Published).
+Package create / edit (tabs)
+/crm/packages/[id]
+Basic info, Day-wise itinerary, Inclusions / Exclusions, Images, Tags,
+Fixed departures + seats, Pricing (seasonal x price level), Policies,
+Publish.
+Destinations
+/crm/destinations
+Add / edit destination content, images, SEO fields.
+Vacation tags
+/crm/tags
+FD, Summer Vacation, Honeymoon, Family ... used for search +
+filters.
+Custom Packages
+Custom package requests + quotes
+/crm/custom-packages
+Requests from website, B2B and staff-built. Status: Requested, In
+review, Quoted, Accepted, Booked, Rejected.
+Custom package builder (sales)
+/crm/custom-packages/new
+Destination, itinerary, flights, hotels, vehicle, pricing; share with
+customer.
+Review / adjust / confirm
+/crm/custom-packages/[id]
+Edit components and price, add notes, confirm, convert to booking.
+Central control room: leads, customers, partners, bookings, packages, content, reports. Optimised for laptops and
+large screens, usable on tablets
+
+-- 11 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 12
+Vehicles
+Vehicle master
+/crm/vehicles
+Type, seating capacity, images, rate (per day / per km / per trip),
+active flag.
+Pricing
+Price levels + groups
+/crm/pricing/groups
+B2C price level, B2B agent level, sales-partner pricing groups;
+assign partners.
+Seasonal / date rules
+/crm/pricing/seasons
+Date ranges (peak vs regular) per package and price level; overlap
+validation.
+Bookings
+Booking list
+/crm/bookings
+All channels (B2C, Agent, Partner, Employee). Filter by status,
+channel, date, payment status.
+Create booking (employee)
+/crm/bookings/new
+Employee books for a customer from package / custom package /
+supplier search.
+Booking detail
+/crm/bookings/[ref]
+Travellers, services (package, flight, hotel, vehicle), documents,
+amount, payment, wallet / credit used, supplier status + reference,
+status timeline, amend / cancel requests, notes.
+Traveller Documents
+Document review queue
+/crm/documents
+Pending, Verified, Rejected. Open via short-lived secure link only.
+Wallet & Credit
+Wallet overview
+/crm/wallets
+B2C and B2B wallets, balances.
+Top-ups
+/crm/wallets/topups
+Online top-ups log; record offline top-up (cheque / bank transfer)
+for a B2B user.
+Credit limits
+/crm/wallets/credit
+Set limit per agent / partner, view outstanding, block / unblock.
+Manual adjustments + audit trail
+/crm/wallets/adjustments
+Credit / debit with reason; every change logged (who, when, why).
+Ledger
+/crm/wallets/ledger
+Every debit / credit transaction, filterable and exportable.
+Website Content
+Static pages
+/crm/content/pages
+About, FAQ, Terms, Privacy, Cancellation policy.
+Home sections + banners
+/crm/content/home
+Hero, featured destinations / packages, testimonials.
+Promotional lightbox
+/crm/content/lightbox
+Image / text, link, start-end dates, pages to show on, frequency,
+active toggle.
+Reports
+Reports hub
+/crm/reports
+Leads, sales / revenue, bookings by channel, package performance,
+agent / partner performance, wallet + credit, task productivity.
+Date filters, CSV / Excel export.
+Users, Roles & Settings
+Employees
+/crm/users
+Add employee, assign role, activate / deactivate.
+Roles & permissions
+/crm/roles
+Permission matrix per role.
+Settings
+/crm/settings
+Company info, GST %, email templates, payment gateway +
+supplier credentials (masked), integration status.
+Audit log
+/crm/audit-log
+Sensitive actions: wallet adjustments, price changes, document
+views, role changes.
+7.2 CRM flows
+
+-- 12 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 13
+F10 Employee login and daily work 	Employee
+Goal: Start the day
+Menu items a role cannot access are hidden and blocked on the server.
+F11 Lead to booking 	Sales employee
+Goal: Convert an enquiry
+Lead stages: New > Contacted > Quoted > Follow-up > Won / Lost.
+F12 Create and publish a package 	Admin / Sales
+Goal: Add a sellable package
+Draft packages are never visible on the website or portal.
+Date ranges for one package and price level must not overlap.
+F13 Custom package: review, adjust, confirm 	Sales employee
+Goal: Finalise a tailor-made trip
+Status: Requested > In review > Quoted > Accepted > Booked (or Rejected).
+F14 Partner approval and pricing 	Admin
+Goal: Activate a B2B user
+Login
+Role-based access
+1
+Dashboard
+KPIs + my tasks
+2
+Tasks
+Due / overdue first
+3
+Leads
+Follow-ups today
+4
+Bookings
+Action needed
+5
+Documents
+Pending review (if
+permitted)
+6
+Lead in
+Website, B2B or manual
+1
+Assign
+To a sales person
+2
+Notes + follow-up
+Creates a task
+3
+Custom package
+Build quote (F13)
+4
+Share
+Customer receives link
+5
+Won
+Customer accepts
+6
+Booking created
+Employee booking, payment link or
+wallet
+7
+New package
+Basic info
+1
+Itinerary
+Day-wise plan
+2
+Inclusions / policies
+Text + images
+3
+Tags
+FD, Summer, Honeymoon
+4
+Departures
+Dates + seats (FD)
+5
+Pricing
+Seasonal ranges x price levels
+6
+Vehicles
+Optional
+7
+Publish
+Visible on B2C and B2B
+8
+Request
+From website, B2B or
+staff
+1
+Review
+Components + price
+2
+Adjust
+Hotels, flights,
+vehicle, margin
+3
+Send quote
+Customer notified by
+email
+4
+Customer accepts
+Or asks for changes
+5
+Convert
+To a booking, then
+payment
+6
+New registration
+Pending list
+1
+Review details
+Company, GST / PAN
+2
+Approve / reject
+Reason if rejected
+3
+Pricing group
+Agent or partner
+level
+4
+Credit + wallet
+Limit set
+5
+Email
+User notified
+6
+
+-- 13 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 14
+F15 Booking management 	Operations
+Goal: Track and update a booking
+F16 Traveller document verification 	Authorised staff
+Goal: Review identity documents
+Documents are never public URLs. Only the owner and authorised staff can open them.
+F17 Wallet and credit administration 	Admin / Finance
+Goal: Control money balances
+Ledger entries are append-only. Corrections are new entries, never edits.
+F18 Task management 	Employee / Manager
+Goal: Track work
+F19 Website content and promo lightbox 	Admin / Marketing
+Goal: Control what customers see
+Booking list
+Filter by channel /
+status
+1
+Booking detail
+All services +
+payments
+2
+Check documents
+Verify Passport /
+Aadhaar / PAN
+3
+Update status
+Timeline entry +
+email
+4
+Process requests
+Amendment /
+cancellation
+5
+Refund
+To wallet or source,
+with audit trail
+6
+Customer / agent
+uploads
+Private storage
+1
+Review queue
+Pending list
+2
+Secure view
+Short-lived signed link,
+access logged
+3
+Verify
+Or reject with reason
+4
+Notify
+Customer / agent asked to
+re-upload if rejected
+5
+Wallet overview
+B2C + B2B
+1
+Record offline
+top-up
+B2B payment
+received
+2
+Set credit limit
+Per partner
+3
+Manual
+adjustment
+Reason mandatory
+4
+Audit trail
+Who, when, why
+5
+Ledger report
+Export
+6
+Create task
+Title, due date, priority
+1
+Assign
+Employee
+2
+Link
+Lead / customer / booking /
+package
+3
+Stage
+To Do > In Progress > On Hold >
+Completed
+4
+Comment + reminder
+Email / in-app
+5
+Overdue alert
+Employee + manager
+6
+Overview
+Per employee
+7
+Content menu
+Pages, home, lightbox
+1
+Create offer
+Image, text, link
+2
+Schedule
+Start + end date, pages
+3
+Rules
+Show once per visitor / per
+day
+4
+Activate
+Live on website
+5
+
+-- 14 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 15
+8. Who creates it, who sees it
+Use this to check that data created in one app shows up in the right place in the others.
+Item 	Created in 	Appears in 	Also
+Enquiry / contact form 	B2C customer 	CRM Leads (source Website) 	Customer: confirmation email
+B2B enquiry 	Agent / Partner 	CRM Leads (source B2B) 	Partner: Enquiries list
+Custom package request 	Customer / Agent / Partner CRM Custom Packages 	Requester: status in My Trips / B2B
+Package, tag, destination CRM 	B2C + B2B listings 	Hidden while Draft
+Price level + seasonal price CRM Pricing 	B2C price, agent price, partner price Re-resolved at checkout
+Vehicle master 	CRM 	Builder vehicle step, itinerary price 	Suggested by passenger count
+Promo lightbox 	CRM Content 	B2C website 	Scheduled by date
+Booking 	B2C / B2B / CRM employee CRM Booking list (one record) 	Customer My Trips, Partner history
+Traveller documents 	Customer / Agent 	CRM Documents queue 	Verified or rejected status flows back
+Wallet top-up (online) 	B2B / customer via gateway Ledger in CRM + user wallet 	Email receipt
+Wallet top-up (offline) 	CRM staff records 	User wallet + CRM ledger 	Audit trail
+Credit limit 	CRM admin 	B2B credit page 	Blocks booking if exceeded
+Refund 	CRM staff 	Customer wallet or original payment Email + ledger entry
+Booking status change 	CRM 	My Trips / B2B history 	Email to booker
+Partner approval 	CRM admin 	B2B login enabled 	Email to partner
+Task 	CRM user 	Assignee + manager 	Linked lead / booking / customer
+9. Role and access matrix
+Starting proposal. The SOW says CRM roles are "agreed roles" but does not list them, so confirm this matrix in writing before building
+roles.
+Area 	Customer 	Agent 	Partner 	Sales 	Ops 	Admin / Mgmt
+B2C website pages 	– 	– 	– 	– 	–
+B2B portal 	– 	– 	– 	–
+CRM dashboard 	– 	– 	–
+Leads 	– 	own enq. 	own enq. 	view
+Customised packages 	request 	request 	request 	view
+Packages / pricing 	– 	view price 	view price 	view 	–
+Bookings 	own 	own 	own
+Traveller documents 	own upload 	upload 	upload 	view 	verify 	verify
+Wallet / credit 	own 	own 	own 	– 	view 	manage
+Tasks 	– 	– 	– 	+ overview
+Reports 	– 	– 	– 	limited 	limited
+Users / roles / settings 	– 	– 	– 	– 	–
+10. Status lifecycles
+
+-- 15 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 16
+Booking status
+Draft 	Payment pending 	Paid 	Supplier pending
+Confirmed 	Amendment requested 	Cancel requested
+Cancelled 	Completed 	Action required
+Payment status
+Initiated 	Pending 	Success 	Failed
+Partially paid (wallet + gateway) 	Refunded
+Partially refunded
+Supplier status
+Not sent 	Requested 	Confirmed 	Failed
+Cancelled
+Lead stage
+New 	Contacted 	Quoted 	Follow-up 	Won
+Lost
+Custom package
+Requested 	In review 	Quoted 	Accepted
+Booked 	Rejected 	Expired
+Task stage
+To Do 	In Progress 	On Hold 	Completed
+B2B account
+Pending approval 	Active 	Rejected 	Suspended
+Document
+Uploaded 	Under review 	Verified
+Rejected, re-upload
+Wallet / credit entry
+Top-up 	Refund 	Cashback / promo 	Booking debit
+Manual adjustment 	Credit used 	Credit settled
+11. Email notification matrix
+Email only. OTP, SMS and WhatsApp are out of scope (change request). Build the notification layer so extra channels can be added
+later.
+Email 	Sent to 	Trigger
+Account registered / welcome 	Customer, Agent, Partner 	On registration
+B2B approved / rejected 	Agent, Partner 	Admin action
+Password reset 	All users 	Forgot password
+Booking confirmation 	Customer, Agent, Partner, Staff copy 	Status becomes Confirmed
+Payment success / failed / refund 	Customer, Agent, Partner 	Gateway webhook / refund
+Wallet top-up / credit change 	Agent, Partner, Customer 	Ledger entry
+Custom quote ready 	Customer, Agent, Partner 	Sales sends quote
+Document rejected 	Customer, Agent, Partner 	Staff rejects document
+New lead assigned 	Sales employee 	Assignment
+Task assigned / due / overdue 	Employee, Manager 	Task events
+Amendment / cancellation request 	Operations staff 	Request raised
+12. Build order and development checklist
+Tick each box when the page, the flow and its tests are done on staging.
+Stage Name 	Includes 	Done when
+A 	Foundation 	Repos, environments, Laravel API base, auth + roles, DB schema,
+shared UI kit
+Login for all user types
+Roles and permissions
+Audit log
+Schema + seeders
+B 	B2C Website 	Home, listings, package detail, tags, lightbox, enquiry, register /
+login, builder, checkout, My Trips, wallet, static pages
+All 21 page groups
+Flows F1 to F5
+SEO + responsive check
+
+-- 16 of 17 --
+
+24 Carat Vacations | Platform Pages & Flows | Page 17
+C 	CRM & Admin Dashboard, leads, customers, partners, packages, pricing, custom
+packages, bookings, documents, wallet, tasks, content, reports
+All 39 CRM screens
+Flows F10 to F19
+Role checks
+D 	B2B Portal 	Registration + approval, dashboards, partner pricing, booking,
+history, enquiries, wallet, credit
+All 17 page groups
+Flows F6 to F9
+E 	Integrations 	Supplier API (one), payment gateway (one), email service 	Search + re-check + book
+Webhook handling
+Failure paths
+F 	Testing + UAT Functional tests, browser + device matrix, performance, security, UAT
+build
+Chrome, Firefox, Edge, Safari,
+Chrome Android
+360 / 768 / 1024 / 1440 px
+G 	Data + Go-live Initial data import, production deployment, admin handover,
+training
+Data-entry sheet imported
+Handover session done
+13. Open decisions to confirm with the client
+# Decision 	Working default until confirmed
+1 Which supplier: TBO or TripJack, and do we have sandbox access? 	Adapter pattern, build against the one with
+credentials
+2 Which payment gateway is on the client's merchant account? 	Gateway interface, Razorpay-style adapter
+3 Exact CRM roles and permission matrix 	Admin, Manager, Sales, Operations (section 9)
+4 Pricing, wallet and credit rules in writing (SOW assumption) 	Draft rules document for sign-off before pricing /
+wallet stage
+5 Can B2C customers top up their wallet, or only receive refunds / cashback /
+promo credit?
+Only refunds / cashback / promo (as SOW lists)
+6 Cancellation and refund policy, GST and invoice format 	Admin handles refunds manually; configurable GST
+%
+7 What happens when the supplier fails after payment? 	Action-required status, alert, refund option
+8 CRM report list 	Reports hub list in section 7.1 for approval
+9 Approved UI/UX designs (SOW phase 2) before development 	No UI build starts without approved designs
+10 Does the B2B portal include the custom package builder? 	Optional, off by default; SOW only requires search
+and book
+11 Is email verification needed at registration? 	Yes, by email link (no OTP)
+Prepared as a development reference from the Scope of Work v1.0. If the SOW and this document differ, the SOW wins; update this document after
+any approved change request.
+
+-- 17 of 17 --
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom builder · Partner portal · 24 Carat Vacations</title>
+  <meta name="description" content="Build a bespoke trip at partner net rates — destinations, flights, hotels, transfers and add-ons with a live price.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2b.css">
+  <link rel="stylesheet" href="../assets/css/pages/booking.css">
+  <link rel="stylesheet" href="../assets/css/pages/b2b.css">
+</head>
+<body class="theme-b2b" data-app="b2b" data-auth="required" data-nav="builder">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <div data-include="sidebar-b2b"></div>
+    <div class="main">
+      <div data-include="topbar"></div>
+      <main id="main" class="page page--builder">
+        <div class="page-head">
+          <div>
+            <nav aria-label="Breadcrumb"><ol class="breadcrumb" role="list" data-crumbs>
+              <li><a href="agent-dashboard.html">Dashboard</a></li>
+              <li><span aria-current="page">Custom builder</span></li>
+            </ol></nav>
+            <h1>Custom package builder</h1>
+            <p class="page-head__sub">Same 7-step wizard as the website — priced at your net rates. Book for a customer or send a quotation request to sales.</p>
+          </div>
+        </div>
+        <ol class="stepper" data-stepper-nav aria-label="Trip builder steps">
+          <li class="stepper__item" data-step-i="0"><span>Destinations</span></li>
+          <li class="stepper__item" data-step-i="1"><span>Dates &amp; travellers</span></li>
+          <li class="stepper__item" data-step-i="2"><span>Flights</span></li>
+          <li class="stepper__item" data-step-i="3"><span>Hotels</span></li>
+          <li class="stepper__item" data-step-i="4"><span>Transfers</span></li>
+          <li class="stepper__item" data-step-i="5"><span>Add-ons</span></li>
+          <li class="stepper__item" data-step-i="6"><span>Review</span></li>
+        </ol>
+        <div class="bk-layout bk-layout--dash">
+          <section class="bk-panel" data-step-panel aria-live="polite"></section>
+          <aside class="bk-aside" aria-label="Live net price"><div data-summary></div></aside>
+        </div>
+        <div class="bk-bar" data-bk-bar>
+          <div><small>Net total <button type="button" class="link" data-open-sum>View breakup</button></small><strong data-bar-total>₹0</strong></div>
+          <button class="btn btn--accent" type="button" data-bar-next>Continue</button>
+        </div>
+        <aside class="drawer drawer--bottom" id="sum-drawer" role="dialog" aria-modal="true" aria-labelledby="sum-drawer-t" aria-hidden="true">
+          <div class="drawer__head"><h2 class="h5" id="sum-drawer-t">Net price summary</h2><button class="icon-btn" type="button" data-drawer-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button></div>
+          <div class="drawer__body" data-summary-m></div>
+        </aside>
+      </main>
+      <div data-include="app-footer"></div>
+    </div>
+  </div>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/modules/cards.js" defer></script>
+  <script src="../assets/js/modules/discovery.js" defer></script>
+  <script src="../assets/js/modules/wallet.js" defer></script>
+  <script src="../assets/js/modules/trip.js" defer></script>
+  <script src="../assets/js/modules/b2b.js" defer></script>
+  <script src="../assets/js/pages/builder.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

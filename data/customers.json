@@ -1,0 +1,596 @@
+[
+  {
+    "id": "C-5512",
+    "name": "Riya Sharma",
+    "email": "customer@demo.24carat.in",
+    "phone": "+91 98200 45512",
+    "city": "Mumbai",
+    "createdOffset": -210,
+    "bookings": 6,
+    "lifetimeValue": 561003,
+    "walletBalance": 4500,
+    "tags": [
+      "Repeat",
+      "Honeymoon"
+    ],
+    "source": "Website",
+    "owner": "U-007",
+    "lastTripOffset": -95,
+    "status": "Active",
+    "notes": [
+      {
+        "atOffset": -20,
+        "by": "U-007",
+        "text": "Prefers private pool villas; allergic to shellfish — tell hotels."
+      }
+    ]
+  },
+  {
+    "id": "C-5520",
+    "name": "Aditya Menon",
+    "email": "aditya.menon88@yahoo.co.in",
+    "phone": "+91 99438 27665",
+    "city": "Gurugram",
+    "createdOffset": -364,
+    "bookings": 0,
+    "lifetimeValue": 0,
+    "walletBalance": 500,
+    "tags": [
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-012",
+    "lastTripOffset": null,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5498",
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@gmail.com",
+    "phone": "+91 99390 19311",
+    "city": "Rajkot",
+    "createdOffset": -379,
+    "bookings": 2,
+    "lifetimeValue": 282000,
+    "walletBalance": 1500,
+    "tags": [
+      "Family",
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-007",
+    "lastTripOffset": -348,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5471",
+    "name": "Harpreet Gill",
+    "email": "harpreet.gill88@gmail.com",
+    "phone": "+91 98120 99415",
+    "city": "Noida",
+    "createdOffset": -553,
+    "bookings": 2,
+    "lifetimeValue": 216000,
+    "walletBalance": 1500,
+    "tags": [
+      "Adventure",
+      "Repeat"
+    ],
+    "source": "Referral",
+    "owner": "U-009",
+    "lastTripOffset": -121,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5466",
+    "name": "Farhan Qureshi",
+    "email": "farhan.qureshi@gmail.com",
+    "phone": "+91 90241 50843",
+    "city": "Delhi",
+    "createdOffset": -143,
+    "bookings": 3,
+    "lifetimeValue": 135000,
+    "walletBalance": 2500,
+    "tags": [
+      "Senior citizens",
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-012",
+    "lastTripOffset": -185,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5459",
+    "name": "Lakshmi Iyer",
+    "email": "lakshmi.iyer88@hotmail.com",
+    "phone": "+91 99715 45944",
+    "city": "Vadodara",
+    "createdOffset": -526,
+    "bookings": 0,
+    "lifetimeValue": 0,
+    "walletBalance": 0,
+    "tags": [
+      "Budget"
+    ],
+    "source": "Walk-in",
+    "owner": "U-007",
+    "lastTripOffset": null,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5440",
+    "name": "Rohan Desai",
+    "email": "rohan.desai91@gmail.com",
+    "phone": "+91 99556 56904",
+    "city": "Mumbai",
+    "createdOffset": -689,
+    "bookings": 0,
+    "lifetimeValue": 0,
+    "walletBalance": 0,
+    "tags": [
+      "Luxury"
+    ],
+    "source": "Website",
+    "owner": "U-010",
+    "lastTripOffset": null,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5431",
+    "name": "Pooja Bhatt",
+    "email": "pooja.bhatt88@hotmail.com",
+    "phone": "+91 97979 38802",
+    "city": "Indore",
+    "createdOffset": -608,
+    "bookings": 2,
+    "lifetimeValue": 258000,
+    "walletBalance": 500,
+    "tags": [
+      "Budget",
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-009",
+    "lastTripOffset": -150,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5422",
+    "name": "Vikram Rathore",
+    "email": "vikram.rathore88@yahoo.co.in",
+    "phone": "+91 98540 51061",
+    "city": "Ahmedabad",
+    "createdOffset": -494,
+    "bookings": 2,
+    "lifetimeValue": 170000,
+    "walletBalance": 0,
+    "tags": [
+      "Group",
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-009",
+    "lastTripOffset": -131,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5415",
+    "name": "Ananya Ghosh",
+    "email": "ananya.ghosh@yahoo.co.in",
+    "phone": "+91 70116 53015",
+    "city": "Rajkot",
+    "createdOffset": -378,
+    "bookings": 1,
+    "lifetimeValue": 53000,
+    "walletBalance": 0,
+    "tags": [
+      "Honeymoon"
+    ],
+    "source": "Walk-in",
+    "owner": "U-009",
+    "lastTripOffset": -49,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5539",
+    "name": "Karthik Subramanian",
+    "email": "karthik.subramanian@gmail.com",
+    "phone": "+91 99654 28379",
+    "city": "Delhi",
+    "createdOffset": -693,
+    "bookings": 1,
+    "lifetimeValue": 62000,
+    "walletBalance": 500,
+    "tags": [
+      "Senior citizens"
+    ],
+    "source": "Walk-in",
+    "owner": "U-007",
+    "lastTripOffset": -156,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5540",
+    "name": "Ishita Bose",
+    "email": "ishita.bose@hotmail.com",
+    "phone": "+91 88630 56584",
+    "city": "Hyderabad",
+    "createdOffset": -262,
+    "bookings": 1,
+    "lifetimeValue": 74000,
+    "walletBalance": 0,
+    "tags": [
+      "Corporate"
+    ],
+    "source": "Referral",
+    "owner": "U-009",
+    "lastTripOffset": -154,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5541",
+    "name": "Manish Agarwal",
+    "email": "manish.agarwal88@gmail.com",
+    "phone": "+91 97582 27258",
+    "city": "Noida",
+    "createdOffset": -640,
+    "bookings": 3,
+    "lifetimeValue": 468000,
+    "walletBalance": 1500,
+    "tags": [
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-007",
+    "lastTripOffset": -351,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5542",
+    "name": "Kavya Reddy",
+    "email": "kavya.reddy@yahoo.co.in",
+    "phone": "+91 88903 21061",
+    "city": "Jaipur",
+    "createdOffset": -698,
+    "bookings": 4,
+    "lifetimeValue": 632000,
+    "walletBalance": 0,
+    "tags": [
+      "Corporate",
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-010",
+    "lastTripOffset": -86,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5543",
+    "name": "Siddharth Malhotra",
+    "email": "siddharth.malhotra91@gmail.com",
+    "phone": "+91 99403 77088",
+    "city": "Vadodara",
+    "createdOffset": -671,
+    "bookings": 0,
+    "lifetimeValue": 0,
+    "walletBalance": 500,
+    "tags": [
+      "Senior citizens"
+    ],
+    "source": "Instagram",
+    "owner": "U-012",
+    "lastTripOffset": null,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5544",
+    "name": "Neha Chopra",
+    "email": "neha.chopra@yahoo.co.in",
+    "phone": "+91 98614 64563",
+    "city": "Surat",
+    "createdOffset": -278,
+    "bookings": 2,
+    "lifetimeValue": 130000,
+    "walletBalance": 1500,
+    "tags": [
+      "Senior citizens",
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-010",
+    "lastTripOffset": -41,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5545",
+    "name": "Arjun Kapoor",
+    "email": "arjun.kapoor@hotmail.com",
+    "phone": "+91 99144 51359",
+    "city": "Indore",
+    "createdOffset": -675,
+    "bookings": 3,
+    "lifetimeValue": 309000,
+    "walletBalance": 0,
+    "tags": [
+      "Adventure",
+      "Repeat"
+    ],
+    "source": "Referral",
+    "owner": "U-009",
+    "lastTripOffset": -159,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5546",
+    "name": "Divya Nair",
+    "email": "divya.nair07@hotmail.com",
+    "phone": "+91 90147 75968",
+    "city": "Bengaluru",
+    "createdOffset": -435,
+    "bookings": 4,
+    "lifetimeValue": 160000,
+    "walletBalance": 0,
+    "tags": [
+      "Adventure",
+      "Repeat"
+    ],
+    "source": "Google Ads",
+    "owner": "U-009",
+    "lastTripOffset": -356,
+    "status": "Inactive",
+    "notes": []
+  },
+  {
+    "id": "C-5547",
+    "name": "Rahul Bansal",
+    "email": "rahul.bansal88@hotmail.com",
+    "phone": "+91 98133 53270",
+    "city": "Chennai",
+    "createdOffset": -290,
+    "bookings": 2,
+    "lifetimeValue": 208000,
+    "walletBalance": 500,
+    "tags": [
+      "Adventure",
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-007",
+    "lastTripOffset": -315,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5548",
+    "name": "Tanvi Shah",
+    "email": "tanvi.shah88@gmail.com",
+    "phone": "+91 97983 97206",
+    "city": "Vadodara",
+    "createdOffset": -238,
+    "bookings": 4,
+    "lifetimeValue": 636000,
+    "walletBalance": 1500,
+    "tags": [
+      "Corporate",
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-007",
+    "lastTripOffset": -374,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5549",
+    "name": "Gaurav Saxena",
+    "email": "gaurav.saxena91@hotmail.com",
+    "phone": "+91 98527 15094",
+    "city": "Delhi",
+    "createdOffset": -182,
+    "bookings": 4,
+    "lifetimeValue": 360000,
+    "walletBalance": 1500,
+    "tags": [
+      "Luxury",
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-009",
+    "lastTripOffset": -321,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5550",
+    "name": "Priyanka Joshi",
+    "email": "priyanka.joshi07@hotmail.com",
+    "phone": "+91 99293 69231",
+    "city": "Bengaluru",
+    "createdOffset": -272,
+    "bookings": 2,
+    "lifetimeValue": 134000,
+    "walletBalance": 500,
+    "tags": [
+      "Honeymoon",
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-009",
+    "lastTripOffset": -67,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5551",
+    "name": "Amit Trivedi",
+    "email": "amit.trivedi@hotmail.com",
+    "phone": "+91 98187 33784",
+    "city": "Jaipur",
+    "createdOffset": -594,
+    "bookings": 1,
+    "lifetimeValue": 102000,
+    "walletBalance": 0,
+    "tags": [
+      "Budget"
+    ],
+    "source": "Referral",
+    "owner": "U-007",
+    "lastTripOffset": -79,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5552",
+    "name": "Simran Kaur",
+    "email": "simran.kaur@yahoo.co.in",
+    "phone": "+91 99145 73090",
+    "city": "Indore",
+    "createdOffset": -76,
+    "bookings": 0,
+    "lifetimeValue": 0,
+    "walletBalance": 2500,
+    "tags": [
+      "Senior citizens"
+    ],
+    "source": "Instagram",
+    "owner": "U-012",
+    "lastTripOffset": null,
+    "status": "Inactive",
+    "notes": []
+  },
+  {
+    "id": "C-5553",
+    "name": "Yash Mehta",
+    "email": "yash.mehta91@gmail.com",
+    "phone": "+91 90698 29344",
+    "city": "Vadodara",
+    "createdOffset": -414,
+    "bookings": 1,
+    "lifetimeValue": 111000,
+    "walletBalance": 0,
+    "tags": [
+      "Luxury"
+    ],
+    "source": "Referral",
+    "owner": "U-009",
+    "lastTripOffset": -212,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5554",
+    "name": "Riddhi Patel",
+    "email": "riddhi.patel91@hotmail.com",
+    "phone": "+91 97489 38488",
+    "city": "Pune",
+    "createdOffset": -314,
+    "bookings": 3,
+    "lifetimeValue": 390000,
+    "walletBalance": 2500,
+    "tags": [
+      "Budget",
+      "Repeat"
+    ],
+    "source": "Instagram",
+    "owner": "U-010",
+    "lastTripOffset": -21,
+    "status": "Inactive",
+    "notes": []
+  },
+  {
+    "id": "C-5555",
+    "name": "Deepak Chauhan",
+    "email": "deepak.chauhan@yahoo.co.in",
+    "phone": "+91 97502 23409",
+    "city": "Pune",
+    "createdOffset": -229,
+    "bookings": 2,
+    "lifetimeValue": 304000,
+    "walletBalance": 1500,
+    "tags": [
+      "Luxury",
+      "Repeat"
+    ],
+    "source": "Walk-in",
+    "owner": "U-009",
+    "lastTripOffset": -195,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5556",
+    "name": "Zoya Mirza",
+    "email": "zoya.mirza@yahoo.co.in",
+    "phone": "+91 90270 26079",
+    "city": "Rajkot",
+    "createdOffset": -256,
+    "bookings": 3,
+    "lifetimeValue": 426000,
+    "walletBalance": 2500,
+    "tags": [
+      "Budget",
+      "Repeat"
+    ],
+    "source": "Referral",
+    "owner": "U-009",
+    "lastTripOffset": -121,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5557",
+    "name": "Kunal Thakkar",
+    "email": "kunal.thakkar07@hotmail.com",
+    "phone": "+91 97158 28208",
+    "city": "Delhi",
+    "createdOffset": -480,
+    "bookings": 3,
+    "lifetimeValue": 405000,
+    "walletBalance": 500,
+    "tags": [
+      "Luxury",
+      "Repeat"
+    ],
+    "source": "Website",
+    "owner": "U-010",
+    "lastTripOffset": -330,
+    "status": "Active",
+    "notes": []
+  },
+  {
+    "id": "C-5513",
+    "name": "Aditya Rao",
+    "email": "aditya.rao@gmail.com",
+    "phone": "+91 99860 11234",
+    "city": "Bengaluru",
+    "createdOffset": -95,
+    "bookings": 1,
+    "lifetimeValue": 49999,
+    "walletBalance": 0,
+    "tags": [
+      "Family"
+    ],
+    "source": "Website",
+    "owner": "U-010",
+    "lastTripOffset": -60,
+    "status": "Active",
+    "notes": []
+  }
+]

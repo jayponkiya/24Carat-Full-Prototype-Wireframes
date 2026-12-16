@@ -1,0 +1,43 @@
+/* Empty state, skeleton, alert, timeline, progress, demo ribbon */
+.empty{display:grid;justify-items:center;gap:var(--sp-3);padding:var(--sp-8) var(--sp-5);text-align:center}
+.empty__art{width:min(260px,70%);aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md)}
+.empty__art img{width:100%;height:100%;object-fit:cover}
+.empty__icon{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--brand-navy-50);color:var(--color-primary)}
+.empty__title{font-size:var(--fs-lg)}
+.empty p{color:var(--color-muted);max-width:42ch}
+.skeleton{position:relative;overflow:hidden;background:var(--surface-3);border-radius:var(--r-sm)}
+.skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,var(--white-65),transparent);animation:shimmer 1.3s infinite}
+.skeleton--text{height:12px;margin-block:6px}
+.skeleton--title{height:20px;width:60%}
+.skeleton--media{aspect-ratio:4/3;border-radius:var(--r-lg)}
+.skeleton--circle{border-radius:50%}
+@keyframes shimmer{to{transform:translateX(100%)}}
+.alert{display:flex;gap:var(--sp-3);padding:var(--sp-4);border-radius:var(--r-md);background:var(--info-50);color:var(--info-ink);font-size:var(--fs-sm);border:1px solid color-mix(in srgb, currentColor 20%, transparent)}
+.alert--success{background:var(--success-50);color:var(--success-ink)}
+.alert--warning{background:var(--warning-50);color:var(--warning-ink)}
+.alert--danger{background:var(--danger-50);color:var(--danger-ink)}
+.alert strong{display:block;margin-bottom:2px}
+.timeline{position:relative;display:grid;gap:var(--sp-5);padding-left:28px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline__item{position:relative}
+.timeline__item::before{content:"";position:absolute;left:-26px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--line)}
+.timeline__item.is-done::before{border-color:var(--success);background:var(--success)}
+.timeline__item.is-current::before{border-color:var(--color-primary);box-shadow:0 0 0 5px var(--brand-navy-50)}
+.timeline__title{font-weight:600;font-size:var(--fs-sm)}
+.timeline__meta{font-size:var(--fs-xs);color:var(--color-muted)}
+.progress{height:8px;border-radius:var(--r-pill);background:var(--surface-3);overflow:hidden}
+.progress__bar{height:100%;border-radius:inherit;background:var(--grad-brand);transition:width .8s var(--ease-out)}
+.progress--gold .progress__bar{background:var(--grad-gold)}
+.demo-ribbon{position:fixed;z-index:var(--z-ribbon);left:var(--sp-3);bottom:var(--sp-3);display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:var(--r-pill);background:var(--brand-gold);color:var(--brand-navy-ink);font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;box-shadow:var(--sh-md);pointer-events:none}
+.demo-ribbon::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand-navy-ink);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.demo-guide-btn{position:fixed;z-index:var(--z-ribbon);right:var(--sp-3);bottom:var(--sp-3);display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:0;border-radius:var(--r-pill);background:var(--brand-navy-deep);color:var(--white);font:600 var(--fs-sm) var(--font-body);cursor:pointer;box-shadow:var(--sh-md)}
+.demo-guide-btn:hover{background:var(--brand-navy)}
+@media (max-width:767px){.demo-guide-btn span{display:none}.demo-guide-btn{width:44px;height:44px;padding:0;justify-content:center;bottom:calc(var(--sp-3) + 64px)}}
+.dg{display:grid;gap:var(--sp-4)}
+.dg__grp{border:1px solid var(--line);border-radius:var(--r-md);padding:var(--sp-2) var(--sp-3);margin-bottom:var(--sp-2)}
+.dg__grp summary{cursor:pointer;font-weight:600;display:flex;gap:8px;align-items:center}
+.dg__list{list-style:none;margin:var(--sp-2) 0 0;padding:0;display:grid;gap:var(--sp-2)}
+.dg__list li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--sp-3);align-items:start;padding:var(--sp-2) 0;border-top:1px solid var(--line)}
+.dg__list small{display:block}
+.dg__who{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 var(--sp-2)}

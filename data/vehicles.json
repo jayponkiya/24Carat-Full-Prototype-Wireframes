@@ -1,0 +1,149 @@
+[
+  {
+    "id": "VH-01",
+    "name": "Sedan",
+    "model": "Swift Dzire / Toyota Etios",
+    "seats": 4,
+    "bags": 2,
+    "ratePerKm": 13,
+    "ratePerDay": 2800,
+    "image": "assets/images/vehicles/sedan-white-highway",
+    "minPax": 1,
+    "maxPax": 3,
+    "category": "standard",
+    "ac": true,
+    "driverAllowance": 400,
+    "nightCharge": 300,
+    "cities": [
+      "All India"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "VH-02",
+    "name": "Innova Crysta",
+    "model": "Toyota Innova Crysta",
+    "seats": 6,
+    "bags": 4,
+    "ratePerKm": 19,
+    "ratePerDay": 4200,
+    "image": "assets/images/vehicles/suv-white-snow",
+    "minPax": 4,
+    "maxPax": 6,
+    "category": "standard",
+    "ac": true,
+    "driverAllowance": 400,
+    "nightCharge": 300,
+    "cities": [
+      "All India"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "VH-03",
+    "name": "Tempo Traveller",
+    "model": "Force Tempo Traveller 12-seater",
+    "seats": 12,
+    "bags": 10,
+    "ratePerKm": 26,
+    "ratePerDay": 6500,
+    "image": "assets/images/vehicles/van-classic-yellow",
+    "minPax": 7,
+    "maxPax": 12,
+    "category": "standard",
+    "ac": true,
+    "driverAllowance": 600,
+    "nightCharge": 500,
+    "cities": [
+      "All India"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "VH-04",
+    "name": "Mini Coach",
+    "model": "Tata 20-seater AC coach",
+    "seats": 20,
+    "bags": 18,
+    "ratePerKm": 38,
+    "ratePerDay": 9500,
+    "image": "assets/images/vehicles/mini-coach-mountains",
+    "minPax": 13,
+    "maxPax": 20,
+    "category": "standard",
+    "ac": true,
+    "driverAllowance": 600,
+    "nightCharge": 500,
+    "cities": [
+      "All India"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "VH-05",
+    "name": "Luxury Sedan",
+    "model": "Mercedes E-Class / BMW 5 Series",
+    "seats": 3,
+    "bags": 2,
+    "ratePerKm": 42,
+    "ratePerDay": 11500,
+    "image": "assets/images/vehicles/luxury-sedan-black",
+    "minPax": 1,
+    "maxPax": 3,
+    "category": "premium",
+    "ac": true,
+    "driverAllowance": 800,
+    "nightCharge": 600,
+    "cities": [
+      "Mumbai",
+      "Delhi NCR",
+      "Jaipur",
+      "Goa",
+      "Bengaluru"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "VH-06",
+    "name": "Premium SUV",
+    "model": "Toyota Fortuner / MG Gloster",
+    "seats": 6,
+    "bags": 4,
+    "ratePerKm": 28,
+    "ratePerDay": 7200,
+    "image": "assets/images/vehicles/premium-suv-desert",
+    "minPax": 2,
+    "maxPax": 6,
+    "category": "premium",
+    "ac": true,
+    "driverAllowance": 600,
+    "nightCharge": 400,
+    "cities": [
+      "Rajasthan",
+      "Himachal",
+      "Kashmir",
+      "Sikkim & Darjeeling"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "VH-07",
+    "name": "Luxury Coach",
+    "model": "Volvo 9600 45-seater",
+    "seats": 45,
+    "bags": 40,
+    "ratePerKm": 72,
+    "ratePerDay": 22000,
+    "image": "assets/images/vehicles/coach-bus-highway",
+    "minPax": 21,
+    "maxPax": 45,
+    "category": "group",
+    "ac": true,
+    "driverAllowance": 1200,
+    "nightCharge": 800,
+    "cities": [
+      "All India"
+    ],
+    "status": "Inactive"
+  }
+]

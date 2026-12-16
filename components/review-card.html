@@ -1,0 +1,13 @@
+<!-- TODO: replace with Google Places API — this template is source-agnostic. -->
+<article class="card card--pad review-card">
+  <header class="cluster">
+    <span class="avatar"><img src="{{root}}{{avatar}}-160.webp" width="40" height="40" loading="lazy" decoding="async" alt=""></span>
+    <div>
+      <h3 class="h5">{{author}}</h3>
+      <p class="text-xs text-muted">{{tripType}} · {{date}}</p>
+    </div>
+    <svg class="icon icon--lg review-card__g" aria-label="Google review" role="img"><use href="#i-quote"></use></svg>
+  </header>
+  <div class="review-card__stars" role="img" aria-label="Rated {{rating}} out of 5">{{stars}}</div>
+  <p class="text-sm">{{text}}</p>
+</article>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply for a partner account · Partner portal · 24 Carat Vacations</title>
+  <meta name="description" content="24 Carat Vacations partner portal — Apply for a partner account.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../assets/css/bundle-b2b.css">
+  <link rel="stylesheet" href="../assets/css/layouts/auth.css">
+  <link rel="stylesheet" href="../assets/css/pages/crm.css">
+  <link rel="stylesheet" href="../assets/css/pages/b2b.css">
+</head>
+<body class="theme-b2b" data-app="b2b" data-nav="register">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main class="auth auth--b2b" id="main">
+    <section class="auth__visual" aria-hidden="true">
+      <img src="../assets/images/banners/auth-plane-wing-clouds-1920.webp" srcset="../assets/images/banners/auth-plane-wing-clouds-960.webp 960w, ../assets/images/banners/auth-plane-wing-clouds-1920.webp 1920w" sizes="50vw" width="1920" height="1080" alt="">
+      <div class="auth__quote"><span class="badge badge--gold">Partner programme</span><h2>Join India’s growing network of 24 Carat partners.</h2><ul class="auth__perks" role="list"><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-badge-percent"></use></svg> Net rates by pricing group — see your margin on every quote</li><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-wallet"></use></svg> Pay from wallet, credit limit or card</li><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-ticket"></use></svg> Packages, flights and hotels in one booking flow</li><li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-file-check"></use></svg> Vouchers and GST invoices in one click</li></ul></div>
+    </section>
+    <section class="auth__panel"><div class="auth__card">
+      <a class="brand" href="../index.html"><img src="../logo.png" width="564" height="322" alt="24 Carat Vacations — demo launcher"></a>
+      <div data-state="form"><h1 class="h2">Apply for a partner account</h1><p class="text-muted">Approval usually takes one working day.</p>
+        <form class="stack" data-validate data-register novalidate>
+          <fieldset class="field"><legend class="field__label">I am a *</legend><div class="chip-radio"><label><input type="radio" name="kind" value="agent" checked><span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-briefcase"></use></svg> Travel agent</span></label><label><input type="radio" name="kind" value="partner"><span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-handshake"></use></svg> Sales partner</span></label></div></fieldset>
+          <div class="field"><label class="field__label" for="r-co">Company name *</label><input class="input" id="r-co" name="company" required minlength="3" autocomplete="organization"></div>
+          <div class="form-grid"><div class="field"><label class="field__label" for="r-n">Your name *</label><input class="input" id="r-n" name="name" required minlength="3" autocomplete="name"></div><div class="field"><label class="field__label" for="r-ph">Mobile *</label><input class="input" id="r-ph" name="phone" type="tel" required pattern="\+91 ?[6-9]\d{4} ?\d{5}" data-msg="Format: +91 98XXX XXXXX" value="+91 "></div></div>
+          <div class="field"><label class="field__label" for="r-e">Work email *</label><input class="input" id="r-e" name="email" type="email" required autocomplete="username"></div>
+          <div class="form-grid"><div class="field"><label class="field__label" for="r-g">GSTIN *</label><input class="input" id="r-g" name="gstin" required maxlength="15" pattern="\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]" data-msg="15-character GSTIN, e.g. 27AABCH4410K1Z5" style="text-transform:uppercase"></div><div class="field"><label class="field__label" for="r-p">Company PAN *</label><input class="input" id="r-p" name="pan" required maxlength="10" pattern="[A-Z]{5}\d{4}[A-Z]" data-msg="10-character PAN, e.g. AABCH4410K" style="text-transform:uppercase"></div></div>
+          <div class="field"><label class="field__label" for="r-c">City *</label><input class="input" id="r-c" name="city" required></div>
+          <div class="field"><label class="field__label" for="r-pw">Password *</label><input class="input" id="r-pw" name="password" type="password" required minlength="8" autocomplete="new-password" data-msg="At least 8 characters."><small class="field__hint">8+ characters</small></div>
+          <label class="check"><input type="checkbox" name="terms" required data-msg="Please accept the partner terms."><span>I agree to the <a class="link" href="../b2c/terms.html" target="_blank" rel="noopener">partner terms</a> and confirm the GST and PAN details are correct.</span></label>
+          <div class="alert alert--danger" data-reg-err role="alert" hidden></div>
+          <button class="btn btn--primary btn--block btn--lg" type="submit">Submit application</button>
+        </form><p class="text-center text-sm">Already approved? <a class="link" href="login.html">Sign in</a></p></div>
+      <p class="auth__foot"><a href="../index.html"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-left"></use></svg> Demo launcher</a> · <a href="../b2c/index.html">Customer website</a> · <a href="../crm/login.html">Staff login</a></p>
+    </div></section>
+  </main>
+  <script src="../assets/vendor/lucide/icons.js"></script>
+  <script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../assets/js/core/paths.js" defer></script>
+  <script src="../assets/js/core/store.js" defer></script>
+  <script src="../assets/js/core/format.js" defer></script>
+  <script src="../assets/js/core/api.js" defer></script>
+  <script src="../assets/js/core/include.js" defer></script>
+  <script src="../assets/js/core/router-guard.js" defer></script>
+  <script src="../assets/js/core/ui.js" defer></script>
+  <script src="../assets/js/core/roadmap.js" defer></script>
+  <script src="../assets/js/core/motion.js" defer></script>
+  <script src="../assets/js/pages/b2b-auth.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+</body>
+</html>

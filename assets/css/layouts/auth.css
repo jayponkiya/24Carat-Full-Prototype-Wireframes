@@ -1,0 +1,56 @@
+/* Auth layout — split: photo/brand panel + form panel */
+.auth{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh;width:100%;max-width:100vw}
+.auth__visual{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:var(--sp-7);color:var(--white);overflow:hidden;isolation:isolate;background:var(--grad-brand)}
+.auth__visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.auth__visual::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--grad-hero)}
+.auth__visual h2{color:var(--white);font-size:var(--fs-2xl);max-width:16ch}
+.auth__panel{display:grid;place-items:center;padding:var(--sp-6) var(--gutter);background:var(--surface)}
+.auth__card{width:min(440px,100%);min-width:0;display:grid;gap:var(--sp-5)}
+.auth__panel{min-width:0}
+.auth__card .brand img{height:56px;width:auto;max-width:100%;object-fit:contain}
+.demo-chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+/* Shared auth pieces: self-contained so B2B and CRM sign-in pages need no other page CSS */
+.auth__quote{max-width:460px}
+.auth__quote p{color:var(--brand-sky-100);margin:var(--sp-2) 0 var(--sp-4)}
+.auth__perks{display:grid;gap:var(--sp-2);font-size:var(--fs-sm)}
+.auth__perks li{display:flex;align-items:center;gap:8px}
+.auth__perks .icon{color:var(--brand-gold)}
+.auth__card h1{margin:0}
+.auth__card [data-state]{display:grid;gap:var(--sp-4)}
+.auth__card [data-state][hidden]{display:none}
+.auth__foot{font-size:var(--fs-sm);color:var(--ink-3);text-align:center}
+.auth__foot a{display:inline-flex;align-items:center;gap:4px}
+.auth__foot a:hover{color:var(--color-primary)}
+.pw{position:relative}
+.pw .input{padding-right:48px}
+.pw__toggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:grid;place-items:center;border-radius:var(--r-sm);color:var(--ink-3)}
+.pw__toggle:hover{color:var(--color-primary);background:var(--surface-2)}
+.pw__toggle:focus-visible{box-shadow:var(--focus-ring)}
+.pw-meter{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:calc(var(--sp-2) * -1)}
+.pw-meter span{height:4px;border-radius:var(--r-pill);background:var(--line);transition:background var(--dur-2)}
+.pw-meter small{grid-column:1/-1;font-size:var(--fs-xs);color:var(--ink-3)}
+.pw-meter[data-level="1"] span:nth-child(-n+1){background:var(--danger)}
+.pw-meter[data-level="2"] span:nth-child(-n+2){background:var(--warning)}
+.pw-meter[data-level="3"] span:nth-child(-n+3){background:var(--info)}
+.pw-meter[data-level="4"] span{background:var(--success)}
+.auth-state{text-align:center;justify-items:center}
+.auth-state p{color:var(--ink-2);margin:0}
+.auth-state__icon{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:var(--brand-sky-50);color:var(--brand-navy-deep)}
+.demo-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:var(--r-pill);border:1px dashed var(--brand-gold);background:var(--brand-gold-50);font:inherit;font-size:var(--fs-xs);font-weight:600;cursor:pointer;color:var(--ink)}
+.demo-chip:focus-visible{box-shadow:var(--focus-ring)}
+
+@media (max-width:899px){.auth{grid-template-columns:1fr}.auth__visual{min-height:220px;padding:var(--sp-5)}}
+
+/* Auth polish: photo panel stays in view, balanced headings, centred status screens */
+.auth__visual{position:sticky;top:0;height:100vh;align-self:start}
+.auth__card h1{font-size:var(--fs-xl);line-height:1.15;text-wrap:balance}
+.auth__card:has(.auth-state:not([hidden])) .brand{justify-self:center}
+.auth__card .link:has(.icon){display:inline-flex;align-items:center;gap:6px}
+.auth-state{display:grid;gap:var(--sp-3);justify-items:center;text-align:center;width:100%}
+.auth-state h1{margin:0}
+.auth-state .kv{width:100%;max-width:340px;grid-template-columns:1fr auto;gap:12px var(--sp-4);padding:var(--sp-4);margin:var(--sp-2) 0;background:var(--surface-2);border-radius:var(--r-md);text-align:left;align-items:center}
+.auth-state .kv dt{text-align:left}
+.auth-state .kv dd{text-align:right}
+.auth-state .btn{width:100%}
+.auth__foot{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px var(--sp-2)}
+@media (max-width:899px){.auth__visual{position:relative;height:auto}}

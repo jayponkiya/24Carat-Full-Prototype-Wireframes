@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My trips | 24 Carat Vacations</title>
+  <meta name="description" content="My trips — your 24 Carat Vacations account.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B4668">
+  <link rel="icon" href="../../logo.png">
+  <link rel="preload" href="../../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="../../assets/css/bundle-b2c.css">
+  <link rel="stylesheet" href="../../assets/css/pages/discovery.css">
+  <link rel="stylesheet" href="../../assets/css/pages/booking.css">
+  <link rel="stylesheet" href="../../assets/css/pages/account.css">
+</head>
+<body class="theme-b2c" data-app="b2c" data-nav="account" data-auth="required" data-acct="trips">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="header"></div>
+  <main id="main" class="acct-page">
+    <div class="container acct">
+      <aside class="acct__side" data-acct-side aria-label="Account menu"></aside>
+      <div class="acct__main">
+        <header class="acct__head"><div><div data-crumbs></div><h1 data-h1>My trips</h1><p data-sub>Every booking, quotation and voucher in one place.</p></div><div class="acct__tools" data-notif></div></header>
+
+        <div class="trip-stats" data-stats></div>
+        <div class="tabs" data-tabs data-trip-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Trips">
+            <button class="tabs__tab" role="tab" id="tt-up" aria-controls="tp-up" aria-selected="true" data-tab="upcoming">Upcoming <span class="tabs__count" data-n="upcoming">0</span></button>
+            <button class="tabs__tab" role="tab" id="tt-past" aria-controls="tp-past" aria-selected="false" data-tab="past">Past <span class="tabs__count" data-n="past">0</span></button>
+            <button class="tabs__tab" role="tab" id="tt-cx" aria-controls="tp-cx" aria-selected="false" data-tab="cancelled">Cancelled <span class="tabs__count" data-n="cancelled">0</span></button>
+            <button class="tabs__tab" role="tab" id="tt-cu" aria-controls="tp-cu" aria-selected="false" data-tab="custom">Custom plans &amp; quotations <span class="tabs__count" data-n="custom">0</span></button>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="tp-up" aria-labelledby="tt-up"><div class="trip-list" data-list="upcoming"></div></div>
+          <div class="tabs__panel" role="tabpanel" id="tp-past" aria-labelledby="tt-past" hidden><div class="trip-list" data-list="past"></div></div>
+          <div class="tabs__panel" role="tabpanel" id="tp-cx" aria-labelledby="tt-cx" hidden><div class="trip-list" data-list="cancelled"></div></div>
+          <div class="tabs__panel" role="tabpanel" id="tp-cu" aria-labelledby="tt-cu" hidden><div class="trip-list" data-list="custom"></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div data-include="footer"></div>
+  <script src="../../assets/vendor/lucide/icons.js"></script>
+  <script src="../../assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="../../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="../../assets/vendor/flatpickr/flatpickr.min.js" defer></script>
+  <script src="../../assets/js/core/paths.js" defer></script>
+  <script src="../../assets/js/core/store.js" defer></script>
+  <script src="../../assets/js/core/format.js" defer></script>
+  <script src="../../assets/js/core/api.js" defer></script>
+  <script src="../../assets/js/core/include.js" defer></script>
+  <script src="../../assets/js/core/router-guard.js" defer></script>
+  <script src="../../assets/js/core/ui.js" defer></script>
+  <script src="../../assets/js/core/roadmap.js" defer></script>
+  <script src="../../assets/js/core/motion.js" defer></script>
+  <script src="../../assets/js/modules/cards.js" defer></script>
+  <script src="../../assets/js/modules/site-header.js" defer></script>
+  <script src="../../assets/js/modules/discovery.js" defer></script>
+  <script src="../../assets/js/modules/trip.js" defer></script>
+  <script src="../../assets/js/modules/account.js" defer></script>
+  <script src="../../assets/js/pages/account-trips.js" defer></script>
+  <script src="../../assets/js/core/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+[
+  {
+    "id": "ENQ-2220",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "New",
+    "customer": "Rajiv & Neha Kapoor",
+    "phone": "+91 9220161179",
+    "email": "rajiv@gmail.com",
+    "destination": "Maldives",
+    "travelOffset": 50,
+    "nights": 6,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "budget": 520000,
+    "notes": "Anniversary trip, overwater villa, vegetarian meals.",
+    "createdOffset": -2,
+    "quote": null,
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -2,
+        "text": "Anniversary trip, overwater villa, vegetarian meals."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2221",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "Quoted",
+    "customer": "Gupta family (6 pax)",
+    "phone": "+91 9217740054",
+    "email": "gupta@gmail.com",
+    "destination": "Dubai",
+    "travelOffset": 80,
+    "nights": 5,
+    "pax": {
+      "adults": 4,
+      "children": 2
+    },
+    "budget": 640000,
+    "notes": "Two kids (8, 11). Desert safari + Burj Khalifa must.",
+    "createdOffset": -5,
+    "quote": {
+      "total": 607000,
+      "validOffset": 5,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Dubai · 5N holiday (net)",
+          "amount": 497170
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 80930
+        },
+        {
+          "label": "GST 5%",
+          "amount": 28900
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -5,
+        "text": "Two kids (8, 11). Desert safari + Burj Khalifa must."
+      },
+      {
+        "by": "staff",
+        "atOffset": -4,
+        "text": "Quotation sent: ₹6,07,000 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2222",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "In review",
+    "customer": "Anand Hegde",
+    "phone": "+91 9895977366",
+    "email": "anand@gmail.com",
+    "destination": "Vietnam",
+    "travelOffset": 95,
+    "nights": 7,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "budget": 210000,
+    "notes": "Hanoi–Halong–Da Nang, 4-star hotels.",
+    "createdOffset": -8,
+    "quote": null,
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -8,
+        "text": "Hanoi–Halong–Da Nang, 4-star hotels."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2223",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "Accepted",
+    "customer": "Shweta Rao",
+    "phone": "+91 9249934842",
+    "email": "shweta@gmail.com",
+    "destination": "Kerala",
+    "travelOffset": 40,
+    "nights": 5,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "budget": 110000,
+    "notes": "Houseboat night is a must.",
+    "createdOffset": -11,
+    "quote": {
+      "total": 107000,
+      "validOffset": 3,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Kerala · 5N holiday (net)",
+          "amount": 87630
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 14270
+        },
+        {
+          "label": "GST 5%",
+          "amount": 5100
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -11,
+        "text": "Houseboat night is a must."
+      },
+      {
+        "by": "staff",
+        "atOffset": -10,
+        "text": "Quotation sent: ₹1,07,000 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2224",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "Booked",
+    "customer": "Patel brothers (8 pax)",
+    "phone": "+91 9511711248",
+    "email": "patel@gmail.com",
+    "destination": "Rajasthan",
+    "travelOffset": 30,
+    "nights": 6,
+    "pax": {
+      "adults": 8,
+      "children": 0
+    },
+    "budget": 480000,
+    "notes": "Heritage stays, 2 Innovas.",
+    "createdOffset": -14,
+    "quote": {
+      "total": 464000,
+      "validOffset": 6,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Rajasthan · 6N holiday (net)",
+          "amount": 380030
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 61870
+        },
+        {
+          "label": "GST 5%",
+          "amount": 22100
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -14,
+        "text": "Heritage stays, 2 Innovas."
+      },
+      {
+        "by": "staff",
+        "atOffset": -13,
+        "text": "Quotation sent: ₹4,64,000 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2225",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "Rejected",
+    "customer": "Hitesh Dave",
+    "phone": "+91 9772664609",
+    "email": "hitesh@gmail.com",
+    "destination": "Europe",
+    "travelOffset": 120,
+    "nights": 10,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "budget": 90000,
+    "notes": "Budget is too low for 10 nights in Europe.",
+    "createdOffset": -17,
+    "quote": null,
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -17,
+        "text": "Budget is too low for 10 nights in Europe."
+      },
+      {
+        "by": "staff",
+        "atOffset": -16,
+        "text": "Sorry — not possible within this budget. Suggested minimum ₹2,40,000 for two."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2226",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "Expired",
+    "customer": "Ila Banerjee",
+    "phone": "+91 9538967764",
+    "email": "ila@gmail.com",
+    "destination": "Singapore",
+    "travelOffset": 20,
+    "nights": 4,
+    "pax": {
+      "adults": 3,
+      "children": 1
+    },
+    "budget": 250000,
+    "notes": "Universal Studios + Sentosa.",
+    "createdOffset": -20,
+    "quote": {
+      "total": 253500,
+      "validOffset": -3,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Singapore · 4N holiday (net)",
+          "amount": 207630
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 33800
+        },
+        {
+          "label": "GST 5%",
+          "amount": 12070
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -20,
+        "text": "Universal Studios + Sentosa."
+      },
+      {
+        "by": "staff",
+        "atOffset": -19,
+        "text": "Quotation sent: ₹2,53,500 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2227",
+    "partnerId": "P-0388",
+    "partner": "Skyline Holidays",
+    "status": "Quoted",
+    "customer": "Corporate · Nexora Labs (12 pax)",
+    "phone": "+91 9620497256",
+    "email": "corporate@gmail.com",
+    "destination": "Goa",
+    "travelOffset": 65,
+    "nights": 4,
+    "pax": {
+      "adults": 12,
+      "children": 0
+    },
+    "budget": 380000,
+    "notes": "Team offsite, conference hall, DJ night.",
+    "createdOffset": -23,
+    "quote": {
+      "total": 384500,
+      "validOffset": 3,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Goa · 4N holiday (net)",
+          "amount": 314920
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 51270
+        },
+        {
+          "label": "GST 5%",
+          "amount": 18310
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -23,
+        "text": "Team offsite, conference hall, DJ night."
+      },
+      {
+        "by": "staff",
+        "atOffset": -22,
+        "text": "Quotation sent: ₹3,84,500 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2228",
+    "partnerId": "P-0412",
+    "partner": "Wanderlust Partners LLP",
+    "status": "New",
+    "customer": "Meenal Joshi",
+    "phone": "+91 9553055555",
+    "email": "meenal@gmail.com",
+    "destination": "Bali",
+    "travelOffset": 55,
+    "nights": 6,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "budget": 200000,
+    "notes": "Honeymoon, private pool villa.",
+    "createdOffset": -26,
+    "quote": null,
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -26,
+        "text": "Honeymoon, private pool villa."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2229",
+    "partnerId": "P-0412",
+    "partner": "Wanderlust Partners LLP",
+    "status": "Quoted",
+    "customer": "Sarthak Jain",
+    "phone": "+91 9553926611",
+    "email": "sarthak@gmail.com",
+    "destination": "Thailand",
+    "travelOffset": 45,
+    "nights": 5,
+    "pax": {
+      "adults": 4,
+      "children": 0
+    },
+    "budget": 160000,
+    "notes": "Phuket + Krabi, friends trip.",
+    "createdOffset": -29,
+    "quote": {
+      "total": 157500,
+      "validOffset": 5,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Thailand · 5N holiday (net)",
+          "amount": 129000
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 21000
+        },
+        {
+          "label": "GST 5%",
+          "amount": 7500
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -29,
+        "text": "Phuket + Krabi, friends trip."
+      },
+      {
+        "by": "staff",
+        "atOffset": -28,
+        "text": "Quotation sent: ₹1,57,500 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2230",
+    "partnerId": "P-0392",
+    "partner": "Wanderlust Tours & Travels",
+    "status": "In review",
+    "customer": "Fatima Sheikh",
+    "phone": "+91 9810764746",
+    "email": "fatima@gmail.com",
+    "destination": "Turkey",
+    "travelOffset": 90,
+    "nights": 8,
+    "pax": {
+      "adults": 2,
+      "children": 0
+    },
+    "budget": 330000,
+    "notes": "Cappadocia balloon, Istanbul.",
+    "createdOffset": -32,
+    "quote": null,
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -32,
+        "text": "Cappadocia balloon, Istanbul."
+      }
+    ],
+    "leadId": null
+  },
+  {
+    "id": "ENQ-2231",
+    "partnerId": "P-0409",
+    "partner": "Blue Lagoon Travels",
+    "status": "Quoted",
+    "customer": "Venkat & family",
+    "phone": "+91 9503816872",
+    "email": "venkat@gmail.com",
+    "destination": "Andaman",
+    "travelOffset": 75,
+    "nights": 5,
+    "pax": {
+      "adults": 4,
+      "children": 1
+    },
+    "budget": 270000,
+    "notes": "Havelock + Neil, scuba for adults.",
+    "createdOffset": -35,
+    "quote": {
+      "total": 272500,
+      "validOffset": 3,
+      "consultant": "U-012",
+      "lines": [
+        {
+          "label": "Andaman · 5N holiday (net)",
+          "amount": 223190
+        },
+        {
+          "label": "Transfers & sightseeing",
+          "amount": 36330
+        },
+        {
+          "label": "GST 5%",
+          "amount": 12980
+        }
+      ],
+      "note": "Net rates for your pricing group. Hotels subject to availability at confirmation."
+    },
+    "thread": [
+      {
+        "by": "partner",
+        "atOffset": -35,
+        "text": "Havelock + Neil, scuba for adults."
+      },
+      {
+        "by": "staff",
+        "atOffset": -34,
+        "text": "Quotation sent: ₹2,72,500 net. Valid for 7 days."
+      }
+    ],
+    "leadId": null
+  }
+]

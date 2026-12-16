@@ -1,0 +1,450 @@
+[
+  {
+    "id": "DST-101",
+    "slug": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "region": "Southeast Asia",
+    "type": "international",
+    "tagline": "Temples, rice terraces and sunset beach clubs",
+    "about": "Bali blends emerald rice terraces, cliff-top temples and laid-back beach towns. Spend mornings in Ubud’s art villages, afternoons at Nusa Dua’s calm lagoons and evenings watching the Kecak fire dance at Uluwatu.",
+    "bestTime": "Apr – Oct (dry season)",
+    "startingPrice": 44999,
+    "rating": 4.8,
+    "image": "assets/images/destinations/bali-ulun-danu-temple",
+    "tile": "assets/images/destinations/bali-ulun-danu-temple-tile",
+    "highlights": [
+      "Ulun Danu Bratan temple",
+      "Tegallalang rice terraces",
+      "Uluwatu Kecak dance",
+      "Nusa Penida day cruise"
+    ],
+    "visa": "Visa on arrival for Indian passport holders",
+    "featured": true,
+    "seo": {
+      "title": "Bali Tour Packages from India | 24 Carat Vacations",
+      "description": "Bali holiday packages with flights, hotels and sightseeing — temples, rice terraces and sunset beach clubs."
+    },
+    "packageCount": 3
+  },
+  {
+    "id": "DST-102",
+    "slug": "dubai",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "type": "international",
+    "tagline": "Skyline views, desert safaris and world-class shopping",
+    "about": "From the 124th-floor deck of Burj Khalifa to dune-bashing at sunset, Dubai packs glamour and adventure into a short flight from India. Ideal for families, shoppers and first-time international travellers.",
+    "bestTime": "Nov – Mar (pleasant winter)",
+    "startingPrice": 36999,
+    "rating": 4.7,
+    "image": "assets/images/destinations/dubai-skyline-dusk",
+    "tile": "assets/images/destinations/dubai-skyline-dusk-tile",
+    "highlights": [
+      "Burj Khalifa At The Top",
+      "Desert safari with BBQ dinner",
+      "Dhow cruise at Marina",
+      "Global Village & Miracle Garden"
+    ],
+    "visa": "e-Visa processed by 24 Carat in 3–4 working days",
+    "featured": true,
+    "seo": {
+      "title": "Dubai Tour Packages from India | 24 Carat Vacations",
+      "description": "Dubai holiday packages with flights, hotels and sightseeing — skyline views, desert safaris and world-class shopping."
+    },
+    "packageCount": 3
+  },
+  {
+    "id": "DST-103",
+    "slug": "maldives",
+    "name": "Maldives",
+    "country": "Maldives",
+    "region": "South Asia",
+    "type": "international",
+    "tagline": "Overwater villas on turquoise lagoons",
+    "about": "A string of coral islands where every resort is its own private island. Snorkel with turtles, dine on the sandbank and wake up above the lagoon — the Maldives is India’s favourite honeymoon escape.",
+    "bestTime": "Nov – Apr (dry, calm seas)",
+    "startingPrice": 79999,
+    "rating": 4.9,
+    "image": "assets/images/destinations/maldives-overwater-villas",
+    "tile": "assets/images/destinations/maldives-overwater-villas-tile",
+    "highlights": [
+      "Overwater villa stay",
+      "Speedboat & seaplane transfers",
+      "Sandbank dinner",
+      "Snorkelling with turtles"
+    ],
+    "visa": "Free visa on arrival for Indian travellers",
+    "featured": true,
+    "seo": {
+      "title": "Maldives Tour Packages from India | 24 Carat Vacations",
+      "description": "Maldives holiday packages with flights, hotels and sightseeing — overwater villas on turquoise lagoons."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-104",
+    "slug": "thailand",
+    "name": "Thailand",
+    "country": "Thailand",
+    "region": "Southeast Asia",
+    "type": "international",
+    "tagline": "Island hopping, street food and golden temples",
+    "about": "Phuket’s beaches, Krabi’s limestone cliffs and Bangkok’s glittering temples make Thailand the best-value international holiday from India — with direct flights from most metros.",
+    "bestTime": "Nov – Apr",
+    "startingPrice": 26999,
+    "rating": 4.6,
+    "image": "assets/images/destinations/thailand-chiang-mai-temple",
+    "tile": "assets/images/destinations/thailand-chiang-mai-temple-tile",
+    "highlights": [
+      "Phi Phi island speedboat tour",
+      "Bangkok temples & floating market",
+      "Coral Island day trip",
+      "Alcazar show in Pattaya"
+    ],
+    "visa": "Visa-free entry for Indian passport holders (check latest rules)",
+    "featured": true,
+    "seo": {
+      "title": "Thailand Tour Packages from India | 24 Carat Vacations",
+      "description": "Thailand holiday packages with flights, hotels and sightseeing — island hopping, street food and golden temples."
+    },
+    "packageCount": 3
+  },
+  {
+    "id": "DST-105",
+    "slug": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "region": "Southeast Asia",
+    "type": "international",
+    "tagline": "Gardens, theme parks and a city that never sleeps",
+    "about": "Clean, safe and endlessly fun for kids and grandparents alike — Universal Studios, Sentosa beaches, Gardens by the Bay light show and the night safari, all within 30 minutes of each other.",
+    "bestTime": "Feb – Apr, Jul – Sep",
+    "startingPrice": 84999,
+    "rating": 4.7,
+    "image": "assets/images/destinations/singapore-marina-bay",
+    "tile": "assets/images/destinations/singapore-marina-bay-tile",
+    "highlights": [
+      "Universal Studios Singapore",
+      "Gardens by the Bay",
+      "Night Safari",
+      "Sentosa Wings of Time"
+    ],
+    "visa": "e-Visa processed by 24 Carat",
+    "featured": true,
+    "seo": {
+      "title": "Singapore Tour Packages from India | 24 Carat Vacations",
+      "description": "Singapore holiday packages with flights, hotels and sightseeing — gardens, theme parks and a city that never sleeps."
+    },
+    "packageCount": 1
+  },
+  {
+    "id": "DST-106",
+    "slug": "kashmir",
+    "name": "Kashmir",
+    "country": "India",
+    "region": "North India",
+    "type": "domestic",
+    "tagline": "Shikara rides, meadows and snow-capped peaks",
+    "about": "Stay on a carved-walnut houseboat on Dal Lake, ride a gondola to Gulmarg’s snowfields and picnic beside the Lidder river in Pahalgam. Kashmir is paradise on earth for honeymooners and families.",
+    "bestTime": "Mar – Oct; Dec – Feb for snow",
+    "startingPrice": 21999,
+    "rating": 4.8,
+    "image": "assets/images/destinations/kashmir-dal-lake-houseboats",
+    "tile": "assets/images/destinations/kashmir-dal-lake-houseboats-tile",
+    "highlights": [
+      "Houseboat night on Dal Lake",
+      "Gulmarg Gondola Phase 1 & 2",
+      "Pahalgam Betaab valley",
+      "Mughal gardens of Srinagar"
+    ],
+    "visa": null,
+    "featured": true,
+    "seo": {
+      "title": "Kashmir Tour Packages from India | 24 Carat Vacations",
+      "description": "Kashmir holiday packages with flights, hotels and sightseeing — shikara rides, meadows and snow-capped peaks."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-107",
+    "slug": "kerala",
+    "name": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "type": "domestic",
+    "tagline": "Backwaters, tea hills and Ayurveda",
+    "about": "Cruise Alleppey’s backwaters on a private houseboat, wake up to misty tea estates in Munnar and spot wildlife in Thekkady. God’s Own Country is calm, green and wonderfully slow.",
+    "bestTime": "Sep – Mar",
+    "startingPrice": 19999,
+    "rating": 4.7,
+    "image": "assets/images/destinations/kerala-alleppey-houseboat",
+    "tile": "assets/images/destinations/kerala-alleppey-houseboat-tile",
+    "highlights": [
+      "Alleppey houseboat overnight",
+      "Munnar tea museum",
+      "Periyar boat safari",
+      "Kathakali performance"
+    ],
+    "visa": null,
+    "featured": true,
+    "seo": {
+      "title": "Kerala Tour Packages from India | 24 Carat Vacations",
+      "description": "Kerala holiday packages with flights, hotels and sightseeing — backwaters, tea hills and ayurveda."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-108",
+    "slug": "goa",
+    "name": "Goa",
+    "country": "India",
+    "region": "West India",
+    "type": "domestic",
+    "tagline": "Beaches, cafés and Portuguese charm",
+    "about": "North Goa for beach shacks and nightlife, South Goa for quiet coves and luxury resorts, and Old Goa for baroque churches. Perfect for long weekends and celebrations.",
+    "bestTime": "Nov – Feb",
+    "startingPrice": 12499,
+    "rating": 4.5,
+    "image": "assets/images/destinations/goa-palm-beach",
+    "tile": "assets/images/destinations/goa-palm-beach-tile",
+    "highlights": [
+      "Baga & Calangute beaches",
+      "Old Goa churches",
+      "Mandovi river cruise",
+      "Dudhsagar falls jeep safari"
+    ],
+    "visa": null,
+    "featured": false,
+    "seo": {
+      "title": "Goa Tour Packages from India | 24 Carat Vacations",
+      "description": "Goa holiday packages with flights, hotels and sightseeing — beaches, cafés and portuguese charm."
+    },
+    "packageCount": 3
+  },
+  {
+    "id": "DST-109",
+    "slug": "rajasthan",
+    "name": "Rajasthan",
+    "country": "India",
+    "region": "North India",
+    "type": "domestic",
+    "tagline": "Forts, palaces and golden deserts",
+    "about": "Live like royalty in heritage havelis, explore the Amber and Mehrangarh forts and camp under the stars in Jaisalmer’s Sam sand dunes. Rajasthan is colour, culture and history at every turn.",
+    "bestTime": "Oct – Mar",
+    "startingPrice": 24999,
+    "rating": 4.7,
+    "image": "assets/images/destinations/rajasthan-jaipur-hawa-mahal",
+    "tile": "assets/images/destinations/rajasthan-jaipur-hawa-mahal-tile",
+    "highlights": [
+      "Amer Fort & Hawa Mahal",
+      "Lake Pichola boat ride",
+      "Jaisalmer desert camp",
+      "Mehrangarh Fort, Jodhpur"
+    ],
+    "visa": null,
+    "featured": true,
+    "seo": {
+      "title": "Rajasthan Tour Packages from India | 24 Carat Vacations",
+      "description": "Rajasthan holiday packages with flights, hotels and sightseeing — forts, palaces and golden deserts."
+    },
+    "packageCount": 3
+  },
+  {
+    "id": "DST-110",
+    "slug": "himachal",
+    "name": "Himachal",
+    "country": "India",
+    "region": "North India",
+    "type": "domestic",
+    "tagline": "Mountain valleys, snow and adventure",
+    "about": "Shimla’s colonial charm, Manali’s apple orchards, Solang’s snow slopes and the drive to Atal Tunnel — Himachal is India’s favourite mountain escape for families, friends and adventurers.",
+    "bestTime": "Mar – Jun; Dec – Feb for snow",
+    "startingPrice": 14999,
+    "rating": 4.6,
+    "image": "assets/images/destinations/himachal-manali-valley",
+    "tile": "assets/images/destinations/himachal-manali-valley-tile",
+    "highlights": [
+      "Solang valley adventure",
+      "Atal Tunnel & Sissu",
+      "Mall Road, Shimla",
+      "Old Manali cafés"
+    ],
+    "visa": null,
+    "featured": true,
+    "seo": {
+      "title": "Himachal Tour Packages from India | 24 Carat Vacations",
+      "description": "Himachal holiday packages with flights, hotels and sightseeing — mountain valleys, snow and adventure."
+    },
+    "packageCount": 3
+  },
+  {
+    "id": "DST-111",
+    "slug": "andaman",
+    "name": "Andaman",
+    "country": "India",
+    "region": "Islands",
+    "type": "domestic",
+    "tagline": "Turquoise water and white-sand beaches",
+    "about": "Radhanagar is regularly ranked among Asia’s best beaches. Add scuba at Havelock, the light-and-sound show at Cellular Jail and glass-bottom boats at Neil — India’s own tropical paradise.",
+    "bestTime": "Oct – May",
+    "startingPrice": 29999,
+    "rating": 4.7,
+    "image": "assets/images/destinations/andaman-white-sand-beach",
+    "tile": "assets/images/destinations/andaman-white-sand-beach-tile",
+    "highlights": [
+      "Radhanagar beach sunset",
+      "Scuba diving at Havelock",
+      "Cellular Jail light & sound",
+      "Neil Island natural bridge"
+    ],
+    "visa": null,
+    "featured": false,
+    "seo": {
+      "title": "Andaman Tour Packages from India | 24 Carat Vacations",
+      "description": "Andaman holiday packages with flights, hotels and sightseeing — turquoise water and white-sand beaches."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-112",
+    "slug": "europe",
+    "name": "Europe",
+    "country": "France · Switzerland · Italy",
+    "region": "Europe",
+    "type": "international",
+    "tagline": "Alpine villages, Paris evenings and Italian piazzas",
+    "about": "Our escorted Europe tours cover Paris, Switzerland and Italy with Indian meals, an experienced tour manager and handpicked hotels — the smoothest way to see Europe for the first time.",
+    "bestTime": "Apr – Sep",
+    "startingPrice": 149999,
+    "rating": 4.8,
+    "image": "assets/images/destinations/europe-swiss-alps-lake",
+    "tile": "assets/images/destinations/europe-swiss-alps-lake-tile",
+    "highlights": [
+      "Eiffel Tower 2nd level",
+      "Mt Titlis snow excursion",
+      "Interlaken & Lauterbrunnen",
+      "Venice gondola ride"
+    ],
+    "visa": "Schengen visa assistance included",
+    "featured": true,
+    "seo": {
+      "title": "Europe Tour Packages from India | 24 Carat Vacations",
+      "description": "Europe holiday packages with flights, hotels and sightseeing — alpine villages, paris evenings and italian piazzas."
+    },
+    "packageCount": 6
+  },
+  {
+    "id": "DST-113",
+    "slug": "turkey",
+    "name": "Turkey",
+    "country": "Türkiye",
+    "region": "Europe",
+    "type": "international",
+    "tagline": "Balloons over Cappadocia and Istanbul bazaars",
+    "about": "Float over fairy chimneys at sunrise, cruise the Bosphorus between two continents and wander the Grand Bazaar. Turkey is the rising star of Indian honeymoons.",
+    "bestTime": "Apr – Jun, Sep – Nov",
+    "startingPrice": 74999,
+    "rating": 4.7,
+    "image": "assets/images/destinations/turkey-cappadocia-balloons",
+    "tile": "assets/images/destinations/turkey-cappadocia-balloons-tile",
+    "highlights": [
+      "Cappadocia hot-air balloon",
+      "Bosphorus dinner cruise",
+      "Hagia Sophia & Blue Mosque",
+      "Pamukkale travertines"
+    ],
+    "visa": "e-Visa for eligible Indian passport holders",
+    "featured": false,
+    "seo": {
+      "title": "Turkey Tour Packages from India | 24 Carat Vacations",
+      "description": "Turkey holiday packages with flights, hotels and sightseeing — balloons over cappadocia and istanbul bazaars."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-114",
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "country": "Vietnam",
+    "region": "Southeast Asia",
+    "type": "international",
+    "tagline": "Ha Long Bay cruises and lantern-lit old towns",
+    "about": "Overnight on a Ha Long Bay cruise, walk the Golden Bridge at Ba Na Hills and shop the lantern-lit streets of Hoi An. Vietnam is stunning, affordable and now just one stop from India.",
+    "bestTime": "Feb – Apr, Aug – Oct",
+    "startingPrice": 62999,
+    "rating": 4.6,
+    "image": "assets/images/destinations/vietnam-ha-long-bay",
+    "tile": "assets/images/destinations/vietnam-ha-long-bay-tile",
+    "highlights": [
+      "Ha Long Bay overnight cruise",
+      "Golden Bridge, Ba Na Hills",
+      "Hoi An ancient town",
+      "Cu Chi tunnels"
+    ],
+    "visa": "e-Visa processed by 24 Carat",
+    "featured": false,
+    "seo": {
+      "title": "Vietnam Tour Packages from India | 24 Carat Vacations",
+      "description": "Vietnam holiday packages with flights, hotels and sightseeing — ha long bay cruises and lantern-lit old towns."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-115",
+    "slug": "malaysia",
+    "name": "Malaysia",
+    "country": "Malaysia",
+    "region": "Southeast Asia",
+    "type": "international",
+    "tagline": "Petronas Towers, Genting highlands and Langkawi",
+    "about": "Pair Kuala Lumpur’s skyline with the cool air of Genting Highlands and the island beaches of Langkawi. Malaysia offers easy visas and excellent value for families.",
+    "bestTime": "Dec – Apr",
+    "startingPrice": 45999,
+    "rating": 4.5,
+    "image": "assets/images/destinations/malaysia-kuala-lumpur-petronas",
+    "tile": "assets/images/destinations/malaysia-kuala-lumpur-petronas-tile",
+    "highlights": [
+      "Petronas Twin Towers",
+      "Genting Skyway",
+      "Langkawi cable car",
+      "Batu Caves"
+    ],
+    "visa": "Visa-free entry for Indian passport holders (check latest rules)",
+    "featured": false,
+    "seo": {
+      "title": "Malaysia Tour Packages from India | 24 Carat Vacations",
+      "description": "Malaysia holiday packages with flights, hotels and sightseeing — petronas towers, genting highlands and langkawi."
+    },
+    "packageCount": 2
+  },
+  {
+    "id": "DST-116",
+    "slug": "sikkim",
+    "name": "Sikkim & Darjeeling",
+    "country": "India",
+    "region": "East & North-East India",
+    "type": "domestic",
+    "tagline": "Monasteries, tea gardens and Kanchenjunga sunrises",
+    "about": "Ride the toy train through Darjeeling tea estates, watch the first light hit Kanchenjunga from Tiger Hill and walk among prayer flags in Gangtok’s monasteries. Add a day trip to frozen Tsomgo Lake for snow even in spring.",
+    "bestTime": "Mar – May, Oct – Dec",
+    "startingPrice": 23999,
+    "rating": 4.7,
+    "image": "assets/images/packages/darjeeling-cloud-hills",
+    "tile": "assets/images/destinations/sikkim-darjeeling-hills-tile",
+    "highlights": [
+      "Tiger Hill sunrise",
+      "Darjeeling toy train",
+      "Tsomgo Lake & Baba Mandir",
+      "Rumtek monastery"
+    ],
+    "visa": "Inner Line Permit for Nathula (arranged by us)",
+    "featured": false,
+    "seo": {
+      "title": "Sikkim & Darjeeling Tour Packages | 24 Carat Vacations",
+      "description": "Gangtok, Darjeeling and Pelling holidays with Kanchenjunga views, monasteries and tea gardens."
+    },
+    "packageCount": 2
+  }
+]

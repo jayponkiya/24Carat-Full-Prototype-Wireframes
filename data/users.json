@@ -1,0 +1,101 @@
+[
+  {
+    "id": "U-001",
+    "email": "customer@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "customer",
+    "app": "b2c",
+    "name": "Riya Sharma",
+    "avatar": "assets/images/avatars/avatar-f-02-160.webp",
+    "landing": "b2c/account/trips.html",
+    "status": "active",
+    "refId": "C-5512"
+  },
+  {
+    "id": "U-002",
+    "email": "agent@skylineholidays.in",
+    "password": "Demo@123",
+    "role": "agent",
+    "app": "b2b",
+    "name": "Karan Mehta",
+    "avatar": "assets/images/avatars/avatar-m-02-160.webp",
+    "landing": "b2b/agent-dashboard.html",
+    "status": "active",
+    "company": "Skyline Holidays",
+    "refId": "P-0388"
+  },
+  {
+    "id": "U-003",
+    "email": "partner@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "partner",
+    "app": "b2b",
+    "name": "Sunita Rao",
+    "avatar": "assets/images/avatars/avatar-f-03-160.webp",
+    "landing": "b2b/partner-dashboard.html",
+    "status": "active",
+    "company": "Wanderlust Partners LLP",
+    "refId": "P-0412"
+  },
+  {
+    "id": "U-004",
+    "email": "pending@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "agent",
+    "app": "b2b",
+    "name": "Imran Shaikh",
+    "avatar": "assets/images/avatars/avatar-m-01-160.webp",
+    "landing": "b2b/pending.html",
+    "status": "pending",
+    "company": "Horizon Trips Pvt Ltd",
+    "refId": "P-0457"
+  },
+  {
+    "id": "U-005",
+    "email": "admin@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "admin",
+    "app": "crm",
+    "name": "Dipesh Patel",
+    "avatar": "assets/images/avatars/avatar-m-03-160.webp",
+    "landing": "crm/dashboard.html",
+    "status": "active",
+    "title": "Founder & Director"
+  },
+  {
+    "id": "U-006",
+    "email": "manager@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "manager",
+    "app": "crm",
+    "name": "Anjali Verma",
+    "avatar": "assets/images/avatars/avatar-f-01-160.webp",
+    "landing": "crm/dashboard.html",
+    "status": "active",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "U-007",
+    "email": "sales@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "sales",
+    "app": "crm",
+    "name": "Rakesh Nair",
+    "avatar": "assets/images/avatars/avatar-m-02-160.webp",
+    "landing": "crm/dashboard.html",
+    "status": "active",
+    "title": "Senior Travel Consultant"
+  },
+  {
+    "id": "U-008",
+    "email": "ops@demo.24carat.in",
+    "password": "Demo@123",
+    "role": "operations",
+    "app": "crm",
+    "name": "Pooja Gupta",
+    "avatar": "assets/images/avatars/avatar-f-03-160.webp",
+    "landing": "crm/dashboard.html",
+    "status": "active",
+    "title": "Operations Executive"
+  }
+]

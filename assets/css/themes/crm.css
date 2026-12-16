@@ -1,0 +1,3 @@
+/* CRM — dark-navy sidebar, light workspace, dense but breathable */
+@import url("../layouts/dashboard.css");
+:root{--color-bg:var(--surface-2);--color-heading:var(--ink);--sidebar-bg:var(--brand-navy-ink);--sidebar-fg:var(--brand-navy-100);--sidebar-active-bg:var(--white-08);--sidebar-active-fg:var(--white);--sidebar-line:var(--white-08);--fs-base:0.9375rem}

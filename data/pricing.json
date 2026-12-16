@@ -1,0 +1,120 @@
+{
+  "groups": [
+    {
+      "id": "PG-1",
+      "name": "B2C Retail",
+      "type": "b2c",
+      "markupPct": 18,
+      "description": "Public website prices incl. margin.",
+      "members": [],
+      "default": true
+    },
+    {
+      "id": "PG-2",
+      "name": "Agent – Gold",
+      "type": "agent",
+      "markupPct": 8,
+      "description": "Top agents, >₹50 L yearly business.",
+      "members": [
+        "P-0388",
+        "P-0409",
+        "P-0439",
+        "P-0444"
+      ]
+    },
+    {
+      "id": "PG-3",
+      "name": "Agent – Silver",
+      "type": "agent",
+      "markupPct": 11,
+      "description": "Standard travel agents.",
+      "members": [
+        "P-0392",
+        "P-0401",
+        "P-0422",
+        "P-0428"
+      ]
+    },
+    {
+      "id": "PG-4",
+      "name": "Partner – Standard",
+      "type": "partner",
+      "markupPct": 12,
+      "description": "Sales partners / referral partners.",
+      "members": [
+        "P-0457",
+        "P-0412",
+        "P-0415",
+        "P-0433"
+      ]
+    },
+    {
+      "id": "PG-5",
+      "name": "Corporate",
+      "type": "b2c",
+      "markupPct": 14,
+      "description": "Negotiated rates for corporate accounts.",
+      "members": []
+    }
+  ],
+  "seasons": [
+    {
+      "id": "SN-1",
+      "name": "Christmas & New Year",
+      "fromOffset": 5,
+      "toOffset": 18,
+      "multiplier": 1.3,
+      "appliesTo": "All",
+      "status": "Active"
+    },
+    {
+      "id": "SN-2",
+      "name": "Republic Day long weekend",
+      "fromOffset": 39,
+      "toOffset": 42,
+      "multiplier": 1.12,
+      "appliesTo": "Domestic",
+      "status": "Active"
+    },
+    {
+      "id": "SN-3",
+      "name": "Holi getaways",
+      "fromOffset": 85,
+      "toOffset": 92,
+      "multiplier": 1.1,
+      "appliesTo": "Domestic",
+      "status": "Active"
+    },
+    {
+      "id": "SN-4",
+      "name": "Summer vacation peak",
+      "fromOffset": 140,
+      "toOffset": 195,
+      "multiplier": 1.2,
+      "appliesTo": "All",
+      "status": "Active"
+    },
+    {
+      "id": "SN-5",
+      "name": "Monsoon value",
+      "fromOffset": 200,
+      "toOffset": 255,
+      "multiplier": 0.88,
+      "appliesTo": "Domestic",
+      "status": "Active"
+    },
+    {
+      "id": "SN-6",
+      "name": "Diwali peak",
+      "fromOffset": 300,
+      "toOffset": 314,
+      "multiplier": 1.25,
+      "appliesTo": "All",
+      "status": "Draft"
+    }
+  ],
+  "gst": {
+    "packages": 5,
+    "services": 18
+  }
+}

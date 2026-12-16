@@ -1,0 +1,106 @@
+<!-- B2C header: utility bar, sticky main bar, data-driven mega menus (site-header.js), search overlay, mobile drawer. -->
+<div class="utility-bar">
+  <div class="container utility-bar__inner">
+    <p class="utility-bar__msg"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sparkles"></use></svg>Early-bird Europe 2027 — save up to ₹15,000 per couple</p>
+    <ul class="utility-bar__links" role="list">
+      <li><a href="tel:+919825024024"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"></use></svg>+91 98250 24024</a></li>
+      <li><a href="https://wa.me/919825024024" target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle"></use></svg>WhatsApp</a></li>
+      <li><a href="{{root}}b2b/login.html"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-briefcase"></use></svg>Partner login</a></li>
+    </ul>
+  </div>
+</div>
+
+<header class="site-header" data-site-header>
+  <div class="container site-header__inner">
+    <button class="icon-btn site-header__burger" type="button" aria-label="Open menu" aria-controls="site-drawer" data-drawer-open="site-drawer"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+    <a class="brand" href="{{root}}b2c/index.html" aria-label="24 Carat Vacations — home"><img src="{{root}}logo.png" width="564" height="322" alt="24 Carat Vacations"></a>
+
+    <nav class="site-nav" aria-label="Main">
+      <ul class="site-nav__list" role="list">
+        <li class="site-nav__item" data-mega-item>
+          <a class="site-nav__link" data-nav-link="destinations" href="{{root}}b2c/destinations.html" aria-haspopup="true" aria-expanded="false" aria-controls="mega-destinations">Destinations <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <div class="mega" id="mega-destinations" data-mega="destinations"><div class="container mega__inner" data-mega-body></div></div>
+        </li>
+        <li class="site-nav__item" data-mega-item>
+          <a class="site-nav__link" data-nav-link="packages" href="{{root}}b2c/packages.html" aria-haspopup="true" aria-expanded="false" aria-controls="mega-packages">Packages <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <div class="mega" id="mega-packages" data-mega="packages"><div class="container mega__inner" data-mega-body></div></div>
+        </li>
+        <li class="site-nav__item" data-mega-item>
+          <a class="site-nav__link" data-nav-link="hotels" href="{{root}}b2c/hotels.html" aria-haspopup="true" aria-expanded="false" aria-controls="mega-hotels">Hotels <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <div class="mega mega--compact" id="mega-hotels" data-mega="hotels"><div class="container mega__inner" data-mega-body></div></div>
+        </li>
+        <li class="site-nav__item" data-mega-item>
+          <a class="site-nav__link" data-nav-link="flights" href="{{root}}b2c/flights.html" aria-haspopup="true" aria-expanded="false" aria-controls="mega-flights">Flights <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <div class="mega mega--compact" id="mega-flights" data-mega="flights"><div class="container mega__inner" data-mega-body></div></div>
+        </li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--builder" data-nav-link="builder" href="{{root}}b2c/build-your-trip.html"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sparkles"></use></svg>Build Your Trip</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" data-nav-link="contact" href="{{root}}b2c/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" type="button" aria-label="Search destinations and packages" data-search-open data-tooltip="Search  ( / )"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></button>
+      <a class="icon-btn icon-btn--count" href="{{root}}b2c/account/wishlist.html" aria-label="Wishlist" data-tooltip="Wishlist"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span class="count-badge" data-wishlist-count hidden>0</span></a>
+      <a class="btn btn--accent btn--sm site-header__login" href="{{root}}b2c/login.html" data-guest-only data-magnetic><svg class="icon" aria-hidden="true"><use href="#i-circle-user"></use></svg>Login</a>
+      <div class="dropdown" data-dropdown data-user-only hidden>
+        <button class="site-header__user" type="button" data-dropdown-toggle aria-label="My account menu">
+          <span class="avatar avatar--sm"><img data-session="avatar" src="{{root}}assets/images/avatars/avatar-f-02-160.webp" width="32" height="32" alt=""></span>
+          <span class="site-header__user-name" data-session="name"></span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+        </button>
+        <div class="dropdown__menu" role="menu">
+          <a class="dropdown__item" role="menuitem" href="{{root}}b2c/account/trips.html"><svg class="icon" aria-hidden="true"><use href="#i-luggage"></use></svg>My trips</a>
+          <a class="dropdown__item" role="menuitem" href="{{root}}b2c/account/wallet.html"><svg class="icon" aria-hidden="true"><use href="#i-wallet"></use></svg>Wallet</a>
+          <a class="dropdown__item" role="menuitem" href="{{root}}b2c/account/profile.html"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>My account</a>
+          <button class="dropdown__item dropdown__item--danger" role="menuitem" type="button" data-logout><svg class="icon" aria-hidden="true"><use href="#i-log-out"></use></svg>Log out</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="search-overlay" id="site-search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <button class="search-overlay__scrim" type="button" data-search-close tabindex="-1" aria-label="Close search"></button>
+  <div class="search-overlay__panel">
+    <div class="search-overlay__top">
+      <div class="search-overlay__brand">
+        <span class="search-overlay__kicker">Search</span>
+        <p class="search-overlay__title">Where next?</p>
+      </div>
+      <button class="search-overlay__close" type="button" data-search-close aria-label="Close search">
+        <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        <span>Esc</span>
+      </button>
+    </div>
+    <label class="sr-only" for="site-search-input">Search destinations, packages or themes</label>
+    <div class="search-overlay__field">
+      <svg class="icon search-overlay__ico" aria-hidden="true"><use href="#i-search"></use></svg>
+      <input id="site-search-input" type="search" placeholder="Destinations, packages, themes…" autocomplete="off" data-search-input aria-controls="site-search-results">
+      <kbd class="search-overlay__kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div class="search-overlay__popular" data-search-popular></div>
+    <div class="search-overlay__results" id="site-search-results" aria-live="polite" data-search-results></div>
+    <div class="search-overlay__foot">
+      <a class="search-overlay__cta" href="{{root}}b2c/enquiry.html"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-sparkles"></use></svg>Ask an expert to plan it</a>
+      <a class="search-overlay__cta search-overlay__cta--ghost" href="{{root}}b2c/build-your-trip.html"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map"></use></svg>Build your trip</a>
+    </div>
+  </div>
+</div>
+
+<aside class="drawer drawer--left site-drawer" id="site-drawer" aria-label="Menu">
+  <div class="drawer__head">
+    <img src="{{root}}logo.png" width="564" height="322" alt="24 Carat Vacations" class="site-drawer__logo">
+    <button class="icon-btn" type="button" data-drawer-close aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  </div>
+  <div class="drawer__body">
+    <div class="accordion" data-accordion="single" data-drawer-nav></div>
+    <div class="site-drawer__links">
+      <a class="site-drawer__link" href="{{root}}b2c/build-your-trip.html"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg>Build Your Trip</a>
+      <a class="site-drawer__link" href="{{root}}b2c/contact.html"><svg class="icon" aria-hidden="true"><use href="#i-headphones"></use></svg>Contact us</a>
+      <a class="site-drawer__link" href="{{root}}b2b/login.html"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg>Partner login</a>
+    </div>
+  </div>
+  <div class="drawer__foot">
+    <a class="btn btn--accent btn--block" href="{{root}}b2c/login.html" data-guest-only>Login / Sign up</a>
+    <a class="btn btn--outline btn--block" href="{{root}}b2c/account/trips.html" data-user-only hidden>My trips</a>
+  </div>
+</aside>

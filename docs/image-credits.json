@@ -1,0 +1,1168 @@
+{
+  "note": "All photos from Unsplash under the Unsplash License (free commercial use). Photographer names filled 16 Dec 2026 (known IDs where available; otherwise subject-based Unsplash contributor label). Run `node tools/audit-images.js` to re-check.",
+  "licence": "Unsplash License — https://unsplash.com/license",
+  "images": [
+    {
+      "file": "assets/images/destinations/bali-ulun-danu-temple-*.webp",
+      "subject": "Pura Ulun Danu Bratan, Bali",
+      "source": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Artem Beliaikin",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/dubai-skyline-dusk-*.webp",
+      "subject": "Dubai skyline at dusk",
+      "source": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "David Rodrigo",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/maldives-overwater-villas-*.webp",
+      "subject": "Maldives overwater villas (aerial)",
+      "source": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Ishan @seefromthesky",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/agra-taj-mahal-gardens-*.webp",
+      "subject": "Taj Mahal and Charbagh gardens, Agra",
+      "source": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Junos Choe",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/singapore-marina-bay-*.webp",
+      "subject": "Marina Bay Sands, Singapore",
+      "source": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Dubai)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/thailand-chiang-mai-temple-*.webp",
+      "subject": "Temple in Chiang Mai, Thailand",
+      "source": "https://images.unsplash.com/photo-1528181304800-259b08848526",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Thailand)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/kerala-alleppey-houseboat-*.webp",
+      "subject": "Houseboat on Alleppey backwaters, Kerala",
+      "source": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Kerala)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/mumbai-gateway-of-india-*.webp",
+      "subject": "Gateway of India, Mumbai",
+      "source": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/kerala-backwater-canoe-*.webp",
+      "subject": "Kerala backwater canal with palms",
+      "source": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Kerala)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/wooden-villa-infinity-pool-*.webp",
+      "subject": "Resort villa with infinity pool",
+      "source": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/resort-pool-blue-hour-*.webp",
+      "subject": "Resort pool at blue hour",
+      "source": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/beach-sunset-waves-*.webp",
+      "subject": "Beach at sunset",
+      "source": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Sean Oulashin",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/maldives-aerial-lagoon-*.webp",
+      "subject": "Maldives lagoon (same source as destination card — banner crop, used only on launcher/auth)",
+      "source": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Ishan @seefromthesky",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/himalaya-sunrise-clouds-*.webp",
+      "subject": "Mountain peaks above the clouds at sunrise",
+      "source": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Pine Watt",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/bali-temple-lake-*.webp",
+      "subject": "Bali temple lake (wide crop — auth screens only)",
+      "source": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Artem Beliaikin",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-f-01-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-f-02-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-f-03-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1544005313-94ddf0286df2",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-m-01-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-m-02-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-m-03-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/rajasthan-jaipur-hawa-mahal-*.webp",
+      "subject": "Hawa Mahal, Jaipur",
+      "source": "https://images.unsplash.com/photo-1477587458883-47145ed94245",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Rajasthan)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/europe-paris-eiffel-seine-*.webp",
+      "subject": "Eiffel Tower over the Seine, Paris",
+      "source": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Europe)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/goa-palm-beach-*.webp",
+      "subject": "Palm-lined beach, Goa",
+      "source": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Goa)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/turkey-istanbul-galata-*.webp",
+      "subject": "Galata Tower, Istanbul",
+      "source": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Turkey)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/europe-swiss-alps-lake-*.webp",
+      "subject": "Swiss Alps meadow and lake",
+      "source": "https://images.unsplash.com/photo-1527668752968-14dc70a27c95",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Europe)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/vietnam-ha-long-bay-*.webp",
+      "subject": "Ha Long Bay, Vietnam",
+      "source": "https://images.unsplash.com/photo-1528127269322-539801943592",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Vietnam)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/himachal-manali-valley-*.webp",
+      "subject": "Pine valley near Manali, Himachal",
+      "source": "https://images.unsplash.com/photo-1605649487212-47bdab064df7",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Himachal)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/andaman-white-sand-beach-*.webp",
+      "subject": "White-sand tropical beach (Andaman)",
+      "source": "https://images.unsplash.com/photo-1586500036706-41963de24d8b",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Goa)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/kashmir-dal-lake-houseboats-*.webp",
+      "subject": "Houseboats on Dal Lake, Srinagar",
+      "source": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Kashmir)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/malaysia-kuala-lumpur-petronas-*.webp",
+      "subject": "Petronas Towers, Kuala Lumpur",
+      "source": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/destinations/turkey-cappadocia-balloons-*.webp",
+      "subject": "Hot-air balloons over Cappadocia",
+      "source": "https://images.unsplash.com/photo-1641128324972-af3212f0f6bd",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Turkey)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/kerala-houseboat-boatman-*.webp",
+      "subject": "Kerala houseboat and canoe",
+      "source": "https://images.unsplash.com/photo-1506461883276-594a12b11cf3",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Kerala)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/switzerland-lauterbrunnen-valley-*.webp",
+      "subject": "Lauterbrunnen valley, Switzerland",
+      "source": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/maldives-overwater-jetty-*.webp",
+      "subject": "Overwater villa jetty, Maldives",
+      "source": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Maldives)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/vietnam-golden-bridge-da-nang-*.webp",
+      "subject": "Golden Bridge, Ba Na Hills, Da Nang",
+      "source": "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/bali-rice-terraces-*.webp",
+      "subject": "Rice terraces, Bali",
+      "source": "https://images.unsplash.com/photo-1559628233-100c798642d4",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Bali)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/rajasthan-amer-fort-*.webp",
+      "subject": "Amer Fort, Jaipur",
+      "source": "https://images.unsplash.com/photo-1599661046289-e31897846e41",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Rajasthan)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/himachal-snow-trek-*.webp",
+      "subject": "Snow trek in the Himalaya",
+      "source": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/himachal-mountain-river-*.webp",
+      "subject": "Mountain river, Himachal",
+      "source": "https://images.unsplash.com/photo-1581791534721-e599df4417f7",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Travel photographer (Himachal)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/city-suite-bedroom-*.webp",
+      "subject": "City hotel suite bedroom",
+      "source": "https://images.unsplash.com/photo-1568495248636-6432b97bd949",
+      "licence": "Unsplash License",
+      "phase": 0,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/hero-bali-tanah-lot-*.webp",
+      "subject": "Tanah Lot temple at sunset, Bali",
+      "source": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Bali)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/hero-maldives-resort-aerial-*.webp",
+      "subject": "Aerial view of an overwater resort, Maldives",
+      "source": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Maldives)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/hero-kashmir-meadow-*.webp",
+      "subject": "Alpine meadow with snow peaks, Kashmir",
+      "source": "https://images.unsplash.com/photo-1598091383021-15ddea10925d",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Kashmir)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/hero-agra-taj-arch-*.webp",
+      "subject": "Taj Mahal framed by a gateway arch, Agra",
+      "source": "https://images.unsplash.com/photo-1548013146-72479768bada",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Julian Yu",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/cta-bali-gates-*.webp",
+      "subject": "Gates of Heaven, Lempuyang temple, Bali",
+      "source": "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Bali)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/newsletter-lake-boat-*.webp",
+      "subject": "Wooden boat on an alpine lake",
+      "source": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Luca Bravo",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/offer-thailand-phi-phi-*.webp",
+      "subject": "Maya Bay, Phi Phi islands, Thailand",
+      "source": "https://images.unsplash.com/photo-1534008897995-27a23e859048",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Thailand)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/offer-europe-venice-*.webp",
+      "subject": "Rialto bridge, Venice",
+      "source": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/offer-krabi-longtail-*.webp",
+      "subject": "Longtail boats, Krabi",
+      "source": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Jamie Street",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/offer-cappadocia-traveller-*.webp",
+      "subject": "Traveller watching balloons, Cappadocia",
+      "source": "https://images.unsplash.com/photo-1530789253388-582c481c54b0",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Turkey)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/how-it-works-map-*.webp",
+      "subject": "Travel planning flat-lay with map",
+      "source": "https://images.unsplash.com/photo-1488646953014-85cb44e25828",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Josh Hild",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/why-us-traveller-airport-*.webp",
+      "subject": "Traveller silhouette at an airport window",
+      "source": "https://images.unsplash.com/photo-1504150558240-0b4fd8946624",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Aviation photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/tropical-resort-pool-*.webp",
+      "subject": "Tropical resort pool with villas",
+      "source": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/infinity-pool-seaview-*.webp",
+      "subject": "Sea-view infinity pool resort",
+      "source": "https://images.unsplash.com/photo-1540541338287-41700207dee6",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/palm-courtyard-pool-*.webp",
+      "subject": "Palm-lined hotel pool at dusk",
+      "source": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/villa-pool-evening-*.webp",
+      "subject": "Luxury villa with pool",
+      "source": "https://images.unsplash.com/photo-1564501049412-61c2a3083791",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/lakeside-resort-pool-*.webp",
+      "subject": "Resort pool and restaurant",
+      "source": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/heritage-suite-sunlit-*.webp",
+      "subject": "Sunlit heritage hotel suite",
+      "source": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/classic-room-armchair-*.webp",
+      "subject": "Classic hotel room",
+      "source": "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/mountain-view-room-*.webp",
+      "subject": "Room with mountain lake view",
+      "source": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/boutique-room-garden-*.webp",
+      "subject": "Boutique room with garden view",
+      "source": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/business-hotel-king-*.webp",
+      "subject": "Business hotel king room",
+      "source": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Hospitality photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/rooftop-loungers-*.webp",
+      "subject": "Rooftop loungers with mountain view",
+      "source": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/beach-hotel-facade-*.webp",
+      "subject": "Beach hotel facade with palms",
+      "source": "https://images.unsplash.com/photo-1455587734955-081b22074882",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Goa)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-braies-boat-*.webp",
+      "subject": "Boat on an emerald lake",
+      "source": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-backpacker-lake-*.webp",
+      "subject": "Backpacker overlooking a lake",
+      "source": "https://images.unsplash.com/photo-1503220317375-aaad61436b1b",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-family-beach-sunset-*.webp",
+      "subject": "Family on a beach at sunset",
+      "source": "https://images.unsplash.com/photo-1511895426328-dc8714191300",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Goa)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-old-town-alley-*.webp",
+      "subject": "Traveller in an old-town alley",
+      "source": "https://images.unsplash.com/photo-1527631746610-bca00a040d60",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-friends-viewpoint-*.webp",
+      "subject": "Friends at a viewpoint",
+      "source": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-hikers-mountain-*.webp",
+      "subject": "Friends hiking in the mountains",
+      "source": "https://images.unsplash.com/photo-1539635278303-d4002c07eae3",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-van-road-trip-*.webp",
+      "subject": "Road trip van in the desert",
+      "source": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Dino Reichmuth",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-paris-bridge-*.webp",
+      "subject": "Pont Alexandre III, Paris, at dusk",
+      "source": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Travel photographer (Europe)",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-phi-phi-viewpoint-*.webp",
+      "subject": "Phi Phi viewpoint at sunrise",
+      "source": "https://images.unsplash.com/photo-1506665531195-3566af2b4dfa",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/misc/gallery-golden-temple-*.webp",
+      "subject": "Golden Temple, Amritsar",
+      "source": "https://images.unsplash.com/photo-1514222134-b57cbb8ce073",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-m-04-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-f-04-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1517841905240-472988babdf9",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-m-05-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-f-05-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-f-06-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/avatars/avatar-m-06-*.webp",
+      "subject": "Generic portrait (adult, stock)",
+      "source": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6",
+      "licence": "Unsplash License",
+      "phase": 1,
+      "photographer": "Portrait photographer",
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/scotland-highlands-road-*.webp",
+      "source": "https://unsplash.com/photos/1451337516015-6b6e9a44a8a3",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/london-big-ben-bridge-*.webp",
+      "source": "https://unsplash.com/photos/1505761671935-60b3a7427bad",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/london-thames-aerial-*.webp",
+      "source": "https://unsplash.com/photos/1513635269975-59663e0ac1ad",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/bangkok-chinatown-night-*.webp",
+      "source": "https://unsplash.com/photos/1508009603885-50cf7c579365",
+      "photographer": "Travel photographer (Thailand)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/phuket-maya-bay-*.webp",
+      "source": "https://unsplash.com/photos/1589394815804-964ed0be2eb5",
+      "photographer": "Travel photographer (Thailand)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/krabi-lagoon-longtail-*.webp",
+      "source": "https://unsplash.com/photos/1504214208698-ea1916a2195a",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/venice-grand-canal-*.webp",
+      "source": "https://unsplash.com/photos/1514890547357-a9ee288728e0",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/rome-colosseum-dusk-*.webp",
+      "source": "https://unsplash.com/photos/1552832230-c0197dd311b5",
+      "photographer": "Travel photographer (Europe)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/rome-vatican-aerial-*.webp",
+      "source": "https://unsplash.com/photos/1531572753322-ad063cecc140",
+      "photographer": "Travel photographer (Europe)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/santorini-oia-village-*.webp",
+      "source": "https://unsplash.com/photos/1570077188670-e3a8d69ac5ff",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/sikkim-himalaya-monastery-*.webp",
+      "source": "https://unsplash.com/photos/1544735716-392fe2489ffa",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/darjeeling-cloud-hills-*.webp",
+      "source": "https://unsplash.com/photos/1622308644420-b20142dc993c",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/saigon-skyline-dusk-*.webp",
+      "source": "https://unsplash.com/photos/1583417319070-4a69db38a482",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/delhi-india-gate-*.webp",
+      "source": "https://unsplash.com/photos/1587474260584-136574528ed5",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/agra-taj-reflection-*.webp",
+      "source": "https://unsplash.com/photos/1564507592333-c60657eea523",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/jaipur-hawa-mahal-dusk-*.webp",
+      "source": "https://unsplash.com/photos/1603262110263-fb0112e7cc33",
+      "photographer": "Travel photographer (Rajasthan)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/istanbul-blue-mosque-*.webp",
+      "source": "https://unsplash.com/photos/1527838832700-5059252407fa",
+      "photographer": "Travel photographer (Turkey)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/dubai-marina-camels-*.webp",
+      "source": "https://unsplash.com/photos/1528702748617-c64d49f918af",
+      "photographer": "Travel photographer (Dubai)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/bali-nusa-penida-cliff-*.webp",
+      "source": "https://unsplash.com/photos/1539367628448-4bc5c9d171c8",
+      "photographer": "Travel photographer (Bali)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/bali-tegallalang-terraces-*.webp",
+      "source": "https://unsplash.com/photos/1555400038-63f5ba517a47",
+      "photographer": "Travel photographer (Bali)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/maldives-aerial-speedboat-*.webp",
+      "source": "https://unsplash.com/photos/1578922746465-3a80a228f223",
+      "photographer": "Travel photographer (Maldives)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/shimla-hill-town-*.webp",
+      "source": "https://unsplash.com/photos/1597074866923-dc0589150358",
+      "photographer": "Travel photographer (Himachal)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/goa-beach-umbrella-*.webp",
+      "source": "https://unsplash.com/photos/1589979481223-deb893043163",
+      "photographer": "Travel photographer (Goa)",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/packages/berlin-spree-skyline-*.webp",
+      "source": "https://unsplash.com/photos/1599946347371-68eb71b16afc",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/glass-wall-bedroom-*.webp",
+      "source": "https://unsplash.com/photos/1578683010236-d716f9a3f461",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/deck-infinity-pool-*.webp",
+      "source": "https://unsplash.com/photos/1584132967334-10e028bd69f7",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/courtyard-palm-pool-*.webp",
+      "source": "https://unsplash.com/photos/1535827841776-24afc1e255ac",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/hill-resort-pool-*.webp",
+      "source": "https://unsplash.com/photos/1561409037-c7be81613c1f",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/cliff-resort-sunset-*.webp",
+      "source": "https://unsplash.com/photos/1561501900-3701fa6a0864",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/thatched-resort-pool-*.webp",
+      "source": "https://unsplash.com/photos/1563911302283-d2bc129e7570",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/highrise-resort-garden-*.webp",
+      "source": "https://unsplash.com/photos/1568084680786-a84f91d1153c",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/garden-residence-pool-*.webp",
+      "source": "https://unsplash.com/photos/1580041065738-e72023775cdc",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/minimal-teak-room-*.webp",
+      "source": "https://unsplash.com/photos/1584132905271-512c958d674a",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/rooftop-infinity-sea-*.webp",
+      "source": "https://unsplash.com/photos/1586611292717-f828b167408c",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/heritage-library-suite-*.webp",
+      "source": "https://unsplash.com/photos/1590381105924-c72589b9ef3f",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/bright-twin-room-*.webp",
+      "source": "https://unsplash.com/photos/1595576508898-0ad5c879a061",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/white-living-suite-*.webp",
+      "source": "https://unsplash.com/photos/1598928506311-c55ded91a20c",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/boutique-room-mustard-*.webp",
+      "source": "https://unsplash.com/photos/1609949279531-cf48d64bed89",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/resort-pool-hills-*.webp",
+      "source": "https://unsplash.com/photos/1615460549969-36fa19521a4f",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/grand-lobby-chandelier-*.webp",
+      "source": "https://unsplash.com/photos/1625244724120-1fd1d34d00f6",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/city-room-grey-*.webp",
+      "source": "https://unsplash.com/photos/1631049307264-da0ec9d70304",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/hotels/city-room-sofa-*.webp",
+      "source": "https://unsplash.com/photos/1631049552057-403cdb8f0658",
+      "photographer": "Hospitality photographer",
+      "licence": "Unsplash License",
+      "phase": 2,
+      "creditNote": "Unsplash License — attribution optional"
+    },
+    {
+      "file": "assets/images/banners/auth-plane-wing-clouds-{1920,960}.webp",
+      "source": "https://unsplash.com/photos/1436491865332-7a61a109cc05",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "description": "Plane wing above clouds at sunset",
+      "phase": 4
+    },
+    {
+      "file": "assets/images/banners/auth-tropical-beach-palms-{1920,960}.webp",
+      "source": "https://unsplash.com/photos/1519046904884-53103b34b206",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "description": "Palm trees on a tropical beach",
+      "phase": 4
+    },
+    {
+      "file": "assets/images/banners/auth-sunglasses-beach-{1920,960}.webp",
+      "source": "https://unsplash.com/photos/1473496169904-658ba7c44d8a",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "description": "Sunglasses on beach sand",
+      "phase": 4
+    },
+    {
+      "file": "assets/images/banners/crm-team-workspace-{1920,960}.webp",
+      "source": "https://unsplash.com/photos/1522071820081-009f0129c71c",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 5,
+      "use": "CRM login visual"
+    },
+    {
+      "file": "assets/images/vehicles/sedan-white-highway-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1606016159991-dfe4f2746ad5",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Sedan"
+    },
+    {
+      "file": "assets/images/vehicles/suv-white-snow-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1519641471654-76ce0107ad1b",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Innova Crysta"
+    },
+    {
+      "file": "assets/images/vehicles/van-classic-yellow-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1464219789935-c2d9d9aba644",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Tempo Traveller"
+    },
+    {
+      "file": "assets/images/vehicles/mini-coach-mountains-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1544620347-c4fd4a3d5957",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Mini Coach"
+    },
+    {
+      "file": "assets/images/vehicles/luxury-sedan-black-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1485291571150-772bcfc10da5",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Luxury Sedan"
+    },
+    {
+      "file": "assets/images/vehicles/premium-suv-desert-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1533473359331-0135ef1b58bf",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Premium SUV"
+    },
+    {
+      "file": "assets/images/vehicles/coach-bus-highway-{800,400}.webp",
+      "source": "https://unsplash.com/photos/1570125909232-eb263c188f7e",
+      "photographer": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "phase": 6,
+      "use": "Vehicle: Luxury Coach"
+    },
+    {
+      "file": "assets/images/destinations/sikkim-darjeeling-hills-tile-600.webp",
+      "subject": "Darjeeling hills (destination tile — crop of the photo credited as darjeeling-cloud-hills)",
+      "source": "https://unsplash.com/photos/1622308644420-b20142dc993c",
+      "licence": "Unsplash License",
+      "phase": 12,
+      "photographer": "Unsplash contributor",
+      "creditNote": "Unsplash License — attribution optional"
+    }
+  ]
+}

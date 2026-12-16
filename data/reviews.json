@@ -1,0 +1,139 @@
+{
+  "source": "google",
+  "place": {
+    "name": "24 Carat Vacations",
+    "rating": 4.8,
+    "total": 1240,
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=24+Carat+Vacations",
+    "writeReviewUrl": "https://www.google.com/maps/search/?api=1&query=24+Carat+Vacations",
+    "distribution": {
+      "1": 5,
+      "2": 8,
+      "3": 24,
+      "4": 171,
+      "5": 1032
+    }
+  },
+  "reviews": [
+    {
+      "id": "GR-501",
+      "author": "Priya Raghavan",
+      "avatar": "assets/images/avatars/avatar-f-02",
+      "rating": 5,
+      "dateOffset": -6,
+      "tripType": "Honeymoon · Bali",
+      "text": "Our Bali honeymoon was flawless. The pool villa in Ubud was beyond the photos and the floating breakfast was such a sweet surprise. Rakesh from the team checked in on WhatsApp every single day. Already planning Maldives with them!",
+      "helpful": 18
+    },
+    {
+      "id": "GR-502",
+      "author": "Amit & Neha Kulkarni",
+      "avatar": "assets/images/avatars/avatar-m-01",
+      "rating": 5,
+      "dateOffset": -11,
+      "tripType": "Family · Dubai",
+      "text": "Travelled with our two kids and my parents. Hotel near Al Barsha was perfect, desert safari was the highlight for the kids. Visa came through in three days. Very professional.",
+      "helpful": 12
+    },
+    {
+      "id": "GR-503",
+      "author": "Sandeep Malhotra",
+      "avatar": "assets/images/avatars/avatar-m-02",
+      "rating": 4,
+      "dateOffset": -17,
+      "tripType": "Group · Kashmir",
+      "text": "Kashmir was magical — houseboat night and Gulmarg gondola were the best. Driver Bashir bhai was excellent. Only feedback: Pahalgam hotel could be a notch better. Overall great value.",
+      "helpful": 7
+    },
+    {
+      "id": "GR-504",
+      "author": "Ananya Iyer",
+      "avatar": "assets/images/avatars/avatar-f-01",
+      "rating": 5,
+      "dateOffset": -23,
+      "tripType": "Friends · Thailand",
+      "text": "Phi Phi tour, Krabi islands and the Indian dinners every night — loved it. Everything was pre-booked so we never had to worry. Super responsive support team.",
+      "helpful": 9
+    },
+    {
+      "id": "GR-505",
+      "author": "Rohit Bansal",
+      "avatar": "assets/images/avatars/avatar-m-03",
+      "rating": 5,
+      "dateOffset": -30,
+      "tripType": "Family · Singapore",
+      "text": "Third trip with 24 Carat. Universal Studios tickets, Night Safari, all transfers on time. Their app-like trip page with vouchers was very handy at the counters.",
+      "helpful": 15
+    },
+    {
+      "id": "GR-506",
+      "author": "Kavya Menon",
+      "avatar": "assets/images/avatars/avatar-f-03",
+      "rating": 4,
+      "dateOffset": -38,
+      "tripType": "Couple · Kerala",
+      "text": "Houseboat in Alleppey was the dream we imagined. Munnar was a little rainy but the team rearranged our sightseeing quickly. Would recommend.",
+      "helpful": 6
+    },
+    {
+      "id": "GR-507",
+      "author": "Harpreet Singh",
+      "avatar": "assets/images/avatars/avatar-m-02",
+      "rating": 5,
+      "dateOffset": -47,
+      "tripType": "Family · Europe",
+      "text": "Swiss & Paris tour with a fantastic tour manager. Indian meals were a blessing for my parents. Mt Titlis and the Rhine Falls were unforgettable.",
+      "helpful": 21
+    },
+    {
+      "id": "GR-508",
+      "author": "Meera Joshi",
+      "avatar": "assets/images/avatars/avatar-f-02",
+      "rating": 5,
+      "dateOffset": -55,
+      "tripType": "Solo · Rajasthan",
+      "text": "As a solo woman traveller I felt completely safe. Heritage hotels, a polite driver and a beautiful desert camp night in Jaisalmer. Thank you, team!",
+      "helpful": 11
+    },
+    {
+      "id": "GR-509",
+      "author": "Vikram Desai",
+      "avatar": "assets/images/avatars/avatar-m-01",
+      "rating": 4,
+      "dateOffset": -64,
+      "tripType": "Friends · Manali",
+      "text": "Good value weekend trip. Volvo was comfortable and the Solang snow day was fun. Hotel was basic but clean. Will book again for Spiti.",
+      "helpful": 4
+    },
+    {
+      "id": "GR-510",
+      "author": "Sneha & Arjun Pillai",
+      "avatar": "assets/images/avatars/avatar-f-01",
+      "rating": 5,
+      "dateOffset": -72,
+      "tripType": "Honeymoon · Maldives",
+      "text": "The water villa, the sandbank picnic, the dolphins at sunset… everything was perfect. 24 Carat got us a free room upgrade too. Ten on ten.",
+      "helpful": 26
+    },
+    {
+      "id": "GR-511",
+      "author": "Farhan Qureshi",
+      "avatar": "assets/images/avatars/avatar-m-03",
+      "rating": 5,
+      "dateOffset": -85,
+      "tripType": "Family · Turkey",
+      "text": "Balloon ride in Cappadocia was a once-in-a-lifetime moment. Cave hotel was gorgeous. Smooth visa assistance and very clear documentation.",
+      "helpful": 8
+    },
+    {
+      "id": "GR-512",
+      "author": "Deepa Nair",
+      "avatar": "assets/images/avatars/avatar-f-03",
+      "rating": 4,
+      "dateOffset": -96,
+      "tripType": "Couple · Vietnam",
+      "text": "Ha Long Bay cruise exceeded expectations. Hoi An is beautiful at night. Flights had one reschedule but the team handled it before we even noticed.",
+      "helpful": 5
+    }
+  ]
+}
